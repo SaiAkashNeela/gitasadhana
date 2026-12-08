@@ -1,7 +1,7 @@
 import { router, Stack } from "expo-router";
 import { Pressable, View } from "react-native";
 
-import { IconButton } from "@/components/button";
+import { Button, IconButton } from "@/components/button";
 import { Icon, type IconName } from "@/components/icon";
 import { Column, Screen, SectionHeader } from "@/components/layout";
 import { Group, Row } from "@/components/list";
@@ -51,11 +51,7 @@ export function NotificationsScreen() {
           title: t("notifications", language),
           headerRight: () =>
             notifications.length > 0 ? (
-              <Pressable accessibilityRole="button" onPress={clearNotifications} hitSlop={10}>
-                <Text variant="callout" tone="accent">
-                  {t("clearAll", language)}
-                </Text>
-              </Pressable>
+              <Button variant="secondary" size="sm" title={t("clearAll", language)} onPress={clearNotifications} style={{ minHeight: 32, paddingHorizontal: spacing.md }} />
             ) : null,
         }}
       />

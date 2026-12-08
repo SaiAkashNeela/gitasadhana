@@ -50,6 +50,10 @@ required: no. Notes:
 
 > No account is needed: every feature except cloud backup works signed out. Sign in with Apple or Google is optional and only backs up bookmarks, notes and reading progress. Gita AI answers questions about the Bhagavad Gita; it is limited per day and moderated by the model provider. Audio recitations stream from our own server.
 
+Apple asked for more under Guideline 2.1 (Information Needed) on the 1.1.1 submission; the fuller
+notes now in App Store Connect are in `review-notes.md`, plus a link to a screen recording made on a
+physical iPhone (launch → read → listen → Gita AI → Sign in with Apple → delete account).
+
 ## App Store privacy answers ("App Privacy")
 
 Data is collected only when someone signs in or uses Gita AI. Nothing is used for tracking, and
