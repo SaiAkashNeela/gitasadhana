@@ -1,44 +1,40 @@
 # App Review notes (App Store Connect → App Review Information → Notes)
 
-Pasted as plain text. Keep the recording link current; the rest changes rarely.
+Pushed with the App Store Connect API; the recording is attached there as `gita-review.mp4`.
+Apple caps Review Notes at 4000 characters, so keep this tight.
 
 ---
 
-SCREEN RECORDING
-<link to recording — physical iPhone, latest iOS>
-It starts at launch and shows: reading a chapter and a verse, verse-by-verse audio, search, Gita AI, changing language, Sign in with Apple, bookmarking and a note syncing to the account, and Account → Delete account (the account and its data are removed and the app returns to the signed-out state).
+SCREEN RECORDING: attached (gita-review.mp4), recorded on a physical iPhone 15 Pro on iOS 27.2.1. It starts at launch and shows reading a chapter and verse, verse-by-verse audio, search, Gita AI, changing language, Sign in with Apple, a bookmark and note syncing, and Account > Delete account (account and data removed, app returns to the signed-out state).
 
 1. PURPOSE AND AUDIENCE
-Gita Sadhana is a reading, listening and reflection companion for the Bhagavad Gita, the Hindu scripture. It holds all 18 chapters and 701 verses with the Sanskrit text, transliteration, word-by-word meanings, a translation, a reflection and a summary, in 12 languages (English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi, Nepali). It is for anyone who wants to read or hear the Gita daily: verse-by-verse recitation, offline downloads, a verse of the day, optional local reminders, bookmarks, private notes, reading streaks and "Gita AI", which answers questions about the Gita's teachings. The app is free, has no ads, no in-app purchases and no subscriptions. Rated 13+ on Google Play; no age restriction is needed on the App Store.
+Gita Sadhana is a reading, listening and reflection companion for the Bhagavad Gita (Hindu scripture): all 18 chapters and 701 verses with Sanskrit, transliteration, word meanings, translation, reflection and summary in 12 languages. For anyone who wants a daily Gita practice: recitation audio, offline downloads, verse of the day, optional local reminders, bookmarks, private notes, streaks, and Gita AI, which answers questions about the Gita's teachings. Free, no ads, no in-app purchases, no subscriptions.
 
 2. SETUP AND ACCESS
-No account, credentials or sample files are needed. Every feature works signed out, straight after install. Sign in is optional and only backs up bookmarks, notes and reading progress so they appear on another device and at gitasadhana.com.
-- Read: Home tab → a chapter → a verse. Swipe or use the arrows for the next verse.
-- Listen: the play button on any verse or chapter; playback continues to the next verse and works from the lock screen. "Download" on a chapter saves it for offline listening.
-- Gita AI: the AI tab → type a question such as "How do I deal with anger?" Guests get a small daily limit; signed-in users a larger one.
-- Language: Settings → Language.
-- Sign in: Profile tab → Sign in with Apple or Google. Any Apple ID works; there is no demo account because nothing is gated behind sign-in.
-- Delete account: Profile tab → gear (Account) → Delete account → confirm. This deletes the server-side account and all synced data immediately.
-- Notes are private to the user and are never shown to other users, so there is no user-to-user content and no reporting or blocking needed.
+No account, credentials or sample files needed; every feature works signed out. Sign-in is optional and only backs up bookmarks, notes and reading progress.
+- Read: Home tab > chapter > verse. Listen: play button on a verse or chapter; continues to the next verse, works from the lock screen; Download saves a chapter offline.
+- Gita AI: AI tab > ask e.g. "How do I deal with anger?" (daily limit; larger when signed in).
+- Language: Settings > Language.
+- Sign in: Profile tab > Sign in with Apple or Google. Any Apple ID works; no demo account because nothing is gated.
+- Delete account: Profile tab > gear > Account > Delete account > confirm. Deletes the server account and all synced data immediately.
+- Notes are private to the user and never shown to others, so there is no user-to-user content and no reporting or blocking needed.
 
 3. EXTERNAL SERVICES
 - Sign in with Apple and Google Sign-In (authentication only; we receive name and email).
-- Our own API on Cloudflare Workers with Cloudflare D1 (account, synced bookmarks/notes/progress, Gita AI requests, contact and correction forms). Cloudflare Email Service sends the contact, correction and welcome emails.
-- Google Gemini via Google Cloud Vertex AI powers Gita AI. Questions are sent to our API, which calls Gemini with a system prompt that restricts answers to the Gita; the provider's safety filters apply. Usage is rate-limited per guest device and per account.
-- Audio recitations stream from our own server (gita.saiakash.dev) through our API.
-- Expo EAS Update delivers JavaScript and content updates (no change to the app's native code or purpose, per Guideline 3.3.1(B)).
-- No analytics SDK, no ads SDK, no crash reporting SDK, no payment processor, no tracking.
+- Our own API on Cloudflare Workers + D1 (account, synced data, Gita AI requests, contact forms); Cloudflare Email Service for contact and welcome emails.
+- Google Gemini via Google Cloud Vertex AI powers Gita AI, through our API with a system prompt limited to the Gita; provider safety filters apply; rate-limited per device and account.
+- Audio recitations stream from our own server via our API.
+- Expo EAS Update for JavaScript/content updates (Guideline 3.3.1(B)).
+- No analytics, ads, crash-reporting or payment SDKs; no tracking.
 
-4. REGIONAL DIFFERENCES
-None. The same features and content are available in every region. The 12 languages are chosen by the user in Settings, not by region.
+4. REGIONAL DIFFERENCES: none. Same features and content everywhere; the 12 languages are chosen in Settings, not by region.
 
-5. REGULATED INDUSTRY / THIRD-PARTY MATERIAL
-Not a regulated industry. The Bhagavad Gita is an ancient public-domain text. The translations, word meanings, reflections, artwork and audio recitations are our own work, created for this app; no third-party licensed material is used. The app is open source under the MIT licence: github.com/SaiAkashNeela/gitasadhana.
+5. REGULATED INDUSTRY / THIRD-PARTY MATERIAL: not regulated. The Bhagavad Gita is an ancient public-domain text. Translations, word meanings, reflections, artwork and recitations are our own work; no licensed third-party material. Open source (MIT): github.com/SaiAkashNeela/gitasadhana
 
-6. WHAT CHANGED SINCE THE PREVIOUS SUBMISSION (1.1.1 build 6 → 1.1.2 build 7)
-- Adopted the UIKit scene life cycle (UIApplicationSceneManifest + scene delegate) so the app launches when built with the iOS 27 SDK. Build 6 was compiled with the iOS 26.5 SDK and did not crash; this is forward compatibility only.
-- Updated the Expo SDK 57 packages to their latest patch versions (expo 57.0.34).
-- The "Clear all" button on the Notifications screen now uses the app's own button style instead of a plain text control in the navigation bar.
-No features were added or removed. Account, sign-in, Gita AI, audio and content are unchanged.
+6. CHANGES SINCE THE PREVIOUS BUILD (1.1.1 build 6 -> 1.1.2 build 7)
+- Adopted the UIKit scene life cycle so builds made with the iOS 27 SDK launch (build 6 used the iOS 26.5 SDK and was unaffected).
+- Updated Expo SDK 57 packages to the latest patch versions.
+- Notifications "Clear all" now uses the app's own button style.
+No features added or removed; account, sign-in, Gita AI, audio and content are unchanged.
 
 Contact: Sai Akash Neela, hello@gitasadhana.com

@@ -38,6 +38,11 @@
       "ios": {
         "ascAppId": "6833198350",
         "metadataPath": "./store/store.config.json"
+      },
+      "android": {
+        "serviceAccountKeyPath": "/Users/saiakashneela/Levocell/.levocell/google-play/f3-play-service-account.json",
+        "track": "production",
+        "releaseStatus": "draft"
       }
     }
   }
