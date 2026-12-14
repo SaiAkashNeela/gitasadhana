@@ -17,6 +17,7 @@ import { ToastHost } from "@/components/toast";
 import { t } from "@/i18n";
 import { useNotificationRouting } from "@/hooks/use-notification-routing";
 import { useOtaUpdates } from "@/hooks/use-ota-updates";
+import { useWidgetSync } from "@/hooks/use-widget-sync";
 import { AudioProvider } from "@/providers/audio";
 import { ProgressProvider, useProgress } from "@/providers/progress";
 import { ThemeProvider, useTheme } from "@/providers/theme";
@@ -62,6 +63,7 @@ function Navigator() {
   const { language } = useProgress();
   useNotificationRouting();
   useOtaUpdates();
+  useWidgetSync();
   const base = scheme === "dark" ? DarkTheme : DefaultTheme;
   const navTheme = {
     ...base,

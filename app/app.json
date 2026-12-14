@@ -2,7 +2,7 @@
   "expo": {
     "name": "Gita Sadhana",
     "slug": "gita-sadhana",
-    "version": "1.1.2",
+    "version": "1.2.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "gitasadhana",
@@ -10,7 +10,7 @@
     "backgroundColor": "#F4F1EA",
     "ios": {
       "bundleIdentifier": "app.gitasadhana.com",
-      "buildNumber": "7",
+      "buildNumber": "8",
       "supportsTablet": true,
       "usesAppleSignIn": true,
       "infoPlist": {
@@ -26,7 +26,7 @@
     },
     "android": {
       "package": "app.gitasadhana.com",
-      "versionCode": 7,
+      "versionCode": 8,
       "adaptiveIcon": {
         "backgroundColor": "#FEF2E0",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -95,6 +95,87 @@
           "ios": {
             "enableSceneSupport": true
           }
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "bundleIdentifier": "app.gitasadhana.com.ExpoWidgetsTarget",
+          "groupIdentifier": "group.app.gitasadhana.com",
+          "widgets": [
+            {
+              "name": "GitaVerse",
+              "displayName": "Verse of the Day",
+              "description": "Today's verse on its chapter's art, or on its own on the Lock Screen.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemMedium",
+                  "systemLarge",
+                  "accessoryRectangular"
+                ],
+                "contentMarginsDisabled": true
+              }
+            },
+            {
+              "name": "GitaStreak",
+              "displayName": "Sadhana Streak",
+              "description": "Your daily streak and the last seven days.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      [
+        "react-native-android-widget",
+        {
+          "fonts": [
+            "./node_modules/@expo-google-fonts/eb-garamond/400Regular/EBGaramond_400Regular.ttf",
+            "./node_modules/@expo-google-fonts/eb-garamond/400Regular_Italic/EBGaramond_400Regular_Italic.ttf",
+            "./node_modules/@expo-google-fonts/marcellus/400Regular/Marcellus_400Regular.ttf",
+            "./node_modules/@expo-google-fonts/noto-serif-devanagari/500Medium/NotoSerifDevanagari_500Medium.ttf"
+          ],
+          "widgets": [
+            {
+              "name": "GitaVerse",
+              "label": "Verse of the Day",
+              "description": "Today's verse on its chapter's art.",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 3,
+              "resizeMode": "horizontal|vertical",
+              "widgetCategory": "home_screen",
+              "updatePeriodMillis": 3600000
+            },
+            {
+              "name": "GitaStreak",
+              "label": "Sadhana Streak",
+              "description": "Your daily streak and the last seven days.",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "widgetCategory": "home_screen",
+              "updatePeriodMillis": 3600000
+            },
+            {
+              "name": "GitaVerseLock",
+              "label": "Verse of the Day",
+              "description": "Today's verse, on its own, for the lock screen.",
+              "minWidth": "250dp",
+              "minHeight": "80dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "widgetCategory": "keyguard",
+              "updatePeriodMillis": 3600000
+            }
+          ]
         }
       ]
     ],
