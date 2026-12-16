@@ -49,3 +49,10 @@ export function pick(map: Record<string, string> | undefined, lang: string) {
   if (!map) return "";
   return map[lang] || map.en || "";
 }
+
+/** Count string: uses `${key}One` when n is 1 and that language defines a singular, else `key`. */
+export function tc(key: string, lang: string, n: number): string {
+  const code = CODES.includes(lang) ? lang : "en";
+  const one = n === 1 && appStrings[`${key}One`]?.[code];
+  return tf(one ? `${key}One` : key, lang, { n });
+}

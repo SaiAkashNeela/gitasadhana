@@ -124,7 +124,8 @@ export function PlayerScreen() {
             </Pressable>
             <IconButton
               icon={isFavorite(verse.id) ? "heartFill" : "heart"}
-              label={t("favorites", language)}
+              label={t("favoriteLabel", language)}
+              selected={isFavorite(verse.id)}
               color={isFavorite(verse.id) ? colors.flame : colors.inkSoft}
               onPress={() => {
                 const was = isFavorite(verse.id);

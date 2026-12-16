@@ -159,7 +159,7 @@ export function CorrectionScreen() {
             }}
           />
           <Picker label={t("verseLabel", language)} value={verse} options={verseOptions} onSelect={setVerse} disabled={!chapter} />
-          <Field label={t("describeIssueLabel", language)} value={message} onChangeText={setMessage} placeholder={t("correctionHelpText", language)} multiline />
+          <Field label={t("describeIssueLabel", language)} value={message} onChangeText={setMessage} placeholder={t("correctionPlaceholder", language)} multiline />
           {error ? (
             <Text variant="footnote" tone="danger" selectable>
               {error}

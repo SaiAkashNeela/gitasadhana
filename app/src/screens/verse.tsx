@@ -98,7 +98,8 @@ export function VerseScreen() {
               />
               <IconButton
                 icon={saved ? "bookmarkFill" : "bookmark"}
-                label={saved ? t("bookmarkRemovedToast", language) : t("bookmarkSavedToast", language)}
+                label={t("bookmarkLabel", language)}
+                selected={saved}
                 color={saved ? colors.accent : colors.inkSoft}
                 onPress={() => {
                   if (saved) {
@@ -248,7 +249,8 @@ export function VerseScreen() {
           <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
             <IconButton
               icon={audio.isLooping ? "repeatOne" : "repeat"}
-              label={t(audio.isLooping ? "repeatDisabledToast" : "repeatEnabledToast", language)}
+              label={t("repeatLabel", language)}
+              selected={audio.isLooping}
               color={audio.isLooping ? colors.accent : colors.inkFaint}
               onPress={audio.toggleLooping}
             />

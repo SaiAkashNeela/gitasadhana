@@ -95,6 +95,7 @@ export function IconButton({
   size = 22,
   tone = "plain",
   disabled,
+  selected,
   badge,
   style,
 }: {
@@ -105,6 +106,8 @@ export function IconButton({
   size?: number;
   tone?: "plain" | "filled" | "accent";
   disabled?: boolean;
+  /** For toggles (bookmark, favorite, repeat): announced as "selected" by VoiceOver/TalkBack. */
+  selected?: boolean;
   badge?: boolean;
   style?: StyleProp<ViewStyle>;
 }) {
@@ -115,7 +118,7 @@ export function IconButton({
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
-      accessibilityState={{ disabled: !!disabled }}
+      accessibilityState={{ disabled: !!disabled, selected }}
       onPress={
         onPress &&
         (() => {

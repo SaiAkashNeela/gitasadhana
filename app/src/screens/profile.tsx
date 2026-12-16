@@ -11,7 +11,7 @@ import { AppleSignInButton, GoogleSignInButton } from "@/components/sign-in-butt
 import { SignedInSheet } from "@/components/signed-in-sheet";
 import { Text } from "@/components/text";
 import { toast } from "@/components/toast";
-import { languageName, t, tf } from "@/i18n";
+import { languageName, t, tc, tf } from "@/i18n";
 import { isAppleSignInAvailable, signIn } from "@/lib/auth";
 import { SignInCancelled } from "@/lib/auth-providers";
 import { sendWelcomeEmail } from "@/lib/email";
@@ -173,13 +173,14 @@ export function ProfileScreen() {
         <Group>
           <Row icon="note" title={t("notesAndReflections", language)} onPress={() => router.push("/notes")} />
           <Row icon="history" title={t("readingHistory", language)} onPress={() => router.push("/history")} />
+          <Row icon="heart" title={t("favorites", language)} value={p.favorites.length ? String(p.favorites.length) : undefined} onPress={() => router.push("/favorites")} />
           <Row
             icon="download"
             title={t("downloads", language)}
-            value={`${p.downloadedVerses.length} ${t("tracks", language)}`}
+            value={tc("trackCount", language, p.downloadedVerses.length)}
             onPress={() => router.push("/downloads")}
           />
-          <Row icon="flame" title={t("dailyJourney", language)} value={tf("streakDays", language, { n: profile.streak })} onPress={() => router.push("/journey")} />
+          <Row icon="flame" title={t("dailyJourney", language)} value={tc("streakDays", language, profile.streak)} onPress={() => router.push("/journey")} />
         </Group>
       </Column>
 
