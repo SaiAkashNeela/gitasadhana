@@ -23,15 +23,13 @@ export function SignedInSheet({ visible, onClose }: { visible: boolean; onClose:
 
   return (
     <Modal visible={visible} transparent animationType="fade" statusBarTranslucent navigationBarTranslucent onRequestClose={onClose}>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={t("close", language)}
-        onPress={onClose}
-        style={{ flex: 1, backgroundColor: colors.overlay, justifyContent: "flex-end" }}
-      >
+      {/* The backdrop closes on tap but isn't an accessibility element: as one, it would hide the
+          card from VoiceOver/TalkBack. Screen readers use ✕, Done or the back gesture instead. */}
+      <Pressable accessible={false} onPress={onClose} style={{ flex: 1, backgroundColor: colors.overlay, justifyContent: "flex-end" }}>
         {/* Taps inside the card must not close it. */}
         <Pressable
           accessible={false}
+          accessibilityViewIsModal
           onPress={() => {}}
           style={{
             marginHorizontal: spacing.md,
