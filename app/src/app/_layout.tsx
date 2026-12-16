@@ -14,10 +14,11 @@ import { useEffect } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 
 import { ToastHost } from "@/components/toast";
+import { t } from "@/i18n";
 import { useNotificationRouting } from "@/hooks/use-notification-routing";
 import { useOtaUpdates } from "@/hooks/use-ota-updates";
 import { AudioProvider } from "@/providers/audio";
-import { ProgressProvider } from "@/providers/progress";
+import { ProgressProvider, useProgress } from "@/providers/progress";
 import { ThemeProvider, useTheme } from "@/providers/theme";
 import { fonts } from "@/theme";
 
@@ -58,6 +59,7 @@ export default function RootLayout() {
 
 function Navigator() {
   const { colors, scheme } = useTheme();
+  const { language } = useProgress();
   useNotificationRouting();
   useOtaUpdates();
   const base = scheme === "dark" ? DarkTheme : DefaultTheme;
@@ -89,7 +91,8 @@ function Navigator() {
         <Stack.Screen name="index" options={{ headerShown: false }} />
         <Stack.Screen name="welcome" options={{ headerShown: false, animation: "fade" }} />
         <Stack.Screen name="onboarding" options={{ headerShown: false }} />
-        <Stack.Screen name="(tabs)" options={{ headerShown: false, animation: "fade" }} />
+        {/* The title is never shown; it is what VoiceOver reads for back buttons (otherwise "(tabs)"). */}
+        <Stack.Screen name="(tabs)" options={{ headerShown: false, animation: "fade", title: t("back", language) }} />
         <Stack.Screen name="player" options={{ presentation: "modal", headerShown: false }} />
         <Stack.Screen name="gita-ai" options={{ title: "Gita AI" }} />
       </Stack>

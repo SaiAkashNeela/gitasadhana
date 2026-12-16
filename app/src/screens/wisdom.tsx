@@ -77,7 +77,8 @@ export function WisdomScreen() {
                 </Text>
                 <IconButton
                   icon={fav ? "bookmarkFill" : "bookmark"}
-                  label={fav ? t("removedFromFavoritesToast", language) : t("addedToFavoritesToast", language)}
+                  label={t("favoriteLabel", language)}
+                  selected={fav}
                   color={fav ? colors.accent : colors.inkFaint}
                   size={19}
                   onPress={() => {
