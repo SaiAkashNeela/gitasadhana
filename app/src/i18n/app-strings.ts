@@ -2,6 +2,34 @@
 // English is the source; the others were translated with scripts/translate.mjs (Gemini via
 // Cloudflare AI Gateway) and checked for placeholders and script mixing.
 export const appStrings: Record<string, Record<string, string>> = {
+  "done": {
+    "en": "Done",
+    "hi": "हो गया",
+    "sa": "सम्पन्नम्",
+    "te": "పూర్తయింది",
+    "ta": "முடிந்தது",
+    "kn": "ಮುಗಿದಿದೆ",
+    "ml": "പൂർത്തിയായി",
+    "bn": "সম্পন্ন",
+    "gu": "થઈ ગયું",
+    "mr": "झाले",
+    "pa": "ਹੋ ਗਿਆ",
+    "ne": "भयो"
+  },
+  "signedInTitle": {
+    "en": "You're signed in",
+    "hi": "आप साइन इन हो गए हैं",
+    "sa": "भवान् प्रविष्टः",
+    "te": "మీరు సైన్ ఇన్ అయ్యారు",
+    "ta": "நீங்கள் உள்நுழைந்துவிட்டீர்கள்",
+    "kn": "ನೀವು ಸೈನ್ ಇನ್ ಆಗಿದ್ದೀರಿ",
+    "ml": "നിങ്ങൾ സൈൻ ഇൻ ചെയ്തു",
+    "bn": "আপনি সাইন ইন করেছেন",
+    "gu": "તમે સાઇન ઇન થયા છો",
+    "mr": "तुम्ही साइन इन केले आहे",
+    "pa": "ਤੁਸੀਂ ਸਾਈਨ ਇਨ ਹੋ ਗਏ ਹੋ",
+    "ne": "तपाईं साइन इन हुनुभयो"
+  },
   "Continue": {
     "en": "Continue",
     "hi": "जारी रखें",

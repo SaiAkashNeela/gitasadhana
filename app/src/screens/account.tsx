@@ -8,42 +8,20 @@ import { Column, Screen, SectionHeader } from "@/components/layout";
 import { Group } from "@/components/list";
 import { Text } from "@/components/text";
 import { toast } from "@/components/toast";
+import { useNewsletterPref } from "@/hooks/use-newsletter-pref";
 import { t } from "@/i18n";
 import { confirm } from "@/lib/confirm";
-import { sendNewsletterEmail } from "@/lib/email";
-import { useStored } from "@/lib/storage";
 import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
 import { radius, spacing } from "@/theme";
 
-type Frequency = "daily" | "weekly" | "monthly" | "none";
-
 export function AccountScreen() {
   const { colors } = useTheme();
   const { user, profile, language, signOutUser, deleteAccountAndData } = useProgress();
-  const [pref, setPref] = useStored<Frequency>("gita_newsletter_pref", "daily");
+  const { pref, options, choose } = useNewsletterPref();
   const [signingOut, setSigningOut] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [showDanger, setShowDanger] = useState(false);
-
-  const options: { value: Frequency; label: string; desc: string }[] = [
-    { value: "daily", label: t("dailyDigest", language), desc: t("dailyDigestDesc", language) },
-    { value: "weekly", label: t("weeklyDigest", language), desc: t("weeklyDigestDesc", language) },
-    { value: "monthly", label: t("monthlyDigest", language), desc: t("monthlyDigestDesc", language) },
-    { value: "none", label: t("noEmails", language), desc: t("noEmailsDesc", language) },
-  ];
-
-  const choose = async (value: Frequency) => {
-    const previous = pref;
-    setPref(value);
-    if (!user?.email) return;
-    try {
-      await sendNewsletterEmail(user.email, value);
-    } catch {
-      setPref(previous);
-      toast.error(t("emailPrefsFailed", language));
-    }
-  };
 
   const onSignOut = async () => {
     const ok = await confirm({

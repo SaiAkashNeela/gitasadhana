@@ -8,6 +8,7 @@ import { Column, PageTitle, Screen, SectionHeader } from "@/components/layout";
 import { Group, Row, SwitchRow } from "@/components/list";
 import { Segmented, Stat } from "@/components/misc";
 import { AppleSignInButton, GoogleSignInButton } from "@/components/sign-in-buttons";
+import { SignedInSheet } from "@/components/signed-in-sheet";
 import { Text } from "@/components/text";
 import { toast } from "@/components/toast";
 import { languageName, t, tf } from "@/i18n";
@@ -40,10 +41,11 @@ export function ProfileScreen() {
     isAppleSignInAvailable().then(setAppleAvailable);
   }, []);
 
-  // Like the original, open account settings right after a fresh sign-in.
+  // Right after a fresh sign-in, a small sheet confirms it and offers the email digest choice.
+  const [justSignedIn, setJustSignedIn] = useState(false);
   const prevUser = useRef(user);
   useEffect(() => {
-    if (!prevUser.current && user) router.push("/account");
+    if (!prevUser.current && user) setJustSignedIn(true);
     prevUser.current = user;
   }, [user]);
 
@@ -217,6 +219,7 @@ export function ProfileScreen() {
           ))}
         </Text>
       </Column>
+    <SignedInSheet visible={justSignedIn && !!user} onClose={() => setJustSignedIn(false)} />
     </Screen>
   );
 }
