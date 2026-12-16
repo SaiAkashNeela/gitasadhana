@@ -69,7 +69,8 @@ function VerseWidget({ verse, width, height }: { verse: VerseDay; width: number;
             paddingBottom: compact ? 14 : 18,
             borderBottomLeftRadius: RADIUS,
             borderBottomRightRadius: RADIUS,
-            backgroundGradient: { from: "rgba(12, 9, 6, 0)", to: "rgba(12, 9, 6, 0.94)", orientation: "TOP_BOTTOM" },
+            // Starts half-dark so the label and Sanskrit at the top of this block stay readable on bright art.
+            backgroundGradient: { from: "rgba(12, 9, 6, 0.5)", to: "rgba(12, 9, 6, 0.94)", orientation: "TOP_BOTTOM" },
           }}
         >
           <TextWidget

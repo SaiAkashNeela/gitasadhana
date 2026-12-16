@@ -44,8 +44,8 @@ export const verseWidget = createWidget<VerseWidgetProps>("GitaVerse", (props: V
           widgetURL(props.url),
         ]}
       >
-        <Text modifiers={[font({ size: 12, weight: "semibold" }), opacity(0.75), lineLimit(1)]}>{props.reference}</Text>
-        <Text modifiers={[font({ size: 15, design: "serif" }), lineLimit(3), minimumScaleFactor(0.85)]}>{props.text}</Text>
+        <Text modifiers={[font({ size: 11, weight: "semibold" }), opacity(0.75), lineLimit(1)]}>{props.reference}</Text>
+        <Text modifiers={[font({ size: 13, design: "serif" }), lineLimit(3), minimumScaleFactor(0.8)]}>{props.text}</Text>
       </VStack>
     );
   }
@@ -65,7 +65,7 @@ export const verseWidget = createWidget<VerseWidgetProps>("GitaVerse", (props: V
           fill,
           foregroundStyle({
             type: "linearGradient",
-            colors: ["#0C090600", "#0C090600", "#0C09069E", "#0C0906EB"],
+            colors: ["#0C090600", "#0C090640", "#0C0906B8", "#0C0906F0"],
             startPoint: { x: 0.5, y: 0 },
             endPoint: { x: 0.5, y: 1 },
           }),
