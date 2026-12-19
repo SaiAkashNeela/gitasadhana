@@ -5,7 +5,7 @@ import { fullTitle } from "./titles.js";
 import { chaptersHref, homeHref, wisdomHref } from "./route.js";
 import { settings } from "./progress.js";
 import { store } from "./store.js";
-import { footerBadges } from "./stores.js";
+import { footerBadges, maybeShowAppPrompt, storeBadges } from "./stores.js";
 
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -71,6 +71,7 @@ function renderShell(active) {
       <div class="nav-sep"></div>
       ${NAV_MORE.map((n) => navLink(n, active, "nav-item secondary")).join("")}
       <div class="sidebar-foot">
+        <div class="store-badges side-badges" role="group" aria-label="${esc(t("getTheApp"))}">${storeBadges(t)}</div>
         <button class="btn secondary sm" type="button" data-lang-menu>${icon("translate")}<span>${esc(nativeName)}</span></button>
       </div>
     </nav>`;
@@ -111,6 +112,7 @@ export async function boot(active) {
   applyFontSize();
   await loadStrings();
   renderShell(active);
+  maybeShowAppPrompt(t);
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("sw.js").catch(() => {});
   }

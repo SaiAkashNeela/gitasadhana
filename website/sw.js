@@ -3,7 +3,7 @@
 // are fetched fresh whenever there is a connection; images and fonts come from the cache.
 // Saved recitations live in their own cache ("gita-audio-v1", see js/offline.js) and are never
 // evicted here.
-const VERSION = "gita-site-v4";
+const VERSION = "gita-site-v5";
 const SHELL = [
   "./", "index.html", "chapters.html", "chapter.html", "verse.html", "search.html", "wisdom.html", "theme.html",
   "saved.html", "notes.html", "history.html", "journey.html", "offline.html", "ai.html", "settings.html",

@@ -32,3 +32,34 @@ export function appCard(t) {
 export function footerBadges(t) {
   return `<div class="store-badges" role="group" aria-label="${esc(t("getTheApp"))}">${storeBadges(t, { lazy: true })}</div>`;
 }
+
+const PROMPT_KEY = "gs.appPrompt";
+const PROMPT_EVERY = 30 * 24 * 3600 * 1000; // ask again at most once a month
+
+/** On phones (not inside the installed web app), invite the visitor to the store apps once. */
+export function maybeShowAppPrompt(t) {
+  try {
+    const phone = matchMedia("(max-width: 760px)").matches && matchMedia("(pointer: coarse)").matches;
+    const installed = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+    const last = Number(localStorage.getItem(PROMPT_KEY) || 0);
+    if (!phone || installed || Date.now() - last < PROMPT_EVERY) return;
+  } catch { return; }
+  setTimeout(() => {
+    if (document.querySelector("dialog[open]")) return;
+    try { localStorage.setItem(PROMPT_KEY, String(Date.now())); } catch {}
+    const d = document.createElement("dialog");
+    d.className = "app-prompt";
+    d.setAttribute("aria-labelledby", "app-prompt-title");
+    d.innerHTML = `<form method="dialog" class="dlg">
+        <img class="app-icon" src="assets/icons/icon-192.png" alt="" width="72" height="72">
+        <h2 class="heading" id="app-prompt-title">${esc(t("getTheApp"))}</h2>
+        <p class="soft">${esc(t("getTheAppText"))}</p>
+        <div class="store-badges">${storeBadges(t)}</div>
+        <button class="btn secondary sm" value="later">${esc(t("notNow"))}</button>
+      </form>`;
+    document.body.appendChild(d);
+    d.addEventListener("click", (e) => { if (e.target === d) d.close(); }); // tap outside closes
+    d.addEventListener("close", () => d.remove());
+    d.showModal();
+  }, 1500);
+}

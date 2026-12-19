@@ -3,6 +3,7 @@ import { currentUser, deleteAccount, mountGoogleButton, restoreSession, signOut 
 import { LANGUAGES, lang, setLanguage, t } from "../i18n.js";
 import { clearLocalProgress, mergeOnSignIn, profile, pushNow, settings } from "../progress.js";
 import { applyFontSize, applyTheme, boot, confirmDialog, esc, icon, isDark, setTitle, share, toast } from "../ui.js";
+import { appCard } from "../stores.js";
 
 await boot("settings");
 setTitle(t("settingsNav"));
@@ -65,6 +66,7 @@ function render() {
     <div class="settings-grid">
       <div class="col">
         ${accountPanel()}
+        ${appCard(t)}
         <div class="stats">
           <div class="stat"><b>${p.streak}</b><span>${esc(t("streak"))}</span></div>
           <div class="stat"><b>${p.versesRead}</b><span>${esc(t("versesReadSub"))}</span></div>
