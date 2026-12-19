@@ -10,6 +10,11 @@ bookmarks, favourites, notes, reading history, streaks and calendar, themes, dai
 search, Gita AI, Google sign-in with cloud sync, contact and correction forms, and light/dark themes.
 It works on phones, tablets and desktops, and installs as an app (PWA) with offline support.
 
+The native app is on the [App Store](https://apps.apple.com/app/id6833198350) (iPhone and iPad) and
+[Google Play](https://play.google.com/store/apps/details?id=app.gitasadhana.com) (Android). The home
+page and every footer link to both with the official badges (`assets/badges/`; links in
+`js/stores.js`).
+
 Made by [Sai Akash Neela](https://saiakashneela.com) with [GeeksDesigns](https://geeksdesigns.com) ·
 Open source on [GitHub](https://github.com/SaiAkashNeela/gitasadhana)
 
@@ -93,7 +98,8 @@ page moves to the same page in the new language. Old links such as `verse.html?v
   languages plus `x-default`, Open Graph and Twitter cards with a card image in the page's
   language, and author credit.
 - **Structured data (JSON-LD):** `Organization`, `Person` (the owner), `WebSite` with a
-  `SearchAction`, the Gita as a `Book`, plus `WebApplication` and `FAQPage` on the home page,
+  `SearchAction`, the Gita as a `Book`, plus `WebApplication`, a `MobileApplication` for each
+  store listing and `FAQPage` on the home page,
   `Chapter` and `ItemList` on chapter pages, and `Quotation` (with its translation and recitation
   as an `AudioObject`), `Article` (reflection) and `BreadcrumbList` on verse pages.
 - **Sitemaps:** `sitemap.xml` indexes one sitemap per language (with `xhtml:link` alternates and
@@ -113,6 +119,7 @@ page moves to the same page in the new language. Old links such as `verse.html?v
 index.html, *.html   page templates (one per screen)
 css/styles.css       design tokens, layout (sidebar / rail / tab bar) and components
 js/config.js         deployment settings and owner credit
+js/stores.js         App Store and Google Play links and badges (also used by the SEO build)
 js/i18n.js           languages, strings, page language
 js/route.js          clean URLs and link builders
 js/titles.js         page titles, shared with the SEO build

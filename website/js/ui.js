@@ -5,6 +5,7 @@ import { fullTitle } from "./titles.js";
 import { chaptersHref, homeHref, wisdomHref } from "./route.js";
 import { settings } from "./progress.js";
 import { store } from "./store.js";
+import { footerBadges } from "./stores.js";
 
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -86,6 +87,7 @@ function renderShell(active) {
   }).join("")}</nav>`;
   const footer = `
     <footer class="site-foot">
+      ${footerBadges(t)}
       <span>Gita Sadhana</span>
       <a href="contact/">${esc(t("contactUsTitle"))}</a>
       <a href="correction.html">${esc(t("verseLanguageCorrectionTitle"))}</a>

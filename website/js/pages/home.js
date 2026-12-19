@@ -3,6 +3,7 @@ import { allVerses, chapterThumb, getChapter, getChapters, loadGita, pickDaily, 
 import { lang, pick, t, tf } from "../i18n.js";
 import { completed, history, profile } from "../progress.js";
 import { boot, esc, icon, nativeTag, setAlternates } from "../ui.js";
+import { appCard } from "../stores.js";
 import { homeTitle } from "../titles.js";
 
 await boot("home");
@@ -39,28 +40,31 @@ document.getElementById("page").innerHTML = `
   </div>
 
   <div class="home-grid">
-    <section class="stack" aria-label="${esc(t("verseOfTheDay"))}">
-      <a class="hero-verse" href="${verseHref(verseId)}">
-        ${scenes.map((s, i) => `<img class="scene${i === 0 ? " on" : ""}" src="${s}" alt="" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>`).join("")}
-        <p class="overline">${esc(t("verseOfTheDay"))}</p>
-        <blockquote>“${esc(tr?.simple ?? "")}”</blockquote>
-        <p class="ref">${esc(t("bhagavadGita"))} ${verseId}</p>
-        <span class="actions">
-          <span class="btn">${icon("book-open-text")}${esc(t("readVerse"))}</span>
-        </span>
-      </a>
-      ${last ? (() => {
-        const ch = getChapter(last.chapter);
-        return `<a class="continue" href="${verseHref(`${last.chapter}.${last.verse}`)}">
-          <img src="${chapterThumb(last.chapter)}" alt="" width="64" height="64" loading="lazy">
-          <span class="col-text">
-            <span class="caption">${esc(t("continueReading"))}</span>
-            <b>${esc(t("chapterLabel"))} ${last.chapter}, ${esc(t("verseLabel"))} ${last.verse}</b>
-            <span class="caption">${esc(pick(ch?.title))}</span>
-          </span>${icon("caret-right")}
-        </a>`;
-      })() : ""}
-    </section>
+    <div class="stack">
+      <section class="stack" aria-label="${esc(t("verseOfTheDay"))}">
+        <a class="hero-verse" href="${verseHref(verseId)}">
+          ${scenes.map((s, i) => `<img class="scene${i === 0 ? " on" : ""}" src="${s}" alt="" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>`).join("")}
+          <p class="overline">${esc(t("verseOfTheDay"))}</p>
+          <blockquote>“${esc(tr?.simple ?? "")}”</blockquote>
+          <p class="ref">${esc(t("bhagavadGita"))} ${verseId}</p>
+          <span class="actions">
+            <span class="btn">${icon("book-open-text")}${esc(t("readVerse"))}</span>
+          </span>
+        </a>
+        ${last ? (() => {
+          const ch = getChapter(last.chapter);
+          return `<a class="continue" href="${verseHref(`${last.chapter}.${last.verse}`)}">
+            <img src="${chapterThumb(last.chapter)}" alt="" width="64" height="64" loading="lazy">
+            <span class="col-text">
+              <span class="caption">${esc(t("continueReading"))}</span>
+              <b>${esc(t("chapterLabel"))} ${last.chapter}, ${esc(t("verseLabel"))} ${last.verse}</b>
+              <span class="caption">${esc(pick(ch?.title))}</span>
+            </span>${icon("caret-right")}
+          </a>`;
+        })() : ""}
+      </section>
+      ${appCard(t)}
+    </div>
 
     <aside class="side-stack">
       <a class="streak-card" href="journey.html">

@@ -6,6 +6,10 @@ All 18 chapters and 701 verses — Sanskrit, transliteration, word meanings, tra
 and essence — in 12 languages, with verse-by-verse recitation, offline downloads, daily reminders,
 reading streaks, notes, bookmarks, cloud sync and Gita AI.
 
+Get it on the [App Store](https://apps.apple.com/app/id6833198350) (iPhone and iPad) and
+[Google Play](https://play.google.com/store/apps/details?id=app.gitasadhana.com) (Android), or read it at
+[gitasadhana.com](https://gitasadhana.com).
+
 | | |
 | --- | --- |
 | App | Expo SDK 57 · React Native 0.86 · Expo Router · React Compiler · iPhone, iPad, Android phones and tablets |

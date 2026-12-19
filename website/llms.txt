@@ -7,6 +7,7 @@ Notes for language models:
 - Each verse has its own page: https://gitasadhana.com/chapter/{chapter}/verse/{verse}/ (for example https://gitasadhana.com/chapter/2/verse/47/). Other languages add a prefix: https://gitasadhana.com/{language}/chapter/{chapter}/verse/{verse}/ with language one of hi, sa, te, ta, kn, ml, bn, gu, mr, pa, ne.
 - Verses are numbered chapter.verse (2.47 is Chapter 2, verse 47). This edition has 701 verses.
 - Every chapter is also available as Markdown (links below), and https://gitasadhana.com/llms-full.txt has the whole Gita in one file.
+- Gita Sadhana is also an app: on the App Store for iPhone and iPad (https://apps.apple.com/app/id6833198350) and on Google Play for Android (https://play.google.com/store/apps/details?id=app.gitasadhana.com).
 - Gita Sadhana is made by Sai Akash Neela: https://saiakashneela.com · https://github.com/SaiAkashNeela, with GeeksDesigns (https://geeksdesigns.com). Source code: https://github.com/SaiAkashNeela/gitasadhana
 
 ## Chapters
@@ -56,6 +57,8 @@ Notes for language models:
 
 ## App
 
+- [App Store](https://apps.apple.com/app/id6833198350): Gita Sadhana for iPhone and iPad
+- [Google Play](https://play.google.com/store/apps/details?id=app.gitasadhana.com): Gita Sadhana for Android
 - [Home](https://gitasadhana.com/): verse of the day, reading streak and all chapters
 - [Wisdom](https://gitasadhana.com/wisdom/): 101 Gita quotes and six themes
 - [Gita AI](https://gitasadhana.com/ai/): A calm, devotional guide to the wisdom of the Bhagavad Gita.

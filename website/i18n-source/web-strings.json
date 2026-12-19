@@ -222,5 +222,61 @@
     "mr": "निर्माते: {name}",
     "pa": "ਨਿਰਮਾਤਾ: {name}",
     "ne": "निर्माता: {name}"
+  },
+  "getTheApp": {
+    "en": "Get the app",
+    "hi": "ऐप पाएं",
+    "sa": "अनुप्रयोगं प्राप्नोतु",
+    "te": "యాప్ పొందండి",
+    "ta": "செயலியைப் பெறுங்கள்",
+    "kn": "ಆ್ಯಪ್ ಪಡೆಯಿರಿ",
+    "ml": "ആപ്പ് നേടൂ",
+    "bn": "অ্যাপটি নিন",
+    "gu": "ઍપ મેળવો",
+    "mr": "ॲप मिळवा",
+    "pa": "ਐਪ ਪ੍ਰਾਪਤ ਕਰੋ",
+    "ne": "एप प्राप्त गर्नुहोस्"
+  },
+  "getTheAppText": {
+    "en": "Gita Sadhana for iPhone, iPad and Android is now on the App Store and Google Play.",
+    "hi": "iPhone, iPad और Android के लिए Gita Sadhana अब App Store और Google Play पर उपलब्ध है।",
+    "sa": "iPhone, iPad, Android इत्येतेभ्यः Gita Sadhana अधुना App Store इत्यत्र Google Play इत्यत्र च उपलभ्यते।",
+    "te": "iPhone, iPad, Android కోసం Gita Sadhana ఇప్పుడు App Store మరియు Google Playలో అందుబాటులో ఉంది.",
+    "ta": "iPhone, iPad, Android-க்கான Gita Sadhana இப்போது App Store மற்றும் Google Play-இல் கிடைக்கிறது.",
+    "kn": "iPhone, iPad ಮತ್ತು Androidಗಾಗಿ Gita Sadhana ಈಗ App Store ಮತ್ತು Google Playನಲ್ಲಿ ಲಭ್ಯವಿದೆ.",
+    "ml": "iPhone, iPad, Android എന്നിവയ്ക്കായുള്ള Gita Sadhana ഇപ്പോൾ App Store-ലും Google Play-യിലും ലഭ്യമാണ്.",
+    "bn": "iPhone, iPad ও Android-এর জন্য Gita Sadhana এখন App Store ও Google Play-তে পাওয়া যাচ্ছে।",
+    "gu": "iPhone, iPad અને Android માટે Gita Sadhana હવે App Store અને Google Play પર ઉપલબ્ધ છે.",
+    "mr": "iPhone, iPad आणि Android साठी Gita Sadhana आता App Store आणि Google Play वर उपलब्ध आहे.",
+    "pa": "iPhone, iPad ਅਤੇ Android ਲਈ Gita Sadhana ਹੁਣ App Store ਅਤੇ Google Play 'ਤੇ ਉਪਲਬਧ ਹੈ।",
+    "ne": "iPhone, iPad र Android का लागि Gita Sadhana अब App Store र Google Play मा उपलब्ध छ।"
+  },
+  "appStoreBadge": {
+    "en": "Download on the App Store",
+    "hi": "App Store से डाउनलोड करें",
+    "sa": "App Store तः अवरोहयतु",
+    "te": "App Store నుండి డౌన్‌లోడ్ చేయండి",
+    "ta": "App Store-இல் பதிவிறக்கவும்",
+    "kn": "App Store ನಿಂದ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "ml": "App Store-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യുക",
+    "bn": "App Store থেকে ডাউনলোড করুন",
+    "gu": "App Store પરથી ડાઉનલોડ કરો",
+    "mr": "App Store वरून डाउनलोड करा",
+    "pa": "App Store ਤੋਂ ਡਾਊਨਲੋਡ ਕਰੋ",
+    "ne": "App Store बाट डाउनलोड गर्नुहोस्"
+  },
+  "googlePlayBadge": {
+    "en": "Get it on Google Play",
+    "hi": "Google Play पर पाएं",
+    "sa": "Google Play इत्यत्र प्राप्नोतु",
+    "te": "Google Playలో పొందండి",
+    "ta": "Google Play-இல் பெறுங்கள்",
+    "kn": "Google Play ನಲ್ಲಿ ಪಡೆಯಿರಿ",
+    "ml": "Google Play-ൽ നേടൂ",
+    "bn": "Google Play-তে পান",
+    "gu": "Google Play પર મેળવો",
+    "mr": "Google Play वर मिळवा",
+    "pa": "Google Play 'ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ",
+    "ne": "Google Play मा पाउनुहोस्"
   }
 }

@@ -32,6 +32,7 @@ const readJson = (p) => JSON.parse(read(p));
 
 const { SITE_URL: SITE, CREDIT, AUDIO_HOST, RECITED } = await import(pathToFileURL(join(WEB, "js/config.js")).href);
 const titles = await import(pathToFileURL(join(WEB, "js/titles.js")).href);
+const { STORES, appCard, footerBadges } = await import(pathToFileURL(join(WEB, "js/stores.js")).href);
 
 // The language list lives in js/i18n.js (a browser module); read the array literal from it.
 const LANGUAGES = Function(`return ${read("js/i18n.js").match(/export const LANGUAGES = (\[[\s\S]*?\]);/)[1]}`)();
@@ -262,6 +263,7 @@ function staticFooter(code, alternates) {
       `<a href="${alternates(l.code)}" hreflang="${l.code}" lang="${l.code}"${l.code === code ? ' aria-current="page"' : ""}>${esc(l.native)}</a>`).join("")}</nav>`
     : "";
   return `<footer class="site-foot">
+      ${footerBadges(t)}
       <span>Gita Sadhana</span>
       <a href="${P.chapters(code)}">${esc(t("chapters"))}</a>
       <a href="${P.wisdom(code)}">${esc(t("wisdom"))}</a>
@@ -301,15 +303,18 @@ function homeBody(code) {
     </div>
   </div>
   <div class="home-grid">
-    <section class="stack" aria-label="${esc(t("verseOfTheDay"))}">
-      <a class="hero-verse" href="${P.verse(2, 47, code)}">
-        <img class="scene on" src="assets/art/scenes/scene-1.jpg" alt="" fetchpriority="high">
-        <p class="overline">${esc(t("verseOfTheDay"))}</p>
-        <blockquote>“${esc(tr.simple)}”</blockquote>
-        <p class="ref">${esc(t("bhagavadGita"))} 2.47</p>
-        <span class="actions"><span class="btn">${icon("book-open-text")}${esc(t("readVerse"))}</span></span>
-      </a>
-    </section>
+    <div class="stack">
+      <section class="stack" aria-label="${esc(t("verseOfTheDay"))}">
+        <a class="hero-verse" href="${P.verse(2, 47, code)}">
+          <img class="scene on" src="assets/art/scenes/scene-1.jpg" alt="" fetchpriority="high">
+          <p class="overline">${esc(t("verseOfTheDay"))}</p>
+          <blockquote>“${esc(tr.simple)}”</blockquote>
+          <p class="ref">${esc(t("bhagavadGita"))} 2.47</p>
+          <span class="actions"><span class="btn">${icon("book-open-text")}${esc(t("readVerse"))}</span></span>
+        </a>
+      </section>
+      ${appCard(t)}
+    </div>
   </div>
   <section class="section">
     <div class="section-head">
@@ -493,6 +498,12 @@ const FAQ = [
     "Gita AI is a calm, devotional guide to the wisdom of the Bhagavad Gita. Ask it a question about life, duty, peace or any teaching of the Gita and it answers in the language you choose, drawing on the verses.",
   ],
   [
+    "Is there a Gita Sadhana app?",
+    `Yes. Gita Sadhana is free on the App Store for iPhone and iPad (${STORES.appStore}) and on Google Play for Android (${STORES.googlePlay}). The app adds daily reminders, and signing in with the same account keeps your bookmarks, notes and streak in step between the app and this website.`,
+    // On the page, the store names are links instead of bare addresses.
+    `Yes. Gita Sadhana is free on the <a class="link" href="${STORES.appStore}" rel="noopener" target="_blank">App Store</a> for iPhone and iPad and on <a class="link" href="${STORES.googlePlay}" rel="noopener" target="_blank">Google Play</a> for Android. The app adds daily reminders, and signing in with the same account keeps your bookmarks, notes and streak in step between the app and this website.`,
+  ],
+  [
     "Do I need an account?",
     "No. Reading, listening, bookmarks, notes and your streak all work without an account and are kept in your browser. Sign in with Google if you want to back them up and use them on another device.",
   ],
@@ -512,9 +523,9 @@ function aboutSection() {
       </div>
       <div class="faq">
         <h2 class="title">Questions</h2>
-        ${FAQ.map(([q, a]) => `<details>
+        ${FAQ.map(([q, a, html]) => `<details>
           <summary><span>${esc(q)}</span>${icon("caret-down")}</summary>
-          <p>${esc(a)}</p>
+          <p>${html ?? esc(a)}</p>
         </details>`).join("\n        ")}
       </div>
     </section>`;
@@ -586,6 +597,20 @@ for (const code of CODES) {
         publisher: { "@id": ORG_ID },
         image: ogImage(code).url,
       },
+      ...[["ios", "iOS", STORES.appStore], ["android", "Android", STORES.googlePlay]].map(([id, os, store]) => ({
+        "@type": "MobileApplication",
+        "@id": `${SITE}/#app-${id}`,
+        name: "Gita Sadhana: Bhagavad Gita",
+        url: store,
+        installUrl: store,
+        operatingSystem: os,
+        applicationCategory: "EducationalApplication",
+        inLanguage: CODES,
+        isAccessibleForFree: true,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+        author: { "@id": PERSON_ID },
+        publisher: { "@id": ORG_ID },
+      })),
     ];
     if (code === "en") {
       graph.push({
@@ -924,6 +949,7 @@ Notes for language models:
 - Each verse has its own page: ${SITE}/chapter/{chapter}/verse/{verse}/ (for example ${abs(P.verse(2, 47, "en"))}). Other languages add a prefix: ${SITE}/{language}/chapter/{chapter}/verse/{verse}/ with language one of ${CODES.filter((c) => c !== "en").join(", ")}.
 - Verses are numbered chapter.verse (2.47 is Chapter 2, verse 47). This edition has ${TOTAL} verses.
 - Every chapter is also available as Markdown (links below), and ${abs("llms-full.txt")} has the whole Gita in one file.
+- Gita Sadhana is also an app: on the App Store for iPhone and iPad (${STORES.appStore}) and on Google Play for Android (${STORES.googlePlay}).
 - Gita Sadhana is made by ${CREDIT.name}: ${CREDIT.url} · ${CREDIT.github}, with ${CREDIT.partner.name} (${CREDIT.partner.url}). Source code: ${CREDIT.repo}
 
 ## Chapters
@@ -940,6 +966,8 @@ ${LANGUAGES.map((l) => `- [${l.name} (${l.native})](${abs(P.home(l.code))})`).jo
 
 ## App
 
+- [App Store](${STORES.appStore}): Gita Sadhana for iPhone and iPad
+- [Google Play](${STORES.googlePlay}): Gita Sadhana for Android
 - [Home](${SITE}/): verse of the day, reading streak and all chapters
 - [Wisdom](${abs(P.wisdom("en"))}): ${(quotes.en ?? []).length} Gita quotes and six themes
 - [Gita AI](${abs("ai/")}): ${en("gitaAiIntro")}
