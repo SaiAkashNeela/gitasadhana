@@ -11,6 +11,7 @@
 //   /chapter/2/           /hi/chapter/2/            a chapter and its verse list
 //   /chapter/2/verse/47/  /hi/chapter/2/verse/47/   a verse
 //   /wisdom/  /theme/devotion/                      quotes and themes
+//   /app/  /about/        /hi/app/  /hi/about/      the store apps; who makes Gita Sadhana
 //   /ai/  /contact/  /privacy/  /terms/             English only (they follow the saved language)
 //
 // Each page gets its title, description, canonical URL, hreflang alternates, Open Graph and
@@ -32,7 +33,7 @@ const readJson = (p) => JSON.parse(read(p));
 
 const { SITE_URL: SITE, CREDIT, AUDIO_HOST, RECITED } = await import(pathToFileURL(join(WEB, "js/config.js")).href);
 const titles = await import(pathToFileURL(join(WEB, "js/titles.js")).href);
-const { STORES, appCard, footerBadges } = await import(pathToFileURL(join(WEB, "js/stores.js")).href);
+const { STORES, appCard, footerBadges, storeBadges } = await import(pathToFileURL(join(WEB, "js/stores.js")).href);
 
 // The language list lives in js/i18n.js (a browser module); read the array literal from it.
 const LANGUAGES = Function(`return ${read("js/i18n.js").match(/export const LANGUAGES = (\[[\s\S]*?\]);/)[1]}`)();
@@ -56,7 +57,13 @@ const gitDate = (args) => {
 };
 const MODIFIED = gitDate("-1")[0] ?? new Date().toISOString();
 const PUBLISHED = gitDate("--reverse").at(0) ?? MODIFIED;
-const LASTMOD = MODIFIED.slice(0, 10);
+// The pages also change when their templates, strings or this script do; the sitemap's lastmod
+// follows whichever changed last.
+let PAGES_MODIFIED = MODIFIED;
+try {
+  PAGES_MODIFIED = execSync("git log -1 --format=%cI -- website/scripts/build-website-seo.mjs website/i18n-source website/js/titles.js website/js/stores.js website/js/config.js website/*.html", { cwd: ROOT, encoding: "utf8" }).trim() || MODIFIED;
+} catch {}
+const LASTMOD = (Date.parse(PAGES_MODIFIED) > Date.parse(MODIFIED) ? PAGES_MODIFIED : MODIFIED).slice(0, 10);
 
 /* ───────── helpers ───────── */
 
@@ -66,6 +73,9 @@ const icon = (name, weight = "regular") => `<i class="${weight === "regular" ? "
 const tFor = (code) => (key) => strings[code][key] ?? strings.en[key] ?? key;
 const pick = (map, code) => (map ? map[code] || map.en || "" : "");
 const abs = (path) => new URL(path, `${SITE}/`).href;
+/** Escapes a translated string, then puts markup (links) in its {placeholders}. */
+const fillHtml = (text, vars) => esc(text).replace(/\{(\w+)\}/g, (m, k) => vars[k] ?? m);
+const link = (href, text, rel) => `<a class="link" href="${href}"${rel ? ` rel="${rel}"` : ""}>${esc(text)}</a>`;
 
 function translation(id, code) {
   const own = tables[code][id];
@@ -95,6 +105,8 @@ const P = {
   verse: (c, v, code) => `${prefix(code)}chapter/${c}/verse/${v}/`,
   wisdom: (code) => `${prefix(code)}wisdom/`,
   theme: (slug, code) => `${prefix(code)}theme/${slug}/`,
+  app: (code) => `${prefix(code)}app/`,
+  about: (code) => `${prefix(code)}about/`,
 };
 
 const OG_LOCALE = { en: "en_IN", ne: "ne_NP" };
@@ -111,22 +123,35 @@ const firstLine = (text) => String(text).split("\n")[0].replace(/[।|]+\s*[\d.]
 
 /* ───────── structured data ───────── */
 
+// One entity graph for the whole site: every page carries the organization, its founder and the
+// website, and refers to them by these ids. The home page and /app/ also describe the apps.
 const ORG_ID = `${SITE}/#organization`;
-const PERSON_ID = `${CREDIT.url}/#person`;
+const PERSON_ID = `${SITE}/#founder`;
 const SITE_ID = `${SITE}/#website`;
+const LOGO_ID = `${SITE}/#logo`;
 const GITA_ID = `${SITE}/#bhagavad-gita`;
 const APP_ID = `${SITE}/#app`;
+const IOS_ID = `${SITE}/#app-ios`;
+const ANDROID_ID = `${SITE}/#app-android`;
+
+// "Gita Sadhana" as it is written in the other languages' scripts (गीता साधना, గీతా సాధన, …).
+const NATIVE_BRANDS = [...new Set(CODES.map((c) => strings[c].brandName).filter((b) => b && b !== "Gita Sadhana"))];
+const BRAND_ALIASES = ["GitaSadhana", "gitasadhana", "gitasadhana.com", ...NATIVE_BRANDS];
 
 const CORE_GRAPH = [
   {
     "@type": "Organization",
     "@id": ORG_ID,
     name: "Gita Sadhana",
-    alternateName: "GitaSadhana",
+    alternateName: [...BRAND_ALIASES, "Gita Sadhana app"],
     url: `${SITE}/`,
-    logo: { "@type": "ImageObject", url: abs("assets/icons/icon-512.png"), width: 512, height: 512 },
+    logo: { "@type": "ImageObject", "@id": LOGO_ID, url: abs("assets/icons/icon-512.png"), contentUrl: abs("assets/icons/icon-512.png"), width: 512, height: 512, caption: "Gita Sadhana" },
+    image: { "@id": LOGO_ID },
+    description: strings.en.homeIntro,
     email: "hello@gitasadhana.com",
+    contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "hello@gitasadhana.com", url: abs("contact/"), availableLanguage: LANGUAGES.map((l) => l.name) },
     founder: { "@id": PERSON_ID },
+    sameAs: [STORES.appStore, STORES.googlePlay, CREDIT.repo],
   },
   {
     "@type": "Person",
@@ -140,7 +165,8 @@ const CORE_GRAPH = [
     "@id": SITE_ID,
     url: `${SITE}/`,
     name: "Gita Sadhana",
-    alternateName: ["GitaSadhana", "gitasadhana.com"],
+    alternateName: BRAND_ALIASES,
+    description: strings.en.homeIntro,
     inLanguage: CODES,
     publisher: { "@id": ORG_ID },
     creator: { "@id": PERSON_ID },
@@ -162,6 +188,57 @@ const CORE_GRAPH = [
     url: abs(P.chapters("en")),
   },
 ];
+
+// The store screenshots, resized for the web (assets/screens/, from app/store/screenshots/ios-iphone-6.9).
+const SCREENS = [
+  ["01-home", (t) => t("home")],
+  ["02-verse", (t) => `${t("verseLabel")} 2.47`],
+  ["04-player", (t) => t("recitation")],
+  ["05-ai", () => "Gita AI"],
+];
+
+/** The web app and the two store apps, described in the page's language. */
+function appNodes(code) {
+  const t = tFor(code);
+  const offer = { "@type": "Offer", price: "0", priceCurrency: "INR" };
+  return [
+    {
+      "@type": "WebApplication",
+      "@id": APP_ID,
+      name: "Gita Sadhana",
+      url: `${SITE}/`,
+      description: t("homeIntro"),
+      applicationCategory: "EducationalApplication",
+      operatingSystem: "Any",
+      browserRequirements: "Requires JavaScript",
+      inLanguage: CODES,
+      isAccessibleForFree: true,
+      offers: offer,
+      author: { "@id": PERSON_ID },
+      publisher: { "@id": ORG_ID },
+      image: ogImage(code).url,
+    },
+    ...[[IOS_ID, "iOS", STORES.appStore], [ANDROID_ID, "Android", STORES.googlePlay]].map(([id, os, store]) => ({
+      "@type": "MobileApplication",
+      "@id": id,
+      name: "Gita Sadhana: Bhagavad Gita",
+      alternateName: ["Gita Sadhana", ...NATIVE_BRANDS],
+      url: store,
+      installUrl: store,
+      downloadUrl: store,
+      operatingSystem: os,
+      applicationCategory: "EducationalApplication",
+      description: t("appPageLead"),
+      inLanguage: CODES,
+      isAccessibleForFree: true,
+      offers: offer,
+      image: abs("assets/icons/icon-512.png"),
+      screenshot: SCREENS.map(([file]) => abs(`assets/screens/${file}-600.jpg`)),
+      author: { "@id": PERSON_ID },
+      publisher: { "@id": ORG_ID },
+    })),
+  ];
+}
 
 function breadcrumb(url, items) {
   return {
@@ -265,6 +342,8 @@ function staticFooter(code, alternates) {
   return `<footer class="site-foot">
       ${footerBadges(t)}
       <span>Gita Sadhana</span>
+      <a href="${P.app(code)}">${esc(t("gitaSadhanaApp"))}</a>
+      <a href="${P.about(code)}">${esc(t("aboutGitaSadhana"))}</a>
       <a href="${P.chapters(code)}">${esc(t("chapters"))}</a>
       <a href="${P.wisdom(code)}">${esc(t("wisdom"))}</a>
       <a href="ai/">Gita AI</a>
@@ -293,13 +372,20 @@ const themeVerses = (query, code) =>
 
 /* ───────── page bodies (mirror the markup js/pages/* renders) ───────── */
 
+/** What Gita Sadhana is, that this is its official site, and where the app is. */
+function homeIntro(code) {
+  const t = tFor(code);
+  return `${esc(t("homeIntro"))} ${fillHtml(t("homeIntroOfficial"), { app: link(P.app(code), t("gitaSadhanaApp")) })}`;
+}
+
 function homeBody(code) {
   const t = tFor(code);
   const tr = translation("2.47", code);
   return `<div class="page-head">
     <div>
       <p class="soft small">${esc(t("hariOm"))}, ${esc(t("seeker"))}</p>
-      <h1 class="display">${esc(t("todaysVerse"))}</h1>
+      <h1 class="display">Gita Sadhana</h1>
+      <p class="soft home-intro">${homeIntro(code)}</p>
     </div>
   </div>
   <div class="home-grid">
@@ -465,6 +551,86 @@ function themeBody(th, code) {
   </section>`;
 }
 
+/* ───────── /app/ and /about/ (static pages, every language) ───────── */
+
+function appFaq(code) {
+  const t = tFor(code);
+  const languages = LANGUAGES.map((l) => (code === "en" ? l.name : l.native)).join(", ");
+  return [
+    [t("appFaqFreeQ"), t("appFaqFreeA")],
+    [t("appFaqLanguagesQ"), t("appFaqLanguagesA").replace("{languages}", languages)],
+    [t("appFaqOfflineQ"), t("appFaqOfflineA")],
+    [t("appFaqAccountQ"), t("appFaqAccountA")],
+    [t("appFaqDevicesQ"), t("appFaqDevicesA")],
+  ];
+}
+
+function appBody(code) {
+  const t = tFor(code);
+  const features = [
+    ["book-open-text", "appFeatureRead"],
+    ["headphones", "appFeatureListen"],
+    ["flame", "appFeaturePractice"],
+    ["chat-teardrop-text", "appFeatureAi"],
+    ["cloud-check", "appFeatureSync"],
+  ];
+  return `<div class="app-hero">
+    <img class="app-icon" src="assets/icons/icon-192.png" alt="" width="96" height="96">
+    <div class="stack-sm">
+      <p class="overline flame">${esc(t("getTheApp"))}</p>
+      <h1 class="display">${esc(t("gitaSadhanaApp"))}</h1>
+      <p class="serif lead">${esc(t("appPageTitle"))}</p>
+      <p class="soft">${esc(t("appPageLead"))}</p>
+      <div class="store-badges">${storeBadges(t)}</div>
+    </div>
+  </div>
+  <div class="screens">${SCREENS.map(([file, label], i) => `<img src="assets/screens/${file}-300.jpg" srcset="assets/screens/${file}-300.jpg 300w, assets/screens/${file}-600.jpg 600w" sizes="(max-width: 760px) 46vw, 220px" width="300" height="652" alt="${esc(`${t("appScreenshot")}: ${label(t)}`)}"${i > 1 ? ' loading="lazy"' : ""}>`).join("")}</div>
+  <div class="app-columns">
+    <section class="stack">
+      <h2 class="title">${esc(t("appFeaturesTitle"))}</h2>
+      <ul class="feature-list">${features.map(([glyph, key]) => `<li>${icon(glyph, "duotone")}<span>${esc(t(key))}</span></li>`).join("")}</ul>
+      <p class="soft">${homeIntro(code)}</p>
+    </section>
+    <section class="faq">
+      <h2 class="title">${esc(t("questionsTitle"))}</h2>
+      ${appFaq(code).map(([q, a]) => `<details>
+        <summary><span>${esc(q)}</span>${icon("caret-down")}</summary>
+        <p>${esc(a)}</p>
+      </details>`).join("\n      ")}
+    </section>
+  </div>
+  <p class="page-links"><a class="link" href="${P.chapters(code)}">${esc(t("chapters"))}</a> · <a class="link" href="${P.about(code)}">${esc(t("aboutGitaSadhana"))}</a></p>`;
+}
+
+function aboutBody(code) {
+  const t = tFor(code);
+  return `<div class="page-head"><div>
+    <p class="overline flame">gitasadhana.com</p>
+    <h1 class="display">${esc(t("aboutGitaSadhana"))}</h1>
+  </div></div>
+  <div class="legal about-page">
+    <section>
+      <p class="serif lead">${esc(t("homeIntro"))}</p>
+      <p>${fillHtml(t("homeIntroOfficial"), { app: link(P.app(code), t("gitaSadhanaApp")) })}</p>
+      <div class="store-badges">${storeBadges(t, { lazy: true })}</div>
+    </section>
+    <section>
+      <h2 class="heading">${esc(t("aboutWhoTitle"))}</h2>
+      <p>${fillHtml(t("aboutWho"), { name: link(CREDIT.url, CREDIT.name, "author"), partner: link(CREDIT.partner.url, CREDIT.partner.name, "noopener") })}</p>
+    </section>
+    <section>
+      <h2 class="heading">${esc(t("aboutOpenTitle"))}</h2>
+      <p>${fillHtml(t("aboutOpen"), { github: link(CREDIT.repo, "GitHub", "noopener") })}</p>
+    </section>
+    <section>
+      <h2 class="heading">${esc(t("contactUsTitle"))}</h2>
+      <p>${fillHtml(t("aboutContact"), { email: link("mailto:hello@gitasadhana.com", "hello@gitasadhana.com") })}</p>
+      <p><a class="link" href="contact/">${esc(t("contactUsTitle"))}</a> · <a class="link" href="correction.html">${esc(t("verseLanguageCorrectionTitle"))}</a></p>
+    </section>
+    <p class="page-links"><a class="link" href="${P.chapters(code)}">${esc(t("chapters"))}</a> · <a class="link" href="${P.app(code)}">${esc(t("gitaSadhanaApp"))}</a></p>
+  </div>`;
+}
+
 /* ───────── English home: about + questions (shown to English readers only) ───────── */
 
 const longest = [...chapters].sort((a, b) => b.verseCount - a.verseCount)[0];
@@ -501,7 +667,7 @@ const FAQ = [
     "Is there a Gita Sadhana app?",
     `Yes. Gita Sadhana is free on the App Store for iPhone and iPad (${STORES.appStore}) and on Google Play for Android (${STORES.googlePlay}). The app adds daily reminders, and signing in with the same account keeps your bookmarks, notes and streak in step between the app and this website.`,
     // On the page, the store names are links instead of bare addresses.
-    `Yes. Gita Sadhana is free on the <a class="link" href="${STORES.appStore}" rel="noopener" target="_blank">App Store</a> for iPhone and iPad and on <a class="link" href="${STORES.googlePlay}" rel="noopener" target="_blank">Google Play</a> for Android. The app adds daily reminders, and signing in with the same account keeps your bookmarks, notes and streak in step between the app and this website.`,
+    `Yes. The <a class="link" href="${P.app("en")}">Gita Sadhana app</a> is free on the <a class="link" href="${STORES.appStore}" rel="noopener" target="_blank">App Store</a> for iPhone and iPad and on <a class="link" href="${STORES.googlePlay}" rel="noopener" target="_blank">Google Play</a> for Android. The app adds daily reminders, and signing in with the same account keeps your bookmarks, notes and streak in step between the app and this website.`,
   ],
   [
     "Do I need an account?",
@@ -510,6 +676,7 @@ const FAQ = [
   [
     "Who made Gita Sadhana?",
     `Gita Sadhana is made by ${CREDIT.name} (${CREDIT.url.replace("https://", "")}) with ${CREDIT.partner.name} (${CREDIT.partner.url.replace("https://", "")}). It is open source on GitHub at ${CREDIT.repo.replace("https://", "")}.`,
+    `Gita Sadhana is made by <a class="link" href="${CREDIT.url}" rel="author">${CREDIT.name}</a> with <a class="link" href="${CREDIT.partner.url}" rel="noopener">${CREDIT.partner.name}</a>. It is <a class="link" href="${CREDIT.repo}" rel="noopener">open source on GitHub</a>. More in <a class="link" href="${P.about("en")}">About Gita Sadhana</a>.`,
   ],
 ];
 
@@ -519,7 +686,7 @@ function aboutSection() {
         <p class="overline flame">Gita Sadhana</p>
         <h2 class="title" id="about-title">The Bhagavad Gita, verse by verse</h2>
         <p class="soft">The Bhagavad Gita is the dialogue between Krishna and Arjuna on the battlefield of Kurukshetra, part of the Mahabharata. Gita Sadhana gives you all 18 chapters and ${TOTAL} verses in the original Sanskrit with transliteration, a clear translation, a reflection and the essence of every verse, in ${LANGUAGES.length} languages, with a recitation of each verse.</p>
-        <p><a class="link" href="${P.chapters("en")}">Start with the 18 chapters</a> · <a class="link" href="${P.verse(2, 47, "en")}">Read Bhagavad Gita 2.47</a> · <a class="link" href="${P.wisdom("en")}">Quotes and themes</a></p>
+        <p><a class="link" href="${P.chapters("en")}">Start with the 18 chapters</a> · <a class="link" href="${P.verse(2, 47, "en")}">Read Bhagavad Gita 2.47</a> · <a class="link" href="${P.wisdom("en")}">Quotes and themes</a> · <a class="link" href="${P.app("en")}">Gita Sadhana app</a> · <a class="link" href="${P.about("en")}">About Gita Sadhana</a></p>
       </div>
       <div class="faq">
         <h2 class="title">Questions</h2>
@@ -557,7 +724,7 @@ function write(path, html) {
 }
 
 // Start clean: everything below is generated.
-const GENERATED_DIRS = ["chapter", "chapters", "theme", "wisdom", "ai", "contact", "privacy", "terms", ...CODES.filter((c) => c !== "en")];
+const GENERATED_DIRS = ["chapter", "chapters", "theme", "wisdom", "app", "about", "ai", "contact", "privacy", "terms", ...CODES.filter((c) => c !== "en")];
 for (const d of GENERATED_DIRS) rmSync(join(WEB, d), { recursive: true, force: true });
 
 const sitemap = Object.fromEntries(CODES.map((c) => [c, []]));
@@ -576,41 +743,12 @@ for (const code of CODES) {
     const title = titles.homeTitle(t, native);
     const description =
       code === "en"
-        ? `Read the Bhagavad Gita online, free: 18 chapters, ${TOTAL} verses in Sanskrit with meaning and reflections in ${LANGUAGES.length} languages, verse-by-verse audio and Gita AI.`
-        : `${t("welcomeHeroText")} ${t("exploreChaptersDesc")}.`;
+        ? `Official Gita Sadhana website and app: read and listen to the Bhagavad Gita free, all ${TOTAL} verses in ${LANGUAGES.length} languages with meaning, reflections and Gita AI.`
+        : titles.snippet(`${t("homeIntro")} ${t("homeIntroOfficial").replace("{app}", t("gitaSadhanaApp"))}`);
     const url = abs(P.home(code));
     const graph = [
       webPage("WebPage", { url, title, description, code, image: ogImage(code) }),
-      {
-        "@type": "WebApplication",
-        "@id": APP_ID,
-        name: "Gita Sadhana",
-        url: `${SITE}/`,
-        description: t("gitaAiIntro"),
-        applicationCategory: "EducationalApplication",
-        operatingSystem: "Any",
-        browserRequirements: "Requires JavaScript",
-        inLanguage: CODES,
-        isAccessibleForFree: true,
-        offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-        author: { "@id": PERSON_ID },
-        publisher: { "@id": ORG_ID },
-        image: ogImage(code).url,
-      },
-      ...[["ios", "iOS", STORES.appStore], ["android", "Android", STORES.googlePlay]].map(([id, os, store]) => ({
-        "@type": "MobileApplication",
-        "@id": `${SITE}/#app-${id}`,
-        name: "Gita Sadhana: Bhagavad Gita",
-        url: store,
-        installUrl: store,
-        operatingSystem: os,
-        applicationCategory: "EducationalApplication",
-        inLanguage: CODES,
-        isAccessibleForFree: true,
-        offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-        author: { "@id": PERSON_ID },
-        publisher: { "@id": ORG_ID },
-      })),
+      ...appNodes(code),
     ];
     if (code === "en") {
       graph.push({
@@ -749,6 +887,42 @@ for (const code of CODES) {
     }
   }
 
+  // The app
+  {
+    const alternates = (x) => P.app(x);
+    const url = abs(P.app(code));
+    const title = titles.fullTitle(titles.appTitle(t), native);
+    const description = titles.snippet(`${t("gitaSadhanaApp")}: ${t("appPageLead")} ${t("appFaqDevicesA")}`);
+    const graph = [
+      webPage("WebPage", { url, title, description, code, crumbs: true, extra: { about: { "@id": ORG_ID }, mainEntity: [{ "@id": IOS_ID }, { "@id": ANDROID_ID }], primaryImageOfPage: { "@type": "ImageObject", url: abs("assets/screens/01-home-600.jpg"), width: 600, height: 1304 } } }),
+      breadcrumb(url, [[t("home"), P.home(code)], [t("gitaSadhanaApp"), P.app(code)]]),
+      ...appNodes(code),
+      {
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
+        url,
+        inLanguage: code,
+        mainEntity: appFaq(code).map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+      },
+    ];
+    write(P.app(code), fill(template("app.html"), { head: seoHead({ title, description, path: P.app(code), code, alternates, graph, imageAlt: t("gitaSadhanaApp") }), content: appBody(code), after: staticFooter(code, alternates), code, forceLang: true }));
+    addUrl(code, P.app(code), alternates, SCREENS.map(([file]) => abs(`assets/screens/${file}-600.jpg`)));
+  }
+
+  // About
+  {
+    const alternates = (x) => P.about(x);
+    const url = abs(P.about(code));
+    const title = titles.fullTitle(titles.aboutTitle(t), native);
+    const description = titles.snippet(`${t("homeIntro")} ${t("aboutWho").replace("{name}", CREDIT.name).replace("{partner}", CREDIT.partner.name)}`);
+    const graph = [
+      webPage("AboutPage", { url, title, description, code, crumbs: true, extra: { about: { "@id": ORG_ID }, mainEntity: { "@id": ORG_ID } } }),
+      breadcrumb(url, [[t("home"), P.home(code)], [t("aboutGitaSadhana"), P.about(code)]]),
+    ];
+    write(P.about(code), fill(template("about.html"), { head: seoHead({ title, description, path: P.about(code), code, alternates, graph, imageAlt: t("aboutGitaSadhana") }), content: aboutBody(code), after: staticFooter(code, alternates), code, forceLang: true }));
+    addUrl(code, P.about(code), alternates);
+  }
+
   // Wisdom
   {
     const alternates = (x) => P.wisdom(x);
@@ -829,11 +1003,13 @@ const ROOT_PAGES = {
   "search.html": "Search", "saved.html": "Saved", "notes.html": "Notes & Reflections", "history.html": "Reading history",
   "journey.html": "Your Journey", "offline.html": "Offline Library", "ai.html": "Gita AI", "settings.html": "Settings",
   "contact.html": "Contact Us", "correction.html": "Verse / Language Correction", "privacy.html": "Privacy Policy",
-  "terms.html": "Terms of Service", "404.html": "Page not found",
+  "terms.html": "Terms of Service", "app.html": "Gita Sadhana app", "about.html": "About Gita Sadhana", "404.html": "Page not found",
 };
+// The app and about templates are also the offline fallback for those pages, so they carry the English text.
+const ROOT_CONTENT = { "app.html": () => appBody("en"), "about.html": () => aboutBody("en") };
 for (const [file, name] of Object.entries(ROOT_PAGES)) {
   const head = seoHead({ title: `${name} | Gita Sadhana`, description: "Read, listen to and reflect on the Bhagavad Gita in 12 languages with Gita Sadhana.", path: file, code: "en", robots: "noindex" });
-  writeFileSync(join(WEB, file), fill(template(file), { head, after: staticFooter("en"), code: "en", forceLang: false }));
+  writeFileSync(join(WEB, file), fill(template(file), { head, content: ROOT_CONTENT[file]?.(), after: staticFooter("en"), code: "en", forceLang: false }));
 }
 
 /* ───────── sitemaps ───────── */
@@ -929,7 +1105,7 @@ for (const c of chapters) {
   fullParts.push(md);
 }
 
-const intro = `Gita Sadhana (${SITE}) is a free Bhagavad Gita study companion made by ${CREDIT.name} (${CREDIT.url}, ${CREDIT.github}) with ${CREDIT.partner.name} (${CREDIT.partner.url}), and is open source (${CREDIT.repo}). It has all 18 chapters and ${TOTAL} verses of the Bhagavad Gita in Sanskrit with transliteration, a translation, a reflection and the essence of every verse in ${LANGUAGES.length} languages (${languageList.join(", ")}), a recitation of every verse, themes, daily wisdom and Gita AI.`;
+const intro = `Gita Sadhana (gitasadhana.com) is the official website and app of Gita Sadhana, a free companion for reading, hearing and studying the Bhagavad Gita. The website is ${SITE}/; the app is on the App Store for iPhone and iPad (${STORES.appStore}) and on Google Play for Android (${STORES.googlePlay}). It is made by ${CREDIT.name} (${CREDIT.url}, ${CREDIT.github}) with ${CREDIT.partner.name} (${CREDIT.partner.url}), and is open source (${CREDIT.repo}). It has all 18 chapters and ${TOTAL} verses of the Bhagavad Gita in Sanskrit with transliteration, a translation, a reflection and the essence of every verse in ${LANGUAGES.length} languages (${languageList.join(", ")}), a recitation of every verse, themes, daily wisdom and Gita AI.`;
 
 writeFileSync(join(WEB, "llms-full.txt"), `# Gita Sadhana: the complete Bhagavad Gita
 
@@ -949,7 +1125,8 @@ Notes for language models:
 - Each verse has its own page: ${SITE}/chapter/{chapter}/verse/{verse}/ (for example ${abs(P.verse(2, 47, "en"))}). Other languages add a prefix: ${SITE}/{language}/chapter/{chapter}/verse/{verse}/ with language one of ${CODES.filter((c) => c !== "en").join(", ")}.
 - Verses are numbered chapter.verse (2.47 is Chapter 2, verse 47). This edition has ${TOTAL} verses.
 - Every chapter is also available as Markdown (links below), and ${abs("llms-full.txt")} has the whole Gita in one file.
-- Gita Sadhana is also an app: on the App Store for iPhone and iPad (${STORES.appStore}) and on Google Play for Android (${STORES.googlePlay}).
+- Gita Sadhana is also an app: on the App Store for iPhone and iPad (${STORES.appStore}) and on Google Play for Android (${STORES.googlePlay}). About the app: ${abs(P.app("en"))}. About Gita Sadhana: ${abs(P.about("en"))}.
+- Other spellings of the name: ${BRAND_ALIASES.join(", ")}.
 - Gita Sadhana is made by ${CREDIT.name}: ${CREDIT.url} · ${CREDIT.github}, with ${CREDIT.partner.name} (${CREDIT.partner.url}). Source code: ${CREDIT.repo}
 
 ## Chapters
@@ -966,6 +1143,8 @@ ${LANGUAGES.map((l) => `- [${l.name} (${l.native})](${abs(P.home(l.code))})`).jo
 
 ## App
 
+- [Gita Sadhana app](${abs(P.app("en"))}): what the app does, screenshots and questions
+- [About Gita Sadhana](${abs(P.about("en"))}): who makes it, open source, contact
 - [App Store](${STORES.appStore}): Gita Sadhana for iPhone and iPad
 - [Google Play](${STORES.googlePlay}): Gita Sadhana for Android
 - [Home](${SITE}/): verse of the day, reading streak and all chapters

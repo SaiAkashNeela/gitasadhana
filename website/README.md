@@ -64,6 +64,7 @@ Before the first deploy:
 | `bash scripts/build.sh` | Runs the two scripts below |
 | `scripts/build-website-data.mjs` | Copies Gita content from `app/src/data/` and `app/assets/gita/` into `data/`, and writes the interface strings for 12 languages (`data/i18n/`) from the app's dictionaries plus `i18n-source/web-strings.json` (web-only strings) |
 | `scripts/build-website-seo.mjs` | Pre-renders every content page in every language and writes the sitemaps, `robots.txt`, `llms.txt`, `llms-full.txt`, chapter Markdown and `humans.txt` |
+| `bun scripts/indexnow.mjs` | Sends changed pages to IndexNow after a deploy (see below) |
 | `bun scripts/build-website-og.mjs` | Draws the 1200×630 link-preview cards in `assets/og/` with Chrome (committed; rerun only when chapter names or art change) |
 | `bash scripts/build-website-images.sh` | Makes web-sized artwork and icons from the app's assets (macOS `sips`) |
 
@@ -83,6 +84,7 @@ English has no prefix; the other 11 languages add theirs (`hi`, `sa`, `te`, `ta`
 | Chapter | `/chapter/2/` | `/hi/chapter/2/` |
 | Verse | `/chapter/2/verse/47/` | `/hi/chapter/2/verse/47/` |
 | Wisdom, themes | `/wisdom/`, `/theme/devotion/` | `/hi/wisdom/`, `/hi/theme/devotion/` |
+| The app, about | `/app/`, `/about/` | `/hi/app/`, `/hi/about/` |
 | Gita AI, contact, privacy, terms | `/ai/`, `/contact/`, `/privacy/`, `/terms/` | (shown in the reader's language) |
 
 Content pages take their language from the URL; everything else (settings, saved, notes, history,
@@ -91,15 +93,23 @@ page moves to the same page in the new language. Old links such as `verse.html?v
 
 ## Search engines and AI assistants
 
-- **Pre-rendered HTML.** 8,740 pages (727 per language plus 4) carry the full text: Sanskrit,
+- **Pre-rendered HTML.** 8,764 pages (729 per language plus 4) carry the full text: Sanskrit,
   transliteration, translation, word meanings, reflection and essence. Crawlers that don't run
   JavaScript (most AI crawlers) read everything.
 - **Every page** has its title, meta description, canonical URL, `hreflang` alternates for all 12
   languages plus `x-default`, Open Graph and Twitter cards with a card image in the page's
   language, and author credit.
-- **Structured data (JSON-LD):** `Organization`, `Person` (the owner), `WebSite` with a
-  `SearchAction`, the Gita as a `Book`, plus `WebApplication`, a `MobileApplication` for each
-  store listing and `FAQPage` on the home page,
+- **Brand.** The home page's heading is "Gita Sadhana", with a short intro saying what it is,
+  that gitasadhana.com is its official website and where the app is. Every title ends with (or,
+  on home pages, starts with) "Gita Sadhana". `/app/` (the store apps, screenshots and questions)
+  and `/about/` (who makes it, open source, contact) answer searches for the name, and every
+  footer links to both. The brand's spelling in each script is the `brandName` web string.
+- **Structured data (JSON-LD):** one graph with fixed ids on every page: `Organization`
+  (`/#organization`: the brand's other spellings, logo, contact, and the store listings and GitHub
+  as `sameAs`), `Person` (`/#founder`), `WebSite` (`/#website`, with a `SearchAction`) and the
+  Gita as a `Book`; plus `WebApplication` and a `MobileApplication` for each store listing
+  (`/#app-ios`, `/#app-android`) on the home page and `/app/`, `FAQPage` on the English home page
+  and `/app/`, `AboutPage` on `/about/`,
   `Chapter` and `ItemList` on chapter pages, and `Quotation` (with its translation and recitation
   as an `AudioObject`), `Article` (reflection) and `BreadcrumbList` on verse pages.
 - **Sitemaps:** `sitemap.xml` indexes one sitemap per language (with `xhtml:link` alternates and
@@ -109,6 +119,9 @@ page moves to the same page in the new language. Old links such as `verse.html?v
 - **llms.txt** follows [llmstxt.org](https://llmstxt.org): what the site is, how verses are
   addressed, and links to every chapter. `llms-full.txt` holds the whole Gita in English, and
   every chapter is also available as Markdown at `/chapter/<n>.md`.
+- **IndexNow.** `<key>.txt` holds the IndexNow key. After a deploy,
+  `bun website/scripts/indexnow.mjs` (from the repo root, after a build) sends the key pages to
+  IndexNow; `--all` sends every URL in the sitemaps and `--dry-run` only prints them.
 - **Personal pages** (saved, notes, history, settings, search and so on) are `noindex`.
 - The English home page ends with an about section and common questions. It is written in English
   only, so it is hidden when the reader's language is another one.
@@ -132,6 +145,6 @@ js/ui.js             page shell, language menu, toasts, dialogs
 js/pages/*.js        one module per page
 sw.js                service worker (offline pages, code and art)
 vendor/phosphor/     Phosphor icon font (regular, fill, duotone)
-assets/              fonts, art, icons, link-preview cards
+assets/              fonts, art, icons, link-preview cards, app screenshots (screens/)
 scripts/             build scripts (data, pre-rendered pages, link-preview cards, images)
 ```

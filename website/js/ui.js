@@ -2,7 +2,7 @@
 import { CREDIT, SITE_URL } from "./config.js";
 import { CODES, LANGUAGES, lang, loadStrings, pageLanguage, setLanguage, t } from "./i18n.js";
 import { fullTitle } from "./titles.js";
-import { chaptersHref, homeHref, wisdomHref } from "./route.js";
+import { aboutHref, appHref, chaptersHref, homeHref, wisdomHref } from "./route.js";
 import { settings } from "./progress.js";
 import { store } from "./store.js";
 import { footerBadges, maybeShowAppPrompt, storeBadges } from "./stores.js";
@@ -90,6 +90,8 @@ function renderShell(active) {
     <footer class="site-foot">
       ${footerBadges(t)}
       <span>Gita Sadhana</span>
+      <a href="${appHref()}">${esc(t("gitaSadhanaApp"))}</a>
+      <a href="${aboutHref()}">${esc(t("aboutGitaSadhana"))}</a>
       <a href="contact/">${esc(t("contactUsTitle"))}</a>
       <a href="correction.html">${esc(t("verseLanguageCorrectionTitle"))}</a>
       <a href="privacy/">${esc(t("privacyPolicyTitle"))}</a>

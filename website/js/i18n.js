@@ -26,7 +26,7 @@ export function pageLanguage() {
   if (set && CODES.includes(set)) return set;
   const first = location.pathname.split("/").filter(Boolean)[0];
   if (CODES.includes(first)) return first;
-  return ["chapter", "chapters", "theme", "wisdom"].includes(first) ? "en" : null;
+  return ["chapter", "chapters", "theme", "wisdom", "app", "about"].includes(first) ? "en" : null;
 }
 
 function initialLanguage() {

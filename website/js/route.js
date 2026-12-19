@@ -3,6 +3,7 @@
 //   /chapter/2/           /hi/chapter/2/
 //   /chapter/2/verse/47/  /hi/chapter/2/verse/47/
 //   /theme/devotion/      /wisdom/
+//   /app/  /about/        /hi/app/  /hi/about/
 // Pages also accept the older query forms (verse.html?v=2.47) and read the path first.
 import { CODES, lang } from "./i18n.js";
 
@@ -11,6 +12,8 @@ const prefix = (code) => (code === "en" ? "" : `${code}/`);
 export const homeHref = (code = lang) => prefix(code) || "./";
 export const chaptersHref = (code = lang) => `${prefix(code)}chapters/`;
 export const wisdomHref = (code = lang) => `${prefix(code)}wisdom/`;
+export const appHref = (code = lang) => `${prefix(code)}app/`;
+export const aboutHref = (code = lang) => `${prefix(code)}about/`;
 export const chapterHref = (n, code = lang) => `${prefix(code)}chapter/${n}/`;
 export const themeHref = (slug, code = lang) => `${prefix(code)}theme/${slug}/`;
 export function verseHref(id, code = lang) {

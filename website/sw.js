@@ -3,17 +3,17 @@
 // are fetched fresh whenever there is a connection; images and fonts come from the cache.
 // Saved recitations live in their own cache ("gita-audio-v1", see js/offline.js) and are never
 // evicted here.
-const VERSION = "gita-site-v5";
+const VERSION = "gita-site-v6";
 const SHELL = [
   "./", "index.html", "chapters.html", "chapter.html", "verse.html", "search.html", "wisdom.html", "theme.html",
   "saved.html", "notes.html", "history.html", "journey.html", "offline.html", "ai.html", "settings.html",
-  "contact.html", "correction.html", "privacy.html", "terms.html", "404.html",
+  "contact.html", "correction.html", "privacy.html", "terms.html", "app.html", "about.html", "404.html",
   "css/styles.css", "manifest.webmanifest",
   "js/config.js", "js/store.js", "js/stores.js", "js/i18n.js", "js/route.js", "js/titles.js", "js/gita.js", "js/api.js", "js/auth.js", "js/progress.js", "js/ui.js", "js/player.js", "js/offline.js", "js/rich-text.js",
   "js/pages/_cards.js", "js/pages/_legal.js", "js/pages/home.js", "js/pages/chapters.js", "js/pages/chapter.js", "js/pages/verse.js",
   "js/pages/search.js", "js/pages/wisdom.js", "js/pages/theme.js", "js/pages/saved.js", "js/pages/notes.js", "js/pages/history.js",
   "js/pages/journey.js", "js/pages/offline.js", "js/pages/ai.js", "js/pages/settings.js", "js/pages/contact.js",
-  "js/pages/correction.js", "js/pages/privacy.js", "js/pages/terms.js", "js/pages/notfound.js",
+  "js/pages/correction.js", "js/pages/privacy.js", "js/pages/terms.js", "js/pages/app.js", "js/pages/about.js", "js/pages/notfound.js",
   "vendor/phosphor/regular/style.css", "vendor/phosphor/regular/Phosphor.woff2",
   "vendor/phosphor/fill/style.css", "vendor/phosphor/fill/Phosphor-Fill.woff2",
   "vendor/phosphor/duotone/style.css", "vendor/phosphor/duotone/Phosphor-Duotone.woff2",
@@ -31,7 +31,7 @@ function shellFor(path) {
   if (/^\/chapter\/\d+\/verse\/\d+\/?$/.test(rest)) return "verse.html";
   if (/^\/chapter\/\d+\/?$/.test(rest)) return "chapter.html";
   if (/^\/theme\/[a-z-]+\/?$/.test(rest)) return "theme.html";
-  const page = rest.match(/^\/(chapters|wisdom|ai|contact|privacy|terms)\/?$/)?.[1];
+  const page = rest.match(/^\/(chapters|wisdom|ai|contact|privacy|terms|app|about)\/?$/)?.[1];
   if (page) return `${page}.html`;
   return rest === "" || rest === "/" ? "index.html" : "404.html";
 }

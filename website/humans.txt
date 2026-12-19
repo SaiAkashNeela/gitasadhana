@@ -7,7 +7,7 @@ Source: https://github.com/SaiAkashNeela/gitasadhana
 Contact: hello@gitasadhana.com
 
 /* SITE */
-Last update: 2026-09-28
+Last update: 2026-12-19
 Languages: English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi, Nepali
 Standards: HTML, CSS, JavaScript (no framework)
 Fonts: Marcellus, EB Garamond, Noto Serif Devanagari

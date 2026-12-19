@@ -1,4 +1,4 @@
-import { chapterHref, chaptersHref, homeHref, verseHref, wisdomHref } from "../route.js";
+import { appHref, chapterHref, chaptersHref, homeHref, verseHref, wisdomHref } from "../route.js";
 import { allVerses, chapterThumb, getChapter, getChapters, loadGita, pickDaily, quotesFor, sceneArt, translation } from "../gita.js";
 import { lang, pick, t, tf } from "../i18n.js";
 import { completed, history, profile } from "../progress.js";
@@ -35,7 +35,8 @@ document.getElementById("page").innerHTML = `
   <div class="page-head">
     <div>
       <p class="soft small">${esc(t("hariOm"))}, ${esc(name)}</p>
-      <h1 class="display">${esc(t("todaysVerse"))}</h1>
+      <h1 class="display">Gita Sadhana</h1>
+      <p class="soft home-intro">${esc(t("homeIntro"))} ${esc(t("homeIntroOfficial")).replace("{app}", `<a class="link" href="${appHref()}">${esc(t("gitaSadhanaApp"))}</a>`)}</p>
     </div>
   </div>
 
