@@ -63,6 +63,7 @@ function Feed({ verse, chapter }: { verse?: string; chapter?: string }) {
   const [size, setSize] = useState<{ width: number; height: number } | null>(null);
   const [index, setIndex] = useState(0);
   const [hintSeen, setHintSeen] = useStored(REELS_HINT_KEY, false);
+  const [hintHidden, setHintHidden] = useState(false);
   const [sharing, setSharing] = useState<string | null>(null);
 
   const list = useRef<FlatList<number>>(null);
@@ -207,6 +208,7 @@ function Feed({ verse, chapter }: { verse?: string; chapter?: string }) {
                 onTap={audio.toggle}
                 onLike={() => {
                   tap();
+                  setHintHidden(true);
                   if (!liked) toggleFavorite(v.id);
                 }}
                 onToggleLike={() => toggleFavorite(v.id)}
@@ -229,7 +231,7 @@ function Feed({ verse, chapter }: { verse?: string; chapter?: string }) {
         />
       ) : null}
 
-      {size && !hintSeen && verses.length > 1 ? <SwipeHint language={language} bottom={insets.bottom + spacing.xxxl} /> : null}
+      {size && !hintSeen && !hintHidden && !audio.paused && verses.length > 1 ? <SwipeHint language={language} top={insets.top + spacing.sm + 44 + spacing.lg} /> : null}
 
       <Pressable
         accessibilityRole="button"

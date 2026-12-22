@@ -12,6 +12,8 @@ import { useAudio } from "@/providers/audio";
 /** Long enough to skip loading verses that are only flicked past. */
 const SETTLE_MS = 140;
 const PRELOAD_AFTER_MS = 1500;
+/** Players report short "not playing" gaps while they start and refill: a real pause lasts. */
+const OUTSIDE_PAUSE_MS = 500;
 
 /** Browsers refuse sound until the visitor has interacted with the page. */
 function soundBlocked() {
@@ -91,6 +93,7 @@ export function useReelAudio({
     if (!running) return;
     let live = false;
     let wasPlaying = false;
+    let outsidePause: ReturnType<typeof setTimeout> | undefined;
     pauseGlobal();
 
     const start = setTimeout(
@@ -108,6 +111,7 @@ export function useReelAudio({
 
     const sub = player.addListener("playbackStatusUpdate", (s) => {
       if (!live) return;
+      clearTimeout(outsidePause);
       if (s.error) {
         failed();
         return;
@@ -123,12 +127,19 @@ export function useReelAudio({
         setStartedAt(index);
       } else if (wasPlaying && !s.playing && !s.isBuffering) {
         // Paused from outside: a phone call, unplugged headphones, another app.
-        setPausedAt(index);
+        outsidePause = setTimeout(
+          () =>
+            quietly(() => {
+              if (!player.playing && !player.isBuffering) setPausedAt(index);
+            }),
+          OUTSIDE_PAUSE_MS,
+        );
       }
     });
 
     return () => {
       clearTimeout(start);
+      clearTimeout(outsidePause);
       sub.remove();
       quietly(() => player.pause());
     };

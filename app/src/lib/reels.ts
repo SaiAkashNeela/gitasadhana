@@ -58,6 +58,11 @@ export function buildReels(params: { verse?: string; chapter?: string }): ReelsO
 
 /* ───────────── Fitting a verse to a page ───────────── */
 
+/** The Sanskrit without its closing verse number ("।।2.47।।"): the reference is right above it. */
+export function sanskritOf(verse: Verse) {
+  return verse.sanskrit.replace(/।।\s*[\d.]+\s*।।\s*$/, "।।");
+}
+
 export const LINE = { sanskrit: 1.62, transliteration: 1.4, text: 1.45 } as const;
 
 /** Rough width of a string in ems. Counts Indic vowel signs by how much room they take. */
@@ -103,7 +108,8 @@ export function fitVerse({
   height,
   base,
   gap,
-  scales = [1, 0.93, 0.86, 0.79],
+  scales = [1, 0.93, 0.86, 0.79, 0.72, 0.65],
+  smallest = 13,
 }: {
   sanskrit: string;
   transliteration: string;
@@ -115,10 +121,13 @@ export function fitVerse({
   /** Space between the three blocks. */
   gap: number;
   scales?: number[];
+  smallest?: number;
 }): VerseFit {
   let last: VerseFit | null = null;
   for (const withTransliteration of transliteration ? [true, false] : [false]) {
     for (const scale of scales) {
+      // Large text may shrink further than the default size, never below what is easy to read.
+      if (last && base * scale < smallest) continue;
       const sanskritSize = base * 1.16 * scale;
       const transliterationSize = base * 0.86 * scale;
       const textSize = base * scale;

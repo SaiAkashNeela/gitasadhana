@@ -21,7 +21,7 @@ import { Icon } from "@/components/icon";
 import { OmRule } from "@/components/ornament";
 import { Text } from "@/components/text";
 import { t } from "@/i18n";
-import { art, chapterArt, getVerse, useTranslations } from "@/lib/gita";
+import { chapterArt, getVerse, useTranslations } from "@/lib/gita";
 import { markOnboardingCompleted } from "@/lib/reminders-config";
 import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
@@ -44,7 +44,7 @@ export function OnboardingReelsScreen() {
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       <View style={{ height: headerHeight, overflow: "hidden" }}>
-        <Image source={art.krishna} style={{ position: "absolute", inset: 0 }} contentFit="cover" blurRadius={18} accessible={false} />
+        <Image source={chapterArt[2]} style={{ position: "absolute", inset: -48 }} contentFit="cover" blurRadius={18} accessible={false} />
         <View style={{ position: "absolute", inset: 0, backgroundColor: "rgba(15,18,27,0.34)" }} />
         <PhonePreview language={language} height={headerHeight * 1.02} top={insets.top + spacing.sm} />
         <LinearGradient

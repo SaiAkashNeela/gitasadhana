@@ -24,10 +24,12 @@ import { Text } from "@/components/text";
 import { t } from "@/i18n";
 import { chapterArt, type Verse } from "@/lib/gita";
 import { tap } from "@/lib/haptics";
-import { fitVerse, LINE } from "@/lib/reels";
+import { fitVerse, LINE, sanskritOf } from "@/lib/reels";
 import { fonts, gutter, layout, motion, palettes, radius, spacing } from "@/theme";
 
 const RAIL = 48;
+/** How far the shade behind the words reaches above them. */
+const SHADE = 110;
 /** Pages are always dark: white and flame gold over the chapter art. */
 const gold = palettes.dark.flame;
 const textShadow = { textShadowColor: "rgba(5,6,10,0.55)", textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 6 };
@@ -99,15 +101,19 @@ export function ReelPage({
   const textWidth = column - RAIL - spacing.lg;
   // The words keep to the lower part of the page so the art stays visible above them.
   const room = size.height - insets.top - 64 - bottom;
+  const tablet = Math.min(size.width, size.height) >= 700 ? 1.25 : 1;
   const fit = fitVerse({
-    sanskrit: verse.sanskrit,
+    sanskrit: sanskritOf(verse),
     transliteration: verse.transliteration,
     text: text ?? "",
     width: textWidth,
     height: Math.min(room, Math.max(size.height * 0.62, 380)) - 76,
-    base: (fontSize + 1) * Math.min(fontScale, MAX_FONT_SCALE),
+    base: (fontSize + 1) * tablet * Math.min(fontScale, MAX_FONT_SCALE),
     gap: spacing.md,
   });
+  // The art is square: keeping it to the upper part of tall pages shows more of the scene,
+  // and sharper, than stretching it behind the words.
+  const artHeight = size.width > size.height ? size.height : Math.round(size.height * 0.72);
   // The sizes above already include the system text size.
   const fixed = { allowFontScaling: false } as const;
 
@@ -136,10 +142,14 @@ export function ReelPage({
       importantForAccessibility={active ? "auto" : "no-hide-descendants"}
       aria-hidden={!active}
     >
-      <Image source={chapterArt[verse.chapter]} style={{ position: "absolute", inset: 0 }} contentFit="cover" contentPosition="top" accessible={false} />
+      <Image source={chapterArt[verse.chapter]} style={{ position: "absolute", top: 0, left: 0, width: size.width, height: artHeight }} contentFit="cover" contentPosition="top" accessible={false} />
       <LinearGradient
-        colors={["rgba(10,12,20,0.55)", "rgba(10,12,20,0.10)", "rgba(10,12,20,0.38)", "rgba(10,12,20,0.86)", "rgba(10,12,20,0.95)"]}
-        locations={[0, 0.2, 0.4, 0.66, 1]}
+        colors={["rgba(15,18,27,0)", palettes.dark.background]}
+        style={{ position: "absolute", left: 0, right: 0, top: artHeight * 0.55, height: artHeight * 0.45 + 1 }}
+      />
+      <LinearGradient
+        colors={["rgba(15,18,27,0.50)", "rgba(15,18,27,0.05)", "rgba(15,18,27,0.10)", "rgba(15,18,27,0.40)", "rgba(15,18,27,0.70)"]}
+        locations={[0, 0.18, 0.4, 0.62, 1]}
         style={{ position: "absolute", inset: 0 }}
       />
 
@@ -180,100 +190,108 @@ export function ReelPage({
         style={{
           pointerEvents: "box-none",
           position: "absolute",
-          bottom,
-          alignSelf: "center",
-          width: column,
-          flexDirection: "row",
-          alignItems: "flex-end",
-          gap: spacing.lg,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          paddingTop: SHADE,
+          paddingBottom: bottom,
+          alignItems: "center",
         }}
       >
-        <View style={{ flex: 1, gap: spacing.md, pointerEvents: "box-none" }}>
-          <View
-            accessibilityElementsHidden
-            importantForAccessibility="no-hide-descendants"
-            aria-hidden
-            style={{ pointerEvents: "none", gap: spacing.md, maxHeight: room - 44, overflow: "hidden", justifyContent: "flex-end" }}
-          >
-            <View style={{ gap: spacing.xs }}>
-              {isDaily ? (
-                <Text variant="overline" {...fixed} style={{ color: "rgba(255,255,255,0.86)", ...textShadow }}>
-                  {t("verseOfTheDay", language)}
-                </Text>
-              ) : null}
-              <Text {...fixed} numberOfLines={1} style={{ fontFamily: fonts.display, fontSize: 17, lineHeight: 24, color: gold, ...textShadow }}>
-                {reference}
-              </Text>
-            </View>
-            <Text
-              {...fixed}
-              style={{
-                fontFamily: fonts.devanagariMedium,
-                fontSize: fit.sanskritSize,
-                lineHeight: fit.sanskritSize * LINE.sanskrit,
-                color: "#FFFFFF",
-                ...textShadow,
-              }}
+        {/* Rises with the words, so long verses stay readable over bright art. */}
+        <LinearGradient
+          colors={["rgba(15,18,27,0)", "rgba(15,18,27,0.68)", "rgba(15,18,27,0.80)"]}
+          locations={[0, 0.2, 1]}
+          style={{ pointerEvents: "none", position: "absolute", inset: 0 }}
+        />
+        <View style={{ pointerEvents: "box-none", width: column, flexDirection: "row", alignItems: "flex-end", gap: spacing.lg }}>
+          <View style={{ flex: 1, gap: spacing.md, pointerEvents: "box-none" }}>
+            <View
+              accessibilityElementsHidden
+              importantForAccessibility="no-hide-descendants"
+              aria-hidden
+              style={{ pointerEvents: "none", gap: spacing.md, maxHeight: room - 44, overflow: "hidden", justifyContent: "flex-end" }}
             >
-              {verse.sanskrit}
-            </Text>
-            {fit.transliterationLines > 0 ? (
+              <View style={{ gap: spacing.xs }}>
+                {isDaily ? (
+                  <Text variant="overline" {...fixed} style={{ color: "rgba(255,255,255,0.86)", ...textShadow }}>
+                    {t("verseOfTheDay", language)}
+                  </Text>
+                ) : null}
+                <Text {...fixed} numberOfLines={1} style={{ fontFamily: fonts.display, fontSize: 17 * tablet, lineHeight: 24 * tablet, color: gold, ...textShadow }}>
+                  {reference}
+                </Text>
+              </View>
               <Text
                 {...fixed}
-                numberOfLines={fit.transliterationLines + 1}
                 style={{
-                  fontFamily: fonts.serifItalic,
-                  fontSize: fit.transliterationSize,
-                  lineHeight: fit.transliterationSize * LINE.transliteration,
-                  color: "rgba(255,255,255,0.74)",
+                  fontFamily: fonts.devanagariMedium,
+                  fontSize: fit.sanskritSize,
+                  lineHeight: fit.sanskritSize * LINE.sanskrit,
+                  color: "#FFFFFF",
                   ...textShadow,
                 }}
               >
-                {verse.transliteration}
+                {sanskritOf(verse)}
               </Text>
-            ) : null}
-            {text ? (
-              <Text
-                {...fixed}
-                numberOfLines={fit.textLines}
-                style={{ fontFamily: fonts.serif, fontSize: fit.textSize, lineHeight: fit.textSize * LINE.text, color: "rgba(255,255,255,0.95)", ...textShadow }}
-              >
-                {text}
-              </Text>
-            ) : loadError ? null : (
-              <ActivityIndicator color="#FFFFFF" style={{ alignSelf: "flex-start" }} />
-            )}
+              {fit.transliterationLines > 0 ? (
+                <Text
+                  {...fixed}
+                  numberOfLines={fit.transliterationLines + 1}
+                  style={{
+                    fontFamily: fonts.serifItalic,
+                    fontSize: fit.transliterationSize,
+                    lineHeight: fit.transliterationSize * LINE.transliteration,
+                    color: "rgba(255,255,255,0.74)",
+                    ...textShadow,
+                  }}
+                >
+                  {verse.transliteration}
+                </Text>
+              ) : null}
+              {text ? (
+                <Text
+                  {...fixed}
+                  numberOfLines={fit.textLines}
+                  style={{ fontFamily: fonts.serif, fontSize: fit.textSize, lineHeight: fit.textSize * LINE.text, color: "rgba(255,255,255,0.95)", ...textShadow }}
+                >
+                  {text}
+                </Text>
+              ) : loadError ? null : (
+                <ActivityIndicator color="#FFFFFF" style={{ alignSelf: "flex-start" }} />
+              )}
+            </View>
+            <TextButton
+              label={text === null && loadError ? `${t("translationLoadFailed", language)} ${t("retry", language)}` : t("readFullVerse", language)}
+              onPress={text === null && loadError ? onRetry : onOpen}
+            />
           </View>
-          <TextButton
-            label={text === null && loadError ? `${t("translationLoadFailed", language)} ${t("retry", language)}` : t("readFullVerse", language)}
-            onPress={text === null && loadError ? onRetry : onOpen}
-          />
-        </View>
 
-        <View style={{ width: RAIL, gap: spacing.md, alignItems: "center" }}>
-          <RailButton
-            icon={liked ? "heartFill" : "heart"}
-            color={liked ? gold : undefined}
-            label={t("favoriteLabel", language)}
-            selected={liked}
-            onPress={onToggleLike}
-          />
-          <RailButton
-            icon={saved ? "bookmarkFill" : "bookmark"}
-            color={saved ? gold : undefined}
-            label={t("bookmarkLabel", language)}
-            selected={saved}
-            onPress={onToggleSave}
-          />
-          <RailButton icon="share" label={t("share", language)} onPress={onShare} />
-          <RailButton icon="book" label={t("openVerse", language)} onPress={onOpen} />
-          <RailButton
-            icon={soundOn ? "speaker" : "speakerOff"}
-            label={t("reelsSound", language)}
-            selected={soundOn}
-            busy={active && loading}
-            onPress={onToggleSound}
-          />
+          <View style={{ width: RAIL, gap: spacing.md, alignItems: "center" }}>
+            <RailButton
+              icon={liked ? "heartFill" : "heart"}
+              color={liked ? gold : undefined}
+              label={t("favoriteLabel", language)}
+              selected={liked}
+              onPress={onToggleLike}
+            />
+            <RailButton
+              icon={saved ? "bookmarkFill" : "bookmark"}
+              color={saved ? gold : undefined}
+              label={t("bookmarkLabel", language)}
+              selected={saved}
+              onPress={onToggleSave}
+            />
+            <RailButton icon="share" label={t("share", language)} onPress={onShare} />
+            <RailButton icon="book" label={t("openVerse", language)} onPress={onOpen} />
+            <RailButton
+              icon={soundOn ? "speaker" : "speakerOff"}
+              label={t("reelsSound", language)}
+              selected={soundOn}
+              busy={active && loading}
+              onPress={onToggleSound}
+            />
+          </View>
         </View>
       </View>
 
@@ -400,13 +418,13 @@ function HeartBurst({ x, y, onDone }: { x: number; y: number; onDone: () => void
 }
 
 /** First visit only: how to get to the next verse. Goes away with the first swipe. */
-export function SwipeHint({ language, bottom }: { language: string; bottom: number }) {
+export function SwipeHint({ language, top }: { language: string; top: number }) {
   const reduced = useReducedMotion();
   const y = useSharedValue(0);
 
   useEffect(() => {
     if (reduced) return;
-    y.set(withRepeat(withSequence(withTiming(-10, { duration: 620, easing: Easing.out(Easing.quad) }), withTiming(0, { duration: 620, easing: Easing.in(Easing.quad) })), -1));
+    y.set(withRepeat(withSequence(withTiming(-4, { duration: 620, easing: Easing.out(Easing.quad) }), withTiming(0, { duration: 620, easing: Easing.in(Easing.quad) })), -1));
   }, [reduced, y]);
 
   const bounce = useAnimatedStyle(() => ({ transform: [{ translateY: y.get() }] }));
@@ -414,24 +432,24 @@ export function SwipeHint({ language, bottom }: { language: string; bottom: numb
     <Animated.View
       entering={FadeIn.delay(600).duration(motion.slow)}
       exiting={FadeOut.duration(motion.base)}
-      style={{ pointerEvents: "none", position: "absolute", left: gutter, right: gutter, bottom, alignItems: "center" }}
+      style={{ pointerEvents: "none", position: "absolute", left: gutter, right: gutter, top, alignItems: "center" }}
     >
       <View
         style={{
+          flexDirection: "row",
           alignItems: "center",
-          gap: spacing.xs,
-          paddingTop: spacing.lg,
-          paddingBottom: spacing.md,
-          paddingHorizontal: spacing.xl,
-          borderRadius: radius.xl,
-          borderCurve: "continuous",
-          backgroundColor: "rgba(10,12,20,0.72)",
+          gap: spacing.sm,
+          paddingVertical: spacing.sm + 2,
+          paddingLeft: spacing.md,
+          paddingRight: spacing.lg,
+          borderRadius: radius.full,
+          backgroundColor: "rgba(10,12,20,0.62)",
         }}
       >
         <Animated.View style={bounce}>
-          <Icon name="chevronUp" size={26} color={gold} weight="bold" />
+          <Icon name="chevronUp" size={20} color={gold} weight="bold" />
         </Animated.View>
-        <Text variant="callout" tone="light" center maxFontSizeMultiplier={MAX_FONT_SCALE} style={{ fontWeight: "600" }}>
+        <Text variant="footnote" tone="light" maxFontSizeMultiplier={MAX_FONT_SCALE} style={{ fontWeight: "600", flexShrink: 1 }}>
           {t("reelsSwipeHint", language)}
         </Text>
       </View>

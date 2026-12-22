@@ -4,7 +4,7 @@ import { Image, Text, View } from "react-native";
 
 import { t } from "@/i18n";
 import { art, chapterArt, type Verse } from "@/lib/gita";
-import { fitVerse, LINE } from "@/lib/reels";
+import { fitVerse, LINE, sanskritOf } from "@/lib/reels";
 import { fonts, palettes } from "@/theme";
 
 const gold = palettes.dark.flame;
@@ -36,7 +36,7 @@ export function VerseImage({
   const side = 30 * u;
   const artHeight = 372 * u;
   const fit = fitVerse({
-    sanskrit: verse.sanskrit,
+    sanskrit: sanskritOf(verse),
     transliteration: "",
     text,
     width: width - side * 2,
@@ -44,6 +44,7 @@ export function VerseImage({
     base: 18.5 * u,
     gap: 14 * u,
     scales: [1, 0.92, 0.84, 0.76, 0.68, 0.6, 0.53],
+    smallest: 0,
   });
 
   return (
@@ -55,7 +56,13 @@ export function VerseImage({
         style={{ position: "absolute", top: 0, left: 0, width, height: artHeight + 1 }}
       />
 
-      <View style={{ position: "absolute", left: side, right: side, bottom: 74 * u, alignItems: "center", gap: 14 * u }}>
+      <View style={{ position: "absolute", left: 0, right: 0, bottom: 0, paddingHorizontal: side, paddingTop: 70 * u, paddingBottom: 74 * u, alignItems: "center", gap: 14 * u }}>
+        {/* Rises with the words, so long verses stay readable over the art. */}
+        <LinearGradient
+          colors={["rgba(15,18,27,0)", "rgba(15,18,27,0.62)", "rgba(15,18,27,0.80)"]}
+          locations={[0, 0.2, 1]}
+          style={{ position: "absolute", inset: 0 }}
+        />
         <Text allowFontScaling={false} style={{ fontFamily: fonts.display, fontSize: 16 * u, lineHeight: 22 * u, letterSpacing: 0.4 * u, color: gold, textAlign: "center" }}>
           {t("bhagavadGita", language)} {verse.id}
         </Text>
@@ -63,7 +70,7 @@ export function VerseImage({
           allowFontScaling={false}
           style={{ fontFamily: fonts.devanagariMedium, fontSize: fit.sanskritSize, lineHeight: fit.sanskritSize * LINE.sanskrit, color: "#FFFFFF", textAlign: "center" }}
         >
-          {verse.sanskrit}
+          {sanskritOf(verse)}
         </Text>
         <View style={{ width: 40 * u, height: u, backgroundColor: gold, opacity: 0.6 }} />
         <Text
