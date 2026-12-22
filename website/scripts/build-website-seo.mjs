@@ -113,10 +113,16 @@ const OG_LOCALE = { en: "en_IN", ne: "ne_NP" };
 const ogLocale = (code) => OG_LOCALE[code] ?? `${code}_IN`;
 const audioLang = (code) => (RECITED.includes(code) ? code : "en");
 
-function ogImage(code, chapter) {
-  const file = chapter ? `assets/og/${code}/chapter-${chapter}.jpg` : `assets/og/${code}/home.jpg`;
-  if (existsSync(join(WEB, file))) return { url: abs(file), width: 1200, height: 630 };
-  return { url: abs("assets/icons/og-image.jpg"), width: 1200, height: 1200 };
+/** The link-preview card for a page: a verse's own (English and Hindi have them), else its chapter's, else home's. */
+function ogImage(code, chapter, verse) {
+  const card = (name) => ({ file: `assets/og/${code}/${name}.jpg`, width: 1200, height: 630 });
+  const cards = [
+    ...(verse ? [{ ...card(`verse-${chapter}-${verse}`), verse: true }] : []),
+    card(chapter ? `chapter-${chapter}` : "home"),
+    { file: "assets/icons/og-image.jpg", width: 1200, height: 1200 },
+  ];
+  const { file, ...image } = cards.find((c) => existsSync(join(WEB, c.file))) ?? cards.at(-1);
+  return { url: abs(file), type: "image/jpeg", ...image };
 }
 
 const firstLine = (text) => String(text).split("\n")[0].replace(/[।|]+\s*[\d.]*\s*[।|]*\s*$/, "").trim();
@@ -271,7 +277,7 @@ const jsonLd = (graph) =>
 
 /* ───────── <head> ───────── */
 
-function seoHead({ title, description, path, code, alternates, type = "website", image, imageAlt, robots = "index", graph = [], article }) {
+function seoHead({ title, description, path, ogPath = path, code, alternates, type = "website", image, imageAlt, robots = "index", graph = [], article }) {
   const url = abs(path);
   const lines = [
     `<title>${esc(title)}</title>`,
@@ -302,8 +308,9 @@ function seoHead({ title, description, path, code, alternates, type = "website",
     `<meta property="og:site_name" content="Gita Sadhana">`,
     `<meta property="og:title" content="${esc(title)}">`,
     `<meta property="og:description" content="${esc(description)}">`,
-    `<meta property="og:url" content="${url}">`,
+    `<meta property="og:url" content="${abs(ogPath)}">`,
     `<meta property="og:image" content="${img.url}">`,
+    `<meta property="og:image:type" content="${img.type}">`,
     `<meta property="og:image:width" content="${img.width}">`,
     `<meta property="og:image:height" content="${img.height}">`,
     `<meta property="og:image:alt" content="${esc(imageAlt ?? title)}">`,
@@ -834,6 +841,7 @@ for (const code of CODES) {
       const vurl = abs(P.verse(v.chapter, v.verse, code));
       const vtitle = titles.fullTitle(titles.verseTitle(t, { chapter: v.chapter, verse: v.verse, chapterName: name }), native);
       const vdesc = titles.snippet(`${bg} ${v.id}: ${tr?.simple ?? firstLine(v.sanskrit)}`);
+      const vimage = ogImage(code, v.chapter, v.verse);
       const al = audioLang(code);
       const audio = {
         "@type": "AudioObject",
@@ -843,7 +851,7 @@ for (const code of CODES) {
         inLanguage: al,
       };
       const vgraph = [
-        webPage("WebPage", { url: vurl, title: vtitle, description: vdesc, code, image, crumbs: true, extra: { mainEntity: { "@id": `${vurl}#verse` } } }),
+        webPage("WebPage", { url: vurl, title: vtitle, description: vdesc, code, image: vimage, crumbs: true, extra: { mainEntity: { "@id": `${vurl}#verse` } } }),
         breadcrumb(vurl, [
           [t("home"), P.home(code)],
           [t("chapters"), P.chapters(code)],
@@ -875,13 +883,13 @@ for (const code of CODES) {
             mainEntityOfPage: { "@id": `${vurl}#webpage` },
             author: { "@id": ORG_ID },
             publisher: { "@id": ORG_ID },
-            image: image.url,
+            image: vimage.url,
             datePublished: PUBLISHED,
             dateModified: MODIFIED,
           }]
           : []),
       ];
-      const vhead = seoHead({ title: vtitle, description: vdesc, path: P.verse(v.chapter, v.verse, code), code, alternates: valt, type: "article", image, imageAlt: `${bg} ${v.id}`, graph: vgraph, article: { section: `${t("chapterLabel")} ${c.number}: ${name}`, tags: [bg, `${bg} ${v.id}`, name] } });
+      const vhead = seoHead({ title: vtitle, description: vdesc, path: P.verse(v.chapter, v.verse, code), code, alternates: valt, type: "article", image: vimage, imageAlt: vimage.verse ? vdesc : `${bg} ${v.id} · ${name}`, graph: vgraph, article: { section: `${t("chapterLabel")} ${c.number}: ${name}`, tags: [bg, `${bg} ${v.id}`, name] } });
       write(P.verse(v.chapter, v.verse, code), fill(template("verse.html"), { head: vhead, content: verseBody(v, c, code), after: staticFooter(code, valt), code, forceLang: true }));
       addUrl(code, P.verse(v.chapter, v.verse, code), valt);
     }
@@ -1007,8 +1015,15 @@ const ROOT_PAGES = {
 };
 // The app and about templates are also the offline fallback for those pages, so they carry the English text.
 const ROOT_CONTENT = { "app.html": () => appBody("en"), "about.html": () => aboutBody("en") };
+// og:url is the address the page is really at: the clean URL for the duplicates, home for "not found",
+// and the address without .html (where Cloudflare Pages redirects) for the app's own screens.
+const ogPathFor = (file) => {
+  const name = file.replace(".html", "");
+  if (name === "404") return "";
+  return ["chapters", "wisdom", "app", "about", ...SINGLE.map((p) => p.path.slice(0, -1))].includes(name) ? `${name}/` : name;
+};
 for (const [file, name] of Object.entries(ROOT_PAGES)) {
-  const head = seoHead({ title: `${name} | Gita Sadhana`, description: "Read, listen to and reflect on the Bhagavad Gita in 12 languages with Gita Sadhana.", path: file, code: "en", robots: "noindex" });
+  const head = seoHead({ title: `${name} | Gita Sadhana`, description: "Read, listen to and reflect on the Bhagavad Gita in 12 languages with Gita Sadhana.", path: file, ogPath: ogPathFor(file), code: "en", robots: "noindex" });
   writeFileSync(join(WEB, file), fill(template(file), { head, content: ROOT_CONTENT[file]?.(), after: staticFooter("en"), code: "en", forceLang: false }));
 }
 
