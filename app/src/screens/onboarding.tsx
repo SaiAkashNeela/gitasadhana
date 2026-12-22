@@ -18,7 +18,7 @@ export function PageDots({ index }: { index: number }) {
   const { colors } = useTheme();
   return (
     <View style={{ flexDirection: "row", justifyContent: "center", gap: spacing.sm }} accessible={false}>
-      {[0, 1].map((i) => (
+      {[0, 1, 2].map((i) => (
         <View
           key={i}
           style={{
@@ -62,7 +62,7 @@ export function OnboardingScreen() {
             justifyContent: "space-between",
           }}
         >
-          <OverlayPill label={t("back", language)} onPress={() => (router.canGoBack() ? router.back() : router.replace("/welcome"))} />
+          <OverlayPill label={t("back", language)} onPress={() => (router.canGoBack() ? router.back() : router.replace("/onboarding-reels"))} />
           <OverlayPill label={t("skip", language)} onPress={() => finish()} />
         </View>
       </View>
@@ -79,13 +79,13 @@ export function OnboardingScreen() {
 
       <View style={{ paddingHorizontal: gutter, paddingBottom: insets.bottom + spacing.lg, gap: spacing.lg, width: "100%", maxWidth: 520, alignSelf: "center" }}>
         <Button title={t("continueBtn", language)} onPress={() => finish()} />
-        <PageDots index={1} />
+        <PageDots index={2} />
       </View>
     </View>
   );
 }
 
-function OverlayPill({ label, onPress }: { label: string; onPress: () => void }) {
+export function OverlayPill({ label, onPress }: { label: string; onPress: () => void }) {
   return (
     <Pressable
       accessibilityRole="button"

@@ -7,6 +7,7 @@ import { IconButton } from "@/components/button";
 import { Icon } from "@/components/icon";
 import { Column, PageTitle, Screen, SectionHeader, useColumnInset } from "@/components/layout";
 import { ProgressRing } from "@/components/progress";
+import { ReelsCard } from "@/components/reels-card";
 import { SceneBanner } from "@/components/scene-banner";
 import { Text } from "@/components/text";
 import { pick, t } from "@/i18n";
@@ -78,6 +79,8 @@ export function HomeScreen() {
             </Text>
           </SceneBanner>
         </Pressable>
+
+        <ReelsCard />
 
         {last && lastChapter ? (
             <Pressable
