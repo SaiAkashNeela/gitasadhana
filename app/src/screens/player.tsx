@@ -12,7 +12,7 @@ import { toast } from "@/components/toast";
 import { pick, t, tf } from "@/i18n";
 import { chapterArt, getChapter, useTranslations } from "@/lib/gita";
 import { tap } from "@/lib/haptics";
-import { shareText } from "@/lib/share";
+import { shareVerseLink } from "@/lib/share";
 import { useAudio } from "@/providers/audio";
 import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
@@ -41,12 +41,7 @@ export function PlayerScreen() {
           <IconButton
             icon="share"
             label={t("share", language)}
-            onPress={() =>
-              shareText(tf("shareVerseMessage", language, { id: verse.id, text: tr.get(verse.id)?.simple ?? "" }), {
-                url: "https://gitasadhana.com",
-                copiedLabel: t("copiedToClipboardToast", language),
-              })
-            }
+            onPress={() => shareVerseLink(verse.id, language, tr.get(verse.id)?.simple ?? "")}
           />
         ) : (
           <View style={{ width: 40 }} />

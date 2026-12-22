@@ -10,6 +10,7 @@ import { CalendarBlankIcon } from "phosphor-react-native/src/icons/CalendarBlank
 import { CaretDownIcon } from "phosphor-react-native/src/icons/CaretDown";
 import { CaretLeftIcon } from "phosphor-react-native/src/icons/CaretLeft";
 import { CaretRightIcon } from "phosphor-react-native/src/icons/CaretRight";
+import { CaretUpIcon } from "phosphor-react-native/src/icons/CaretUp";
 import { ChatTeardropTextIcon } from "phosphor-react-native/src/icons/ChatTeardropText";
 import { CheckIcon } from "phosphor-react-native/src/icons/Check";
 import { CheckCircleIcon } from "phosphor-react-native/src/icons/CheckCircle";
@@ -27,7 +28,9 @@ import { HandsPrayingIcon } from "phosphor-react-native/src/icons/HandsPraying";
 import { HeadphonesIcon } from "phosphor-react-native/src/icons/Headphones";
 import { HeartIcon } from "phosphor-react-native/src/icons/Heart";
 import { HouseIcon } from "phosphor-react-native/src/icons/House";
+import { ImageIcon } from "phosphor-react-native/src/icons/Image";
 import { InfoIcon } from "phosphor-react-native/src/icons/Info";
+import { LinkSimpleIcon } from "phosphor-react-native/src/icons/LinkSimple";
 import { MagnifyingGlassIcon } from "phosphor-react-native/src/icons/MagnifyingGlass";
 import { MinusIcon } from "phosphor-react-native/src/icons/Minus";
 import { MoonIcon } from "phosphor-react-native/src/icons/Moon";
@@ -46,7 +49,9 @@ import { ShieldCheckIcon } from "phosphor-react-native/src/icons/ShieldCheck";
 import { SignOutIcon } from "phosphor-react-native/src/icons/SignOut";
 import { SkipBackIcon } from "phosphor-react-native/src/icons/SkipBack";
 import { SkipForwardIcon } from "phosphor-react-native/src/icons/SkipForward";
+import { SlideshowIcon } from "phosphor-react-native/src/icons/Slideshow";
 import { SpeakerHighIcon } from "phosphor-react-native/src/icons/SpeakerHigh";
+import { SpeakerSlashIcon } from "phosphor-react-native/src/icons/SpeakerSlash";
 import { StopCircleIcon } from "phosphor-react-native/src/icons/StopCircle";
 import { SunIcon } from "phosphor-react-native/src/icons/Sun";
 import { TextAaIcon } from "phosphor-react-native/src/icons/TextAa";
@@ -104,6 +109,7 @@ const glyphs = {
   chevronRight: { icon: CaretRightIcon },
   chevronLeft: { icon: CaretLeftIcon },
   chevronDown: { icon: CaretDownIcon },
+  chevronUp: { icon: CaretUpIcon },
   flame: { icon: FlameIcon },
   flameFill: { icon: FlameIcon, weight: "fill" },
   clock: { icon: ClockIcon },
@@ -111,6 +117,7 @@ const glyphs = {
   note: { icon: NotePencilIcon },
   language: { icon: TranslateIcon },
   speaker: { icon: SpeakerHighIcon },
+  speakerOff: { icon: SpeakerSlashIcon },
   textSize: { icon: TextAaIcon },
   plus: { icon: PlusIcon },
   minus: { icon: MinusIcon },
@@ -139,6 +146,9 @@ const glyphs = {
   stop: { icon: StopCircleIcon },
   namaste: { icon: HandsPrayingIcon },
   scroll: { icon: ScrollIcon },
+  reels: { icon: SlideshowIcon },
+  image: { icon: ImageIcon },
+  link: { icon: LinkSimpleIcon },
 } satisfies Record<string, Entry>;
 
 export type IconName = keyof typeof glyphs | "om";

@@ -12,7 +12,7 @@ import { pick, t, tf } from "@/i18n";
 import { downloadsSupported } from "@/lib/downloads";
 import { chapterArt, getChapter } from "@/lib/gita";
 import { confirm } from "@/lib/confirm";
-import { shareText } from "@/lib/share";
+import { shareText, siteUrl } from "@/lib/share";
 import { APPROX_MB_PER_VERSE } from "@/lib/audio-source";
 import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
@@ -51,7 +51,7 @@ export function ChapterScreen() {
               onPress={() =>
                 shareText(tf("shareChapterMessage", language, { n, title, summary: pick(chapter.summary, language) }), {
                   title,
-                  url: "https://gitasadhana.com",
+                  url: siteUrl.chapter(language, n),
                   copiedLabel: t("copiedToClipboardToast", language),
                 })
               }

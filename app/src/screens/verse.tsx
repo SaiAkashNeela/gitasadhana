@@ -1,5 +1,5 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -10,6 +10,7 @@ import { EmptyState } from "@/components/misc";
 import { OmRule } from "@/components/ornament";
 import { ProgressRing } from "@/components/progress";
 import { SeekBar } from "@/components/seek-bar";
+import { ShareVerseSheet } from "@/components/share-verse-sheet";
 import { Text } from "@/components/text";
 import { toast } from "@/components/toast";
 import { pick, t, tf } from "@/i18n";
@@ -18,7 +19,7 @@ import { confirm } from "@/lib/confirm";
 import { downloadsSupported } from "@/lib/downloads";
 import { adjacentVerse, getChapter, getVerse, normalizeVerseId, useTranslations } from "@/lib/gita";
 import { tap } from "@/lib/haptics";
-import { shareText } from "@/lib/share";
+import { imageSharingSupported, shareVerseLink } from "@/lib/share";
 import { useAudio } from "@/providers/audio";
 import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
@@ -36,6 +37,7 @@ export function VerseScreen() {
   const audio = useAudio();
   const tr = useTranslations(language);
   const scroll = useRef<ScrollView>(null);
+  const [sharing, setSharing] = useState(false);
 
   const isCurrent = audio.currentVerse?.id === id;
   const playing = isCurrent && audio.isPlaying;
@@ -115,13 +117,10 @@ export function VerseScreen() {
                 icon="share"
                 label={t("share", language)}
                 color={colors.inkSoft}
-                onPress={() =>
-                  shareText(tf("shareVerseMessage", language, { id, text: translation?.simple ?? "" }), {
-                    title: `${t("bhagavadGita", language)} ${id}`,
-                    url: "https://gitasadhana.com",
-                    copiedLabel: t("linkCopiedToast", language),
-                  })
-                }
+                onPress={() => {
+                  if (imageSharingSupported) setSharing(true);
+                  else void shareVerseLink(id, language, translation?.simple ?? "");
+                }}
               />
             </View>
           ),
@@ -303,6 +302,8 @@ export function VerseScreen() {
           </View>
         </View>
       </View>
+
+      <ShareVerseSheet verseId={sharing ? id : null} onClose={() => setSharing(false)} />
     </View>
   );
 }
