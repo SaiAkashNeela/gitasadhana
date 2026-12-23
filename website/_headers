@@ -11,6 +11,11 @@
 /assets/*
   Cache-Control: public, max-age=2592000
 
+# Link-preview cards. Their Cache-Control comes from /assets/* above; setting it here too would
+# join the two values.
+/assets/og/*
+  Content-Type: image/jpeg
+
 /vendor/*
   Cache-Control: public, max-age=31536000, immutable
 

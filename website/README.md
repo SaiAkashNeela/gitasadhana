@@ -61,11 +61,12 @@ Before the first deploy:
 
 | Command | What it does |
 | --- | --- |
-| `bash scripts/build.sh` | Runs the two scripts below |
+| `bash scripts/build.sh` | Runs the three scripts below |
 | `scripts/build-website-data.mjs` | Copies Gita content from `app/src/data/` and `app/assets/gita/` into `data/`, and writes the interface strings for 12 languages (`data/i18n/`) from the app's dictionaries plus `i18n-source/web-strings.json` (web-only strings) |
 | `scripts/build-website-seo.mjs` | Pre-renders every content page in every language and writes the sitemaps, `robots.txt`, `llms.txt`, `llms-full.txt`, chapter Markdown and `humans.txt` |
+| `scripts/check-og.mjs` | Checks that every built page has all its Open Graph and Twitter tags and that its card image exists; fails the build if not |
 | `bun scripts/indexnow.mjs` | Sends changed pages to IndexNow after a deploy (see below) |
-| `bun scripts/build-website-og.mjs` | Draws the 1200×630 link-preview cards in `assets/og/` with Chrome (committed; rerun only when chapter names or art change) |
+| `bun scripts/build-website-og.mjs` | Draws the 1200×630 link-preview cards in `assets/og/` with Chrome: home and chapters in 12 languages, every verse in English and Hindi (committed; rerun only when chapter names, verse text or art change; add `chapters` or `verses` to draw only those, and set `CHROME_PATH` to use another Chromium) |
 | `bash scripts/build-website-images.sh` | Makes web-sized artwork and icons from the app's assets (macOS `sips`) |
 
 The root `*.html` files are the templates: the SEO script fills their `<!-- seo -->`,
@@ -98,7 +99,9 @@ page moves to the same page in the new language. Old links such as `verse.html?v
   JavaScript (most AI crawlers) read everything.
 - **Every page** has its title, meta description, canonical URL, `hreflang` alternates for all 12
   languages plus `x-default`, Open Graph and Twitter cards with a card image in the page's
-  language, and author credit.
+  language, and author credit. English and Hindi verses have their own card (the reference, the
+  first line in Sanskrit and the start of the translation); verses in the other languages use
+  their chapter's card, and pages without a card of their own use the home card.
 - **Brand.** The home page's heading is "Gita Sadhana", with a short intro saying what it is,
   that gitasadhana.com is its official website and where the app is. Every title ends with (or,
   on home pages, starts with) "Gita Sadhana". `/app/` (the store apps, screenshots and questions)
