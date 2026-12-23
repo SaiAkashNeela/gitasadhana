@@ -230,6 +230,9 @@ function MiniReel({
 }) {
   const verse = getVerse(id)!;
   const column = width - 24 * u;
+  // Where the words start. They keep their height on every phone, so on short ones they sit higher.
+  const words = 74 + 120 * u;
+  const shade = 1 - words / height;
 
   const bar = useAnimatedStyle(() => ({
     transform: [{ translateX: (Math.min(1, Math.max(0.04, (clock.get() - at) / REST)) - 1) * column }],
@@ -248,12 +251,12 @@ function MiniReel({
     <View style={{ width, height, overflow: "hidden" }}>
       <Image source={chapterArt[verse.chapter]} style={{ position: "absolute", inset: 0 }} contentFit="cover" />
       <LinearGradient
-        colors={["rgba(10,12,20,0.25)", "rgba(10,12,20,0.05)", "rgba(10,12,20,0.78)", "rgba(10,12,20,0.92)"]}
-        locations={[0, 0.3, 0.62, 1]}
+        colors={["rgba(10,12,20,0.25)", "rgba(10,12,20,0.05)", "rgba(10,12,20,0.66)", "rgba(10,12,20,0.92)"]}
+        locations={[0, shade * 0.45, shade, 1]}
         style={{ position: "absolute", inset: 0 }}
       />
       {/* Centred in the space above the words. */}
-      <Animated.View style={[{ position: "absolute", top: 0, bottom: 74 + 120 * u, left: 0, right: 0, alignItems: "center", justifyContent: "center" }, heart]}>
+      <Animated.View style={[{ position: "absolute", top: 0, bottom: words, left: 0, right: 0, alignItems: "center", justifyContent: "center" }, heart]}>
         <Icon name="heartFill" size={62 * u} color={gold} />
       </Animated.View>
 
