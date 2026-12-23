@@ -1,7 +1,8 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 
 import app from "../src/index";
 import { signAppToken } from "../src/lib/jwt";
+import type { Sendwire } from "../src/types";
 
 // Just enough D1 for the daily counter upsert and one signed-in user.
 function fakeDb() {
@@ -23,19 +24,21 @@ function fakeDb() {
 
 function env() {
   let aiCalls = 0;
+  const send = vi.fn<Sendwire["send"]>(async () => ({ ok: true, messageId: "m1" }));
   const reply = { candidates: [{ content: { parts: [{ text: "ok" }] } }] };
   return {
     get aiCalls() {
       return aiCalls;
     },
+    send,
     bindings: {
       DB: fakeDb(),
       AI: { gateway: () => ({ run: async () => (aiCalls++, Response.json(reply)) }) },
       AI_DAILY_LIMIT: "1",
-      CLOUDFLARE_EMAIL_TOKEN: "dummy",
-      CLOUDFLARE_ACCOUNT_ID: "acct",
+      SENDWIRE: { send },
       ADMIN_EMAIL: "admin@example.test",
       EMAIL_FROM: "from@example.test",
+      EMAIL_REPLY_TO: "reply@example.test",
       APP_URL: "https://example.test",
     },
   };
@@ -43,8 +46,6 @@ function env() {
 
 const post = (path: string, body: unknown, bindings: object, headers: Record<string, string> = {}) =>
   app.request(path, { method: "POST", headers: { "Content-Type": "application/json", ...headers }, body: JSON.stringify(body) }, bindings);
-
-afterEach(() => vi.unstubAllGlobals());
 
 describe("Gita AI quota", () => {
   it("stops concurrent requests from one key at the limit", async () => {
@@ -73,19 +74,33 @@ describe("mail routes", () => {
   });
 
   it("throttle mail to one recipient", async () => {
-    vi.stubGlobal("fetch", vi.fn(async () => new Response("{}")));
     const e = env();
     const statuses = [];
     for (let i = 0; i < 4; i++) statuses.push((await post("/mail/welcome", { email: "v@example.test" }, e.bindings)).status);
     expect(statuses).toEqual([200, 200, 200, 429]);
-    // Sent through Cloudflare Email Service's REST API from the onboarded subdomain.
-    const [url, init] = vi.mocked(fetch).mock.calls[0] as unknown as [string, RequestInit];
-    expect(url).toBe("https://api.cloudflare.com/client/v4/accounts/acct/email/sending/send");
-    expect(JSON.parse(init.body as string)).toMatchObject({ to: "v@example.test", from: { address: "from@example.test" } });
+    expect(e.send).toHaveBeenCalledTimes(3);
+    expect(e.send.mock.calls[0][0]).toMatchObject({
+      from: { email: "from@example.test", name: "Gita Sadhana" },
+      to: "v@example.test",
+      replyTo: "reply@example.test",
+    });
+  });
+
+  it.each([
+    ["RECIPIENT_REJECTED", false, 400],
+    ["E_RECIPIENT_SUPPRESSED", false, 400],
+    ["RATE_LIMITED", true, 502],
+    ["E_SENDER_DOMAIN_NOT_AVAILABLE", false, 502],
+  ])("answer %s without retrying", async (code, retryable, status) => {
+    const e = env();
+    e.send.mockResolvedValue({ ok: false, error: { code, message: "internal detail", retryable } });
+    const r = await post("/mail/welcome", { email: "v@example.test" }, e.bindings);
+    expect(r.status).toBe(status);
+    expect(await r.text()).not.toContain("internal detail");
+    expect(e.send).toHaveBeenCalledTimes(1);
   });
 
   it("don't limit a signed-in user mailing their own address", async () => {
-    vi.stubGlobal("fetch", vi.fn(async () => new Response("{}")));
     const e = env();
     const token = await signAppToken("test-secret", { userId: "u1", provider: "google" });
     const bindings = { ...e.bindings, JWT_SECRET: "test-secret" };

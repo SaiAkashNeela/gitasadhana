@@ -1,9 +1,19 @@
+/** The part of the sendwire Worker's RPC interface used here (https://github.com/SaiAkashNeela/sendwire). */
+export type Sendwire = {
+  send(message: {
+    from: { email: string; name: string };
+    to: string;
+    replyTo?: string;
+    subject: string;
+    html: string;
+  }): Promise<{ ok: true; messageId: string } | { ok: false; error: { code: string; message: string; retryable: boolean } }>;
+};
+
 export type Env = {
   DB: D1Database;
   AI: Ai;
   JWT_SECRET: string;
-  CLOUDFLARE_EMAIL_TOKEN?: string;
-  CLOUDFLARE_ACCOUNT_ID: string;
+  SENDWIRE: Sendwire;
   GOOGLE_CLIENT_IDS: string;
   APPLE_BUNDLE_ID: string;
   EMAIL_FROM: string;
