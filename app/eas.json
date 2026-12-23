@@ -30,7 +30,8 @@
       "android": {
         "buildType": "app-bundle"
       },
-      "channel": "production"
+      "channel": "production",
+      "bun": "1.5.0"
     }
   },
   "submit": {
