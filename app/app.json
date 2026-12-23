@@ -10,7 +10,7 @@
     "backgroundColor": "#F4F1EA",
     "ios": {
       "bundleIdentifier": "app.gitasadhana.com",
-      "buildNumber": "8",
+      "buildNumber": "9",
       "supportsTablet": true,
       "usesAppleSignIn": true,
       "infoPlist": {
@@ -26,7 +26,7 @@
     },
     "android": {
       "package": "app.gitasadhana.com",
-      "versionCode": 8,
+      "versionCode": 9,
       "adaptiveIcon": {
         "backgroundColor": "#FEF2E0",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

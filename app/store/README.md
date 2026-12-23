@@ -6,10 +6,10 @@ Everything the App Store and Google Play ask for, ready to upload.
 | --- | --- |
 | `store.config.json` | App Store listing (name, subtitle, description, keywords, URLs, categories, age rating) for EAS Metadata |
 | `play-listing.md` | Google Play listing text to paste into Play Console |
-| `screenshots/ios-iphone-6.9/` | 6 × 1320×2868 — App Store, iPhone 6.9" (Apple scales these down for smaller iPhones) |
-| `screenshots/ios-ipad-13/` | 6 × 2064×2752 — App Store, iPad 13" (required now that the app supports iPad) |
-| `screenshots/play-phone/` | 6 × 1080×1920 — Google Play phone |
-| `screenshots/play-tablet/` | 6 × 1600×2560 — Google Play 7" and 10" tablet (use the same set for both) |
+| `screenshots/ios-iphone-6.9/` | 8 × 1320×2868 — App Store, iPhone 6.9" (Apple scales these down for smaller iPhones) |
+| `screenshots/ios-ipad-13/` | 7 × 2064×2752 — App Store, iPad 13" (required now that the app supports iPad) |
+| `screenshots/play-phone/` | 8 × 1080×1920 — Google Play phone |
+| `screenshots/play-tablet/` | 7 × 1600×2560 — Google Play 7" and 10" tablet (use the same set for both) |
 | `screenshots/play-feature-graphic.jpg` | 1024×500 — Google Play feature graphic |
 | `screenshots/play-icon.png` | 512×512 — Google Play icon |
 | `raw/` | The untouched simulator captures the cards are made from |
@@ -36,7 +36,7 @@ app id: `6833198350`.
    `xcrun simctl status_bar booted override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3`.
 2. Save captures as `raw/iphone/<name>.png` and `raw/ipad/<name>.png` with
    `xcrun simctl io booted screenshot <file>`. Names map to captions in `compose.mjs`:
-   `01-home`, `02-verse` (verse 2.47), `03-chapters`, `04-player`, `05-ai`, `06-wisdom`.
+   `01-home`, `02-verse` (verse 2.47), `03-chapters`, `04-player`, `05-ai`, `06-wisdom`, `07-reels` (Verse Reels on 2.47, opened with `gitasadhana://reels?verse=2.47` after the swipe hint is gone), `08-widgets` (iPhone only: Home Screen with the Verse of the Day widget).
 3. From `app/`: `bun --install=force store/compose.mjs` (needs Google Chrome).
 
 Play screenshots are made from the iOS captures with the status bar cropped off. Retake them on an

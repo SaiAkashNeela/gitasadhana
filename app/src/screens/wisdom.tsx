@@ -11,7 +11,7 @@ import { toast } from "@/components/toast";
 import { t, tf } from "@/i18n";
 import { pickDaily } from "@/lib/daily";
 import { quotesFor } from "@/lib/gita";
-import { shareText } from "@/lib/share";
+import { shareText, siteUrl } from "@/lib/share";
 import { wisdomThemes } from "@/lib/themes";
 import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
@@ -91,7 +91,7 @@ export function WisdomScreen() {
                   label={t("share", language)}
                   color={colors.inkFaint}
                   size={19}
-                  onPress={() => shareText(tf("shareQuoteMessage", language, { text: q.text }), { url: "https://gitasadhana.com", copiedLabel: t("copiedToClipboardToast", language) })}
+                  onPress={() => shareText(tf("shareQuoteMessage", language, { text: q.text }), { url: siteUrl.wisdom(language), copiedLabel: t("copiedToClipboardToast", language) })}
                 />
               </View>
             </View>

@@ -47,7 +47,7 @@ export function WelcomeScreen() {
       </View>
 
       <View style={{ paddingHorizontal: gutter, paddingBottom: insets.bottom + spacing.lg, gap: spacing.lg, width: "100%", maxWidth: 520, alignSelf: "center" }}>
-        <Button title={t("Continue", language)} onPress={() => router.push("/onboarding")} />
+        <Button title={t("Continue", language)} onPress={() => router.push("/onboarding-reels")} />
         <PageDots index={0} />
       </View>
     </View>

@@ -11,8 +11,8 @@
       "en-US": {
         "title": "Gita Sadhana: Bhagavad Gita",
         "subtitle": "Geeta Shloka, Audio & Meaning",
-        "promoText": "Read, hear and reflect on all 701 verses of the Bhagavad Gita in 12 languages: Sanskrit shlokas with meaning, verse-by-verse audio, widgets, reminders and Gita AI.",
-        "description": "Gita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Bookmark and favorite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "Verse Reels is here: swipe through the Bhagavad Gita one shloka at a time, with recitation and meaning. Plus home and Lock Screen widgets, and verses to share as images.",
+        "description": "Bhagavad Gita in 12 languages: all 701 Sanskrit shlokas with audio and meaning. Swipe through them in Verse Reels, and keep the Verse of the Day on your home or Lock Screen with a widget.\n\nGita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Verse Reels: swipe through the Gita full screen, one verse at a time, with its recitation\n• Bookmark and favorite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
           "gitasadhana",
           "krishna",
@@ -21,14 +21,15 @@
           "sloka",
           "hindu",
           "arjuna",
-          "srimad",
           "bhagwat",
           "geetha",
           "verse",
-          "mahabharata",
-          "yoga"
+          "daily",
+          "widget",
+          "yoga",
+          "vedic"
         ],
-        "releaseNotes": "Gita Sadhana, rebuilt: faster, calmer and now on iPad. Verse-by-verse recitation, offline downloads, 12 languages, notes, streaks and Gita AI.",
+        "releaseNotes": "• Verse Reels: swipe up through the Gita, one full-screen verse at a time, with its recitation. Double-tap a verse you love to save it.\n• Widgets: the Verse of the Day on your home or Lock Screen, and your Sadhana Streak on the home screen.\n• Sharing: send a verse as an image, or as a link that shows a preview in the chat and opens that verse.",
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
         "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
@@ -36,32 +37,34 @@
       "en-GB": {
         "title": "Gita Sadhana: Bhagavad Gita",
         "subtitle": "Geeta Shloka, Audio & Meaning",
-        "promoText": "Read, hear and reflect on all 701 verses of the Bhagavad Gita in 12 languages: Sanskrit shlokas with meaning, verse-by-verse audio, widgets, reminders and Gita AI.",
-        "description": "Gita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Bookmark and favourite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "Verse Reels is here: swipe through the Bhagavad Gita one shloka at a time, with recitation and meaning. Plus home and Lock Screen widgets, and verses to share as images.",
+        "description": "Bhagavad Gita in 12 languages: all 701 Sanskrit shlokas with audio and meaning. Swipe through them in Verse Reels, and keep the Verse of the Day on your home or Lock Screen with a widget.\n\nGita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Verse Reels: swipe through the Gita full screen, one verse at a time, with its recitation\n• Bookmark and favourite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
           "gitasadhana",
-          "krishna",
-          "sanskrit",
-          "shlok",
-          "sloka",
-          "hindu",
-          "arjuna",
-          "srimad",
           "bhagwat",
           "geetha",
+          "shlok",
+          "sloka",
+          "saar",
+          "krishna",
           "hindi",
           "telugu",
-          "tamil"
+          "tamil",
+          "kannada",
+          "marathi",
+          "widget",
+          "daily"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• Verse Reels: swipe up through the Gita, one full-screen verse at a time, with its recitation. Double-tap a verse you love to save it.\n• Widgets: the Verse of the Day on your home or Lock Screen, and your Sadhana Streak on the home screen.\n• Sharing: send a verse as an image, or as a link that shows a preview in the chat and opens that verse."
       },
       "en-AU": {
         "title": "Gita Sadhana: Bhagavad Gita",
         "subtitle": "Geeta Shloka, Audio & Meaning",
-        "promoText": "Read, hear and reflect on all 701 verses of the Bhagavad Gita in 12 languages: Sanskrit shlokas with meaning, verse-by-verse audio, widgets, reminders and Gita AI.",
-        "description": "Gita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Bookmark and favourite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "Verse Reels is here: swipe through the Bhagavad Gita one shloka at a time, with recitation and meaning. Plus home and Lock Screen widgets, and verses to share as images.",
+        "description": "Bhagavad Gita in 12 languages: all 701 Sanskrit shlokas with audio and meaning. Swipe through them in Verse Reels, and keep the Verse of the Day on your home or Lock Screen with a widget.\n\nGita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Verse Reels: swipe through the Gita full screen, one verse at a time, with its recitation\n• Bookmark and favourite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
           "gitasadhana",
           "krishna",
@@ -70,22 +73,24 @@
           "sloka",
           "hindu",
           "arjuna",
-          "srimad",
           "bhagwat",
           "geetha",
           "verse",
-          "mahabharata",
-          "yoga"
+          "daily",
+          "widget",
+          "yoga",
+          "vedic"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• Verse Reels: swipe up through the Gita, one full-screen verse at a time, with its recitation. Double-tap a verse you love to save it.\n• Widgets: the Verse of the Day on your home or Lock Screen, and your Sadhana Streak on the home screen.\n• Sharing: send a verse as an image, or as a link that shows a preview in the chat and opens that verse."
       },
       "en-CA": {
         "title": "Gita Sadhana: Bhagavad Gita",
         "subtitle": "Geeta Shloka, Audio & Meaning",
-        "promoText": "Read, hear and reflect on all 701 verses of the Bhagavad Gita in 12 languages: Sanskrit shlokas with meaning, verse-by-verse audio, widgets, reminders and Gita AI.",
-        "description": "Gita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Bookmark and favorite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "Verse Reels is here: swipe through the Bhagavad Gita one shloka at a time, with recitation and meaning. Plus home and Lock Screen widgets, and verses to share as images.",
+        "description": "Bhagavad Gita in 12 languages: all 701 Sanskrit shlokas with audio and meaning. Swipe through them in Verse Reels, and keep the Verse of the Day on your home or Lock Screen with a widget.\n\nGita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.\n\nAll 18 chapters and 701 verses of the Srimad Bhagavad Gita, each with the Sanskrit shloka, transliteration, word-by-word meanings, a translation, a reflection and its essence. Read the Gita in English, Hindi, Sanskrit, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, and switch any time.\n\nLISTEN TO EVERY SHLOKA\n• Verse-by-verse Sanskrit recitation that moves on to the next verse by itself\n• Slow down or speed up, repeat a verse, and control the audio from the lock screen\n• Download a verse, a chapter or the whole Bhagavad Gita to listen offline\n\nREAD AND REFLECT\n• Clean, distraction-free reading with Sanskrit set in a beautiful Devanagari typeface\n• Verse Reels: swipe through the Gita full screen, one verse at a time, with its recitation\n• Bookmark and favorite verses, and keep your own notes on any verse\n• Wisdom themes gather the verses on devotion, duty, peace of mind and more\n• Search across every chapter and verse\n\nBUILD A DAILY SADHANA\n• A verse of the day and gentle daily reminders at the time you choose\n• Reading streaks, a calendar of your practice and a history of what you read\n• Home screen widgets for the Verse of the Day and your Sadhana Streak\n• Pick up where you left off\n\nGITA AI\nAsk a question about life, duty, peace or any teaching of the Gita and get a thoughtful answer drawn from the verses, in your language.\n\nTHE GITA IN YOUR LANGUAGE\nRead the meaning of every shloka in Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Gujarati, Marathi, Punjabi or Nepali, alongside the original Sanskrit and English. Whether you know it as the Bhagavad Gita, the Bhagavad Geeta or simply the Gita, every verse is here with its meaning.\n\nYOURS, EVERYWHERE\nEverything in the Gita Sadhana app works without an account. Sign in with Apple or Google to back up your bookmarks, notes and streak and use them on another device or at gitasadhana.com.\n\nLight and dark themes, large and comfortable text, and a layout made for both iPhone and iPad.\n\nFree, with no ads.\n\nMade by Sai Akash Neela (saiakashneela.com) with GeeksDesigns (geeksdesigns.com). Gita Sadhana is open source: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
           "gitasadhana",
           "krishna",
@@ -94,199 +99,218 @@
           "sloka",
           "hindu",
           "arjuna",
-          "srimad",
           "bhagwat",
           "geetha",
           "verse",
-          "mahabharata",
-          "yoga"
+          "daily",
+          "widget",
+          "yoga",
+          "vedic"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• Verse Reels: swipe up through the Gita, one full-screen verse at a time, with its recitation. Double-tap a verse you love to save it.\n• Widgets: the Verse of the Day on your home or Lock Screen, and your Sadhana Streak on the home screen.\n• Sharing: send a verse as an image, or as a link that shows a preview in the chat and opens that verse."
       },
       "hi": {
         "title": "Gita Sadhana: भगवद गीता हिंदी",
         "subtitle": "संस्कृत श्लोक, ऑडियो और अर्थ",
-        "promoText": "सभी 701 श्लोक संस्कृत, हिंदी अर्थ और श्लोक-दर-श्लोक ऑडियो के साथ। आज का श्लोक, दैनिक रिमाइंडर, विजेट और Gita AI — पूरी तरह मुफ़्त।",
-        "description": "Gita Sadhana भगवद गीता — कुरुक्षेत्र में भगवान श्रीकृष्ण का अर्जुन को दिया उपदेश — को पढ़ने, सुनने और जीवन में उतारने का एक शांत, भक्तिमय साथी है।\n\nश्रीमद्भगवद्गीता के सभी 18 अध्याय और 701 श्लोक, हर श्लोक के साथ संस्कृत मूल पाठ, लिप्यंतरण, शब्दार्थ, अनुवाद, चिंतन और सार। गीता को हिंदी, संस्कृत, अंग्रेज़ी, तेलुगु, तमिल, कन्नड़, मलयालम, बांग्ला, गुजराती, मराठी, पंजाबी या नेपाली में पढ़ें और जब चाहें भाषा बदलें।\n\nहर श्लोक सुनें\n• श्लोक-दर-श्लोक संस्कृत पाठ (ऑडियो), जो अपने-आप अगले श्लोक पर चला जाता है\n• गति धीमी या तेज़ करें, श्लोक दोहराएँ और लॉक स्क्रीन से ही ऑडियो नियंत्रित करें\n• एक श्लोक, एक अध्याय या पूरी गीता डाउनलोड करें और बिना इंटरनेट के सुनें\n\nपढ़ें और मनन करें\n• साफ़-सुथरा, बिना व्यवधान का पठन, सुंदर देवनागरी अक्षरों में संस्कृत\n• श्लोकों को बुकमार्क करें, पसंदीदा में रखें और किसी भी श्लोक पर अपने नोट्स लिखें\n• ज्ञान-विषय: भक्ति, कर्तव्य, मन की शांति आदि पर श्लोक एक ही जगह\n• सभी अध्यायों और श्लोकों में खोजें\n\nअपनी दैनिक साधना\n• आज का श्लोक और आपके चुने हुए समय पर दैनिक रिमाइंडर\n• पढ़ने की स्ट्रीक, आपकी साधना का कैलेंडर और आपने क्या पढ़ा उसका इतिहास\n• होम स्क्रीन विजेट: आज का श्लोक और आपकी साधना स्ट्रीक\n• जहाँ छोड़ा था, वहीं से आगे पढ़ें\n\nGITA AI\nजीवन, कर्तव्य, शांति या गीता की किसी भी शिक्षा के बारे में प्रश्न पूछें और श्लोकों पर आधारित विचारपूर्ण उत्तर अपनी भाषा में पाएँ।\n\nहिंदी में भगवद गीता\nहर श्लोक का हिंदी अर्थ, मूल संस्कृत के साथ। आप इसे भगवद गीता कहें, भगवद्गीता कहें या केवल गीता — हर श्लोक यहाँ अपने अर्थ के साथ है।\n\nहर जगह आपके साथ\nGita Sadhana ऐप की हर सुविधा बिना अकाउंट के चलती है। Apple या Google से साइन इन करके अपने बुकमार्क, नोट्स और स्ट्रीक का बैकअप लें और उन्हें दूसरे डिवाइस पर या gitasadhana.com पर इस्तेमाल करें।\n\nलाइट और डार्क थीम, बड़ा और आरामदायक टेक्स्ट, और iPhone व iPad दोनों के लिए बना लेआउट।\n\nपूरी तरह मुफ़्त, कोई विज्ञापन नहीं।\n\nSai Akash Neela द्वारा GeeksDesigns के साथ बनाया गया। Gita Sadhana ओपन सोर्स है: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "श्लोक रील्स आ गया है: स्वाइप करें और भगवद गीता का एक-एक श्लोक पाठ और अर्थ के साथ पढ़ें। साथ में होम और लॉक स्क्रीन विजेट, और श्लोक को चित्र के रूप में साझा करना।",
+        "description": "भगवद गीता हिंदी में: सभी 701 संस्कृत श्लोक, ऑडियो और अर्थ के साथ। श्लोक रील्स में स्वाइप करते हुए एक-एक श्लोक पढ़ें और सुनें, और विजेट से आज का श्लोक अपनी होम या लॉक स्क्रीन पर रखें।\n\nGita Sadhana भगवद गीता — कुरुक्षेत्र में भगवान श्रीकृष्ण का अर्जुन को दिया उपदेश — को पढ़ने, सुनने और जीवन में उतारने का एक शांत, भक्तिमय साथी है।\n\nश्रीमद्भगवद्गीता के सभी 18 अध्याय और 701 श्लोक, हर श्लोक के साथ संस्कृत मूल पाठ, लिप्यंतरण, शब्दार्थ, अनुवाद, चिंतन और सार। गीता को हिंदी, संस्कृत, अंग्रेज़ी, तेलुगु, तमिल, कन्नड़, मलयालम, बांग्ला, गुजराती, मराठी, पंजाबी या नेपाली में पढ़ें और जब चाहें भाषा बदलें।\n\nहर श्लोक सुनें\n• श्लोक-दर-श्लोक संस्कृत पाठ (ऑडियो), जो अपने-आप अगले श्लोक पर चला जाता है\n• गति धीमी या तेज़ करें, श्लोक दोहराएँ और लॉक स्क्रीन से ही ऑडियो नियंत्रित करें\n• एक श्लोक, एक अध्याय या पूरी गीता डाउनलोड करें और बिना इंटरनेट के सुनें\n\nपढ़ें और मनन करें\n• साफ़-सुथरा, बिना व्यवधान का पठन, सुंदर देवनागरी अक्षरों में संस्कृत\n• श्लोक रील्स: पूरी स्क्रीन पर स्वाइप करते हुए एक-एक श्लोक पढ़ें और उसका पाठ सुनें\n• श्लोकों को बुकमार्क करें, पसंदीदा में रखें और किसी भी श्लोक पर अपने नोट्स लिखें\n• ज्ञान-विषय: भक्ति, कर्तव्य, मन की शांति आदि पर श्लोक एक ही जगह\n• सभी अध्यायों और श्लोकों में खोजें\n\nअपनी दैनिक साधना\n• आज का श्लोक और आपके चुने हुए समय पर दैनिक रिमाइंडर\n• पढ़ने की स्ट्रीक, आपकी साधना का कैलेंडर और आपने क्या पढ़ा उसका इतिहास\n• होम स्क्रीन विजेट: आज का श्लोक और आपकी साधना स्ट्रीक\n• जहाँ छोड़ा था, वहीं से आगे पढ़ें\n\nGITA AI\nजीवन, कर्तव्य, शांति या गीता की किसी भी शिक्षा के बारे में प्रश्न पूछें और श्लोकों पर आधारित विचारपूर्ण उत्तर अपनी भाषा में पाएँ।\n\nहिंदी में भगवद गीता\nहर श्लोक का हिंदी अर्थ, मूल संस्कृत के साथ। आप इसे भगवद गीता कहें, भगवद्गीता कहें या केवल गीता — हर श्लोक यहाँ अपने अर्थ के साथ है।\n\nहर जगह आपके साथ\nGita Sadhana ऐप की हर सुविधा बिना अकाउंट के चलती है। Apple या Google से साइन इन करके अपने बुकमार्क, नोट्स और स्ट्रीक का बैकअप लें और उन्हें दूसरे डिवाइस पर या gitasadhana.com पर इस्तेमाल करें।\n\nलाइट और डार्क थीम, बड़ा और आरामदायक टेक्स्ट, और iPhone व iPad दोनों के लिए बना लेआउट।\n\nपूरी तरह मुफ़्त, कोई विज्ञापन नहीं।\n\nSai Akash Neela द्वारा GeeksDesigns के साथ बनाया गया। Gita Sadhana ओपन सोर्स है: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
-          "bhagavad",
+          "bhagwat",
           "geeta",
           "hindi",
-          "krishna",
           "shlok",
-          "arjuna",
-          "कृष्ण",
-          "भगवद्गीता"
+          "saar",
+          "krishna",
+          "path",
+          "भगवत",
+          "सार",
+          "उपदेश",
+          "कृष्ण"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• श्लोक रील्स: ऊपर स्वाइप करें और पूरी स्क्रीन पर एक-एक श्लोक उसके पाठ के साथ पढ़ें। जो श्लोक मन को छू जाए, उस पर दो बार टैप करके उसे पसंदीदा में रखें।\n• विजेट: आज का श्लोक होम या लॉक स्क्रीन पर, और आपकी साधना स्ट्रीक होम स्क्रीन पर।\n• साझा करें: श्लोक को चित्र के रूप में भेजें, या ऐसा लिंक भेजें जो चैट में प्रीव्यू दिखाता है और वही श्लोक खोलता है।"
       },
       "te-IN": {
         "title": "Gita Sadhana: భగవద్గీత తెలుగు",
         "subtitle": "సంస్కృత శ్లోకాలు, ఆడియో, అర్థం",
-        "promoText": "701 శ్లోకాలు సంస్కృతం, తెలుగు అర్థం, శ్లోకం వారీ ఆడియోతో. రోజుకో శ్లోకం, రిమైండర్లు, విడ్జెట్‌లు, Gita AI — పూర్తిగా ఉచితం.",
-        "description": "Gita Sadhana భగవద్గీతను చదవడానికి, వినడానికి, జీవితంలో ఆచరించడానికి ఒక ప్రశాంతమైన, భక్తిపూర్ణమైన తోడు. కురుక్షేత్రంలో శ్రీకృష్ణుడు అర్జునుడికి చేసిన ఉపదేశమే భగవద్గీత.\n\nశ్రీమద్భగవద్గీతలోని మొత్తం 18 అధ్యాయాలు, 701 శ్లోకాలు — ప్రతి శ్లోకానికి సంస్కృత మూలం, లిప్యంతరీకరణ, ప్రతిపదార్థం, అనువాదం, చింతన మరియు సారాంశం. గీతను తెలుగు, సంస్కృతం, హిందీ, ఇంగ్లీష్, తమిళం, కన్నడం, మలయాళం, బెంగాలీ, గుజరాతీ, మరాఠీ, పంజాబీ లేదా నేపాలీ భాషల్లో చదవండి; ఎప్పుడైనా భాష మార్చుకోండి.\n\nప్రతి శ్లోకాన్ని వినండి\n• శ్లోకం తర్వాత శ్లోకం సంస్కృత పఠనం (ఆడియో), తర్వాతి శ్లోకానికి తనంతట తానే వెళ్తుంది\n• వేగం తగ్గించండి లేదా పెంచండి, శ్లోకాన్ని మళ్లీ మళ్లీ వినండి, లాక్ స్క్రీన్ నుంచే ఆడియో నియంత్రించండి\n• ఒక శ్లోకం, ఒక అధ్యాయం లేదా మొత్తం గీతను డౌన్‌లోడ్ చేసి ఇంటర్నెట్ లేకుండా వినండి\n\nచదవండి, మననం చేయండి\n• అంతరాయం లేని, శుభ్రమైన పఠనం; అందమైన దేవనాగరి అక్షరాల్లో సంస్కృతం\n• శ్లోకాలను బుక్‌మార్క్ చేయండి, ఇష్టమైనవిగా గుర్తించండి, ఏ శ్లోకంపైనైనా మీ నోట్స్ రాసుకోండి\n• జ్ఞాన అంశాలు: భక్తి, కర్తవ్యం, మనశ్శాంతి వంటి విషయాలపై శ్లోకాలు ఒకేచోట\n• అన్ని అధ్యాయాలు, శ్లోకాల్లో వెతకండి\n\nరోజువారీ సాధన\n• రోజుకో శ్లోకం, మీరు ఎంచుకున్న సమయానికి రోజువారీ రిమైండర్లు\n• పఠన స్ట్రీక్, మీ సాధన క్యాలెండర్, మీరు చదివిన వాటి చరిత్ర\n• హోమ్ స్క్రీన్ విడ్జెట్‌లు: ఈ రోజు శ్లోకం, మీ సాధన స్ట్రీక్\n• ఆపిన చోటు నుంచే మళ్లీ కొనసాగించండి\n\nGITA AI\nజీవితం, కర్తవ్యం, శాంతి లేదా గీతలోని ఏ బోధన గురించైనా ప్రశ్న అడగండి; శ్లోకాల ఆధారంగా ఆలోచనాత్మకమైన సమాధానాన్ని మీ భాషలోనే పొందండి.\n\nతెలుగులో భగవద్గీత\nప్రతి శ్లోకానికి తెలుగు అర్థం, మూల సంస్కృతంతో పాటు. భగవద్గీత అన్నా, గీత అన్నా — ప్రతి శ్లోకం దాని అర్థంతో సహా ఇక్కడ ఉంది.\n\nఎక్కడైనా మీతోనే\nGita Sadhana యాప్‌లోని ప్రతి ఫీచర్ అకౌంట్ లేకుండానే పనిచేస్తుంది. Apple లేదా Googleతో సైన్ ఇన్ చేసి మీ బుక్‌మార్క్‌లు, నోట్స్, స్ట్రీక్‌ను బ్యాకప్ చేసుకోండి; వాటిని మరో పరికరంలో లేదా gitasadhana.comలో వాడుకోండి.\n\nలైట్, డార్క్ థీమ్‌లు, పెద్దగా సౌకర్యంగా చదవగలిగే అక్షరాలు, iPhone మరియు iPad రెండింటికీ తగిన లేఅవుట్.\n\nపూర్తిగా ఉచితం, ప్రకటనలు లేవు.\n\nSai Akash Neela, GeeksDesigns కలిసి రూపొందించారు. Gita Sadhana ఓపెన్ సోర్స్: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "శ్లోక రీల్స్ వచ్చేసింది: స్వైప్ చేస్తూ భగవద్గీతలోని ఒక్కో శ్లోకాన్ని పఠనం, అర్థంతో చదవండి. హోమ్, లాక్ స్క్రీన్ విడ్జెట్‌లు; శ్లోకాన్ని చిత్రంగా షేర్ చేసే సౌకర్యం కూడా.",
+        "description": "భగవద్గీత తెలుగులో: 701 సంస్కృత శ్లోకాలు, ఆడియో, అర్థంతో. శ్లోక రీల్స్‌లో స్వైప్ చేస్తూ ఒక్కో శ్లోకాన్ని చదవండి, వినండి; విడ్జెట్‌తో ఈ రోజు శ్లోకాన్ని మీ హోమ్ లేదా లాక్ స్క్రీన్‌పై చూడండి.\n\nGita Sadhana భగవద్గీతను చదవడానికి, వినడానికి, జీవితంలో ఆచరించడానికి ఒక ప్రశాంతమైన, భక్తిపూర్ణమైన తోడు. కురుక్షేత్రంలో శ్రీకృష్ణుడు అర్జునుడికి చేసిన ఉపదేశమే భగవద్గీత.\n\nశ్రీమద్భగవద్గీతలోని మొత్తం 18 అధ్యాయాలు, 701 శ్లోకాలు — ప్రతి శ్లోకానికి సంస్కృత మూలం, లిప్యంతరీకరణ, ప్రతిపదార్థం, అనువాదం, చింతన మరియు సారాంశం. గీతను తెలుగు, సంస్కృతం, హిందీ, ఇంగ్లీష్, తమిళం, కన్నడం, మలయాళం, బెంగాలీ, గుజరాతీ, మరాఠీ, పంజాబీ లేదా నేపాలీ భాషల్లో చదవండి; ఎప్పుడైనా భాష మార్చుకోండి.\n\nప్రతి శ్లోకాన్ని వినండి\n• శ్లోకం తర్వాత శ్లోకం సంస్కృత పఠనం (ఆడియో), తర్వాతి శ్లోకానికి తనంతట తానే వెళ్తుంది\n• వేగం తగ్గించండి లేదా పెంచండి, శ్లోకాన్ని మళ్లీ మళ్లీ వినండి, లాక్ స్క్రీన్ నుంచే ఆడియో నియంత్రించండి\n• ఒక శ్లోకం, ఒక అధ్యాయం లేదా మొత్తం గీతను డౌన్‌లోడ్ చేసి ఇంటర్నెట్ లేకుండా వినండి\n\nచదవండి, మననం చేయండి\n• అంతరాయం లేని, శుభ్రమైన పఠనం; అందమైన దేవనాగరి అక్షరాల్లో సంస్కృతం\n• శ్లోక రీల్స్: పూర్తి స్క్రీన్‌లో స్వైప్ చేస్తూ ఒక్కో శ్లోకాన్ని చదవండి, దాని పఠనం వినండి\n• శ్లోకాలను బుక్‌మార్క్ చేయండి, ఇష్టమైనవిగా గుర్తించండి, ఏ శ్లోకంపైనైనా మీ నోట్స్ రాసుకోండి\n• జ్ఞాన అంశాలు: భక్తి, కర్తవ్యం, మనశ్శాంతి వంటి విషయాలపై శ్లోకాలు ఒకేచోట\n• అన్ని అధ్యాయాలు, శ్లోకాల్లో వెతకండి\n\nరోజువారీ సాధన\n• రోజుకో శ్లోకం, మీరు ఎంచుకున్న సమయానికి రోజువారీ రిమైండర్లు\n• పఠన స్ట్రీక్, మీ సాధన క్యాలెండర్, మీరు చదివిన వాటి చరిత్ర\n• హోమ్ స్క్రీన్ విడ్జెట్‌లు: ఈ రోజు శ్లోకం, మీ సాధన స్ట్రీక్\n• ఆపిన చోటు నుంచే మళ్లీ కొనసాగించండి\n\nGITA AI\nజీవితం, కర్తవ్యం, శాంతి లేదా గీతలోని ఏ బోధన గురించైనా ప్రశ్న అడగండి; శ్లోకాల ఆధారంగా ఆలోచనాత్మకమైన సమాధానాన్ని మీ భాషలోనే పొందండి.\n\nతెలుగులో భగవద్గీత\nప్రతి శ్లోకానికి తెలుగు అర్థం, మూల సంస్కృతంతో పాటు. భగవద్గీత అన్నా, గీత అన్నా — ప్రతి శ్లోకం దాని అర్థంతో సహా ఇక్కడ ఉంది.\n\nఎక్కడైనా మీతోనే\nGita Sadhana యాప్‌లోని ప్రతి ఫీచర్ అకౌంట్ లేకుండానే పనిచేస్తుంది. Apple లేదా Googleతో సైన్ ఇన్ చేసి మీ బుక్‌మార్క్‌లు, నోట్స్, స్ట్రీక్‌ను బ్యాకప్ చేసుకోండి; వాటిని మరో పరికరంలో లేదా gitasadhana.comలో వాడుకోండి.\n\nలైట్, డార్క్ థీమ్‌లు, పెద్దగా సౌకర్యంగా చదవగలిగే అక్షరాలు, iPhone మరియు iPad రెండింటికీ తగిన లేఅవుట్.\n\nపూర్తిగా ఉచితం, ప్రకటనలు లేవు.\n\nSai Akash Neela, GeeksDesigns కలిసి రూపొందించారు. Gita Sadhana ఓపెన్ సోర్స్: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
           "bhagavad",
+          "bhagavath",
           "geetha",
-          "geeta",
           "telugu",
-          "krishna",
           "slokam",
-          "sanskrit",
+          "krishna",
+          "audio",
           "కృష్ణ",
-          "గీత"
+          "గీత",
+          "భగవత్"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• శ్లోక రీల్స్: పైకి స్వైప్ చేస్తూ పూర్తి స్క్రీన్‌లో ఒక్కో శ్లోకాన్ని పఠనంతో పాటు చదవండి. నచ్చిన శ్లోకంపై రెండుసార్లు నొక్కి ఇష్టమైనవాటిలో ఉంచుకోండి.\n• విడ్జెట్‌లు: ఈ రోజు శ్లోకం హోమ్ లేదా లాక్ స్క్రీన్‌పై, మీ సాధన స్ట్రీక్ హోమ్ స్క్రీన్‌పై.\n• షేర్ చేయండి: శ్లోకాన్ని చిత్రంగా పంపండి, లేదా చాట్‌లో ప్రివ్యూ చూపించి అదే శ్లోకాన్ని తెరిచే లింక్‌గా పంపండి."
       },
       "ta-IN": {
         "title": "Gita Sadhana: பகவத் கீதை தமிழ்",
         "subtitle": "ஸ்லோகங்கள், ஆடியோ, பொருள்",
-        "promoText": "701 ஸ்லோகங்கள் சமஸ்கிருதம், தமிழ் பொருள், ஸ்லோக வாரியான ஆடியோவுடன். இன்றைய ஸ்லோகம், நினைவூட்டல்கள், விட்ஜெட்டுகள், Gita AI — முற்றிலும் இலவசம்.",
-        "description": "Gita Sadhana என்பது பகவத் கீதையைப் படிக்கவும், கேட்கவும், வாழ்வில் கடைப்பிடிக்கவும் உதவும் அமைதியான, பக்திமயமான துணை. குருக்ஷேத்திரத்தில் ஸ்ரீ கிருஷ்ணர் அர்ஜுனனுக்கு அருளிய உபதேசமே பகவத் கீதை.\n\nஸ்ரீமத் பகவத் கீதையின் 18 அத்தியாயங்கள், 701 ஸ்லோகங்கள் — ஒவ்வொரு ஸ்லோகத்துக்கும் சமஸ்கிருத மூலம், ஒலிபெயர்ப்பு, பதவுரை, மொழிபெயர்ப்பு, சிந்தனை மற்றும் சாரம். கீதையைத் தமிழ், சமஸ்கிருதம், ஆங்கிலம், இந்தி, தெலுங்கு, கன்னடம், மலையாளம், வங்காளம், குஜராத்தி, மராத்தி, பஞ்சாபி அல்லது நேபாளி மொழியில் படியுங்கள்; எப்போது வேண்டுமானாலும் மொழியை மாற்றலாம்.\n\nஒவ்வொரு ஸ்லோகத்தையும் கேளுங்கள்\n• ஸ்லோகம் ஸ்லோகமாக சமஸ்கிருத பாராயணம் (ஆடியோ); தானாகவே அடுத்த ஸ்லோகத்துக்குச் செல்லும்\n• வேகத்தைக் குறைக்கலாம் அல்லது கூட்டலாம், ஒரு ஸ்லோகத்தை மீண்டும் மீண்டும் கேட்கலாம், லாக் ஸ்கிரீனிலிருந்தே ஆடியோவைக் கட்டுப்படுத்தலாம்\n• ஒரு ஸ்லோகம், ஒரு அத்தியாயம் அல்லது முழு கீதையையும் பதிவிறக்கம் செய்து இணையம் இல்லாமலும் கேளுங்கள்\n\nபடியுங்கள், சிந்தியுங்கள்\n• கவனச்சிதறல் இல்லாத தெளிவான வாசிப்பு; அழகான தேவநாகரி எழுத்துருவில் சமஸ்கிருதம்\n• ஸ்லோகங்களை புக்மார்க் செய்யுங்கள், பிடித்தவையாகக் குறியுங்கள், எந்த ஸ்லோகத்திலும் உங்கள் குறிப்புகளை எழுதுங்கள்\n• ஞானக் கருப்பொருள்கள்: பக்தி, கடமை, மன அமைதி போன்றவை பற்றிய ஸ்லோகங்கள் ஒரே இடத்தில்\n• எல்லா அத்தியாயங்களிலும் ஸ்லோகங்களிலும் தேடுங்கள்\n\nதினசரி பயிற்சி\n• இன்றைய ஸ்லோகம், நீங்கள் தேர்ந்தெடுக்கும் நேரத்தில் தினசரி நினைவூட்டல்கள்\n• தொடர் வாசிப்பு நாட்கள் (streak), உங்கள் பயிற்சியின் நாட்காட்டி, நீங்கள் படித்தவற்றின் வரலாறு\n• ஹோம் ஸ்கிரீன் விட்ஜெட்டுகள்: இன்றைய ஸ்லோகம், உங்கள் சாதனா தொடர் நாட்கள்\n• விட்ட இடத்திலிருந்தே தொடருங்கள்\n\nGITA AI\nவாழ்க்கை, கடமை, அமைதி அல்லது கீதையின் எந்த உபதேசம் பற்றியும் கேள்வி கேளுங்கள்; ஸ்லோகங்களின் அடிப்படையில் சிந்தனைமிக்க பதிலை உங்கள் மொழியிலேயே பெறுங்கள்.\n\nதமிழில் பகவத் கீதை\nஒவ்வொரு ஸ்லோகத்துக்கும் தமிழ் பொருள், மூல சமஸ்கிருதத்துடன். பகவத் கீதை என்றாலும், கீதை என்றாலும் — ஒவ்வொரு ஸ்லோகமும் அதன் பொருளுடன் இங்கே உள்ளது.\n\nஎங்கும் உங்களுடன்\nGita Sadhana ஆப்பின் எல்லா வசதிகளும் கணக்கு இல்லாமலேயே இயங்கும். Apple அல்லது Google மூலம் உள்நுழைந்து உங்கள் புக்மார்க்குகள், குறிப்புகள், தொடர் நாட்களை காப்புப் பிரதி எடுத்து, வேறு சாதனத்திலோ gitasadhana.com-இலோ பயன்படுத்துங்கள்.\n\nலைட் மற்றும் டார்க் தீம்கள், பெரிய வசதியான எழுத்துகள், iPhone மற்றும் iPad இரண்டுக்கும் ஏற்ற வடிவமைப்பு.\n\nமுற்றிலும் இலவசம், விளம்பரங்கள் இல்லை.\n\nஉருவாக்கியவர்கள்: Sai Akash Neela, GeeksDesigns. Gita Sadhana ஓப்பன் சோர்ஸ்: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "வசன ரீல்ஸ் வந்துவிட்டது: ஸ்வைப் செய்து பகவத் கீதையை ஒவ்வொரு ஸ்லோகமாக, பாராயணத்துடன் படியுங்கள். ஹோம், லாக் ஸ்கிரீன் விட்ஜெட்டுகள்; ஸ்லோகத்தைப் படமாகவும் பகிரலாம்.",
+        "description": "பகவத் கீதை தமிழில்: 701 சமஸ்கிருத ஸ்லோகங்கள், ஆடியோ மற்றும் பொருளுடன். வசன ரீல்ஸில் ஸ்வைப் செய்து ஒவ்வொரு ஸ்லோகமாகப் படியுங்கள், கேளுங்கள்; விட்ஜெட் மூலம் இன்றைய ஸ்லோகத்தை உங்கள் ஹோம் அல்லது லாக் ஸ்கிரீனில் காணுங்கள்.\n\nGita Sadhana என்பது பகவத் கீதையைப் படிக்கவும், கேட்கவும், வாழ்வில் கடைப்பிடிக்கவும் உதவும் அமைதியான, பக்திமயமான துணை. குருக்ஷேத்திரத்தில் ஸ்ரீ கிருஷ்ணர் அர்ஜுனனுக்கு அருளிய உபதேசமே பகவத் கீதை.\n\nஸ்ரீமத் பகவத் கீதையின் 18 அத்தியாயங்கள், 701 ஸ்லோகங்கள் — ஒவ்வொரு ஸ்லோகத்துக்கும் சமஸ்கிருத மூலம், ஒலிபெயர்ப்பு, பதவுரை, மொழிபெயர்ப்பு, சிந்தனை மற்றும் சாரம். கீதையைத் தமிழ், சமஸ்கிருதம், ஆங்கிலம், இந்தி, தெலுங்கு, கன்னடம், மலையாளம், வங்காளம், குஜராத்தி, மராத்தி, பஞ்சாபி அல்லது நேபாளி மொழியில் படியுங்கள்; எப்போது வேண்டுமானாலும் மொழியை மாற்றலாம்.\n\nஒவ்வொரு ஸ்லோகத்தையும் கேளுங்கள்\n• ஸ்லோகம் ஸ்லோகமாக சமஸ்கிருத பாராயணம் (ஆடியோ); தானாகவே அடுத்த ஸ்லோகத்துக்குச் செல்லும்\n• வேகத்தைக் குறைக்கலாம் அல்லது கூட்டலாம், ஒரு ஸ்லோகத்தை மீண்டும் மீண்டும் கேட்கலாம், லாக் ஸ்கிரீனிலிருந்தே ஆடியோவைக் கட்டுப்படுத்தலாம்\n• ஒரு ஸ்லோகம், ஒரு அத்தியாயம் அல்லது முழு கீதையையும் பதிவிறக்கம் செய்து இணையம் இல்லாமலும் கேளுங்கள்\n\nபடியுங்கள், சிந்தியுங்கள்\n• கவனச்சிதறல் இல்லாத தெளிவான வாசிப்பு; அழகான தேவநாகரி எழுத்துருவில் சமஸ்கிருதம்\n• வசன ரீல்ஸ்: முழுத் திரையில் ஸ்வைப் செய்து, ஒவ்வொரு ஸ்லோகமாகப் படியுங்கள், அதன் பாராயணத்தைக் கேளுங்கள்\n• ஸ்லோகங்களை புக்மார்க் செய்யுங்கள், பிடித்தவையாகக் குறியுங்கள், எந்த ஸ்லோகத்திலும் உங்கள் குறிப்புகளை எழுதுங்கள்\n• ஞானக் கருப்பொருள்கள்: பக்தி, கடமை, மன அமைதி போன்றவை பற்றிய ஸ்லோகங்கள் ஒரே இடத்தில்\n• எல்லா அத்தியாயங்களிலும் ஸ்லோகங்களிலும் தேடுங்கள்\n\nதினசரி பயிற்சி\n• இன்றைய ஸ்லோகம், நீங்கள் தேர்ந்தெடுக்கும் நேரத்தில் தினசரி நினைவூட்டல்கள்\n• தொடர் வாசிப்பு நாட்கள் (streak), உங்கள் பயிற்சியின் நாட்காட்டி, நீங்கள் படித்தவற்றின் வரலாறு\n• ஹோம் ஸ்கிரீன் விட்ஜெட்டுகள்: இன்றைய ஸ்லோகம், உங்கள் சாதனா தொடர் நாட்கள்\n• விட்ட இடத்திலிருந்தே தொடருங்கள்\n\nGITA AI\nவாழ்க்கை, கடமை, அமைதி அல்லது கீதையின் எந்த உபதேசம் பற்றியும் கேள்வி கேளுங்கள்; ஸ்லோகங்களின் அடிப்படையில் சிந்தனைமிக்க பதிலை உங்கள் மொழியிலேயே பெறுங்கள்.\n\nதமிழில் பகவத் கீதை\nஒவ்வொரு ஸ்லோகத்துக்கும் தமிழ் பொருள், மூல சமஸ்கிருதத்துடன். பகவத் கீதை என்றாலும், கீதை என்றாலும் — ஒவ்வொரு ஸ்லோகமும் அதன் பொருளுடன் இங்கே உள்ளது.\n\nஎங்கும் உங்களுடன்\nGita Sadhana ஆப்பின் எல்லா வசதிகளும் கணக்கு இல்லாமலேயே இயங்கும். Apple அல்லது Google மூலம் உள்நுழைந்து உங்கள் புக்மார்க்குகள், குறிப்புகள், தொடர் நாட்களை காப்புப் பிரதி எடுத்து, வேறு சாதனத்திலோ gitasadhana.com-இலோ பயன்படுத்துங்கள்.\n\nலைட் மற்றும் டார்க் தீம்கள், பெரிய வசதியான எழுத்துகள், iPhone மற்றும் iPad இரண்டுக்கும் ஏற்ற வடிவமைப்பு.\n\nமுற்றிலும் இலவசம், விளம்பரங்கள் இல்லை.\n\nஉருவாக்கியவர்கள்: Sai Akash Neela, GeeksDesigns. Gita Sadhana ஓப்பன் சோர்ஸ்: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
           "bhagavad",
-          "geetha",
+          "bhagavath",
+          "geethai",
           "tamil",
-          "krishna",
           "slokam",
-          "sanskrit",
-          "கிருஷ்ணர்",
-          "கீதா"
+          "krishna",
+          "உபதேசம்",
+          "கிருஷ்ணர்"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• வசன ரீல்ஸ்: மேலே ஸ்வைப் செய்து, முழுத் திரையில் ஒவ்வொரு ஸ்லோகமாக அதன் பாராயணத்துடன் படியுங்கள். பிடித்த ஸ்லோகத்தை இருமுறை தட்டி, பிடித்தவையில் சேருங்கள்.\n• விட்ஜெட்டுகள்: இன்றைய ஸ்லோகம் ஹோம் அல்லது லாக் ஸ்கிரீனில், உங்கள் சாதனா தொடர் நாட்கள் ஹோம் ஸ்கிரீனில்.\n• பகிர்தல்: ஸ்லோகத்தைப் படமாக அனுப்புங்கள், அல்லது சாட்டில் முன்னோட்டம் காட்டி அதே ஸ்லோகத்தைத் திறக்கும் இணைப்பாக அனுப்புங்கள்."
       },
       "kn-IN": {
         "title": "Gita Sadhana: ಭಗವದ್ಗೀತೆ ಕನ್ನಡ",
         "subtitle": "ಸಂಸ್ಕೃತ ಶ್ಲೋಕ, ಆಡಿಯೋ, ಅರ್ಥ",
-        "promoText": "701 ಶ್ಲೋಕಗಳು ಸಂಸ್ಕೃತ, ಕನ್ನಡ ಅರ್ಥ ಮತ್ತು ಶ್ಲೋಕವಾರು ಆಡಿಯೋ ಸಹಿತ. ದಿನದ ಶ್ಲೋಕ, ಜ್ಞಾಪನೆಗಳು, ವಿಜೆಟ್‌ಗಳು ಮತ್ತು Gita AI — ಸಂಪೂರ್ಣ ಉಚಿತ.",
-        "description": "Gita Sadhana ಭಗವದ್ಗೀತೆಯನ್ನು ಓದಲು, ಕೇಳಲು ಮತ್ತು ಜೀವನದಲ್ಲಿ ಅಳವಡಿಸಿಕೊಳ್ಳಲು ಒಂದು ಶಾಂತ, ಭಕ್ತಿಪೂರ್ಣ ಸಂಗಾತಿ. ಕುರುಕ್ಷೇತ್ರದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನು ಅರ್ಜುನನಿಗೆ ನೀಡಿದ ಉಪದೇಶವೇ ಭಗವದ್ಗೀತೆ.\n\nಶ್ರೀಮದ್ಭಗವದ್ಗೀತೆಯ ಎಲ್ಲಾ 18 ಅಧ್ಯಾಯಗಳು ಮತ್ತು 701 ಶ್ಲೋಕಗಳು — ಪ್ರತಿ ಶ್ಲೋಕಕ್ಕೂ ಸಂಸ್ಕೃತ ಮೂಲ, ಲಿಪ್ಯಂತರ, ಪದಶಃ ಅರ್ಥ, ಅನುವಾದ, ಚಿಂತನೆ ಮತ್ತು ಸಾರ. ಗೀತೆಯನ್ನು ಕನ್ನಡ, ಸಂಸ್ಕೃತ, ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ತೆಲುಗು, ತಮಿಳು, ಮಲಯಾಳಂ, ಬಂಗಾಳಿ, ಗುಜರಾತಿ, ಮರಾಠಿ, ಪಂಜಾಬಿ ಅಥವಾ ನೇಪಾಳಿ ಭಾಷೆಯಲ್ಲಿ ಓದಿ; ಯಾವಾಗ ಬೇಕಾದರೂ ಭಾಷೆ ಬದಲಿಸಿ.\n\nಪ್ರತಿ ಶ್ಲೋಕವನ್ನೂ ಕೇಳಿ\n• ಶ್ಲೋಕದಿಂದ ಶ್ಲೋಕಕ್ಕೆ ಸಂಸ್ಕೃತ ಪಠಣ (ಆಡಿಯೋ), ತಾನಾಗಿಯೇ ಮುಂದಿನ ಶ್ಲೋಕಕ್ಕೆ ಸಾಗುತ್ತದೆ\n• ವೇಗವನ್ನು ಕಡಿಮೆ ಅಥವಾ ಹೆಚ್ಚು ಮಾಡಿ, ಶ್ಲೋಕವನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಕೇಳಿ, ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಿಂದಲೇ ಆಡಿಯೋ ನಿಯಂತ್ರಿಸಿ\n• ಒಂದು ಶ್ಲೋಕ, ಒಂದು ಅಧ್ಯಾಯ ಅಥವಾ ಇಡೀ ಗೀತೆಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಕೇಳಿ\n\nಓದಿ, ಮನನ ಮಾಡಿ\n• ಅಡಚಣೆಯಿಲ್ಲದ ಸ್ವಚ್ಛ ಓದು; ಸುಂದರ ದೇವನಾಗರಿ ಅಕ್ಷರಗಳಲ್ಲಿ ಸಂಸ್ಕೃತ\n• ಶ್ಲೋಕಗಳನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ, ಮೆಚ್ಚಿನವುಗಳಾಗಿ ಗುರುತಿಸಿ, ಯಾವುದೇ ಶ್ಲೋಕದ ಮೇಲೆ ನಿಮ್ಮ ಟಿಪ್ಪಣಿ ಬರೆಯಿರಿ\n• ಜ್ಞಾನ ವಿಷಯಗಳು: ಭಕ್ತಿ, ಕರ್ತವ್ಯ, ಮನಃಶಾಂತಿ ಮುಂತಾದವುಗಳ ಕುರಿತ ಶ್ಲೋಕಗಳು ಒಂದೇ ಕಡೆ\n• ಎಲ್ಲಾ ಅಧ್ಯಾಯಗಳು ಮತ್ತು ಶ್ಲೋಕಗಳಲ್ಲಿ ಹುಡುಕಿ\n\nದೈನಂದಿನ ಅಭ್ಯಾಸ\n• ದಿನದ ಶ್ಲೋಕ ಮತ್ತು ನೀವು ಆರಿಸಿದ ಸಮಯಕ್ಕೆ ದೈನಂದಿನ ಜ್ಞಾಪನೆಗಳು\n• ಓದಿನ ಸ್ಟ್ರೀಕ್, ನಿಮ್ಮ ಅಭ್ಯಾಸದ ಕ್ಯಾಲೆಂಡರ್ ಮತ್ತು ನೀವು ಓದಿದ್ದರ ಇತಿಹಾಸ\n• ಹೋಮ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್‌ಗಳು: ದಿನದ ಶ್ಲೋಕ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನಾ ಸ್ಟ್ರೀಕ್\n• ನಿಲ್ಲಿಸಿದ ಕಡೆಯಿಂದಲೇ ಮುಂದುವರಿಸಿ\n\nGITA AI\nಜೀವನ, ಕರ್ತವ್ಯ, ಶಾಂತಿ ಅಥವಾ ಗೀತೆಯ ಯಾವುದೇ ಬೋಧನೆಯ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಕೇಳಿ; ಶ್ಲೋಕಗಳನ್ನು ಆಧರಿಸಿದ ಚಿಂತನಶೀಲ ಉತ್ತರವನ್ನು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲೇ ಪಡೆಯಿರಿ.\n\nಕನ್ನಡದಲ್ಲಿ ಭಗವದ್ಗೀತೆ\nಪ್ರತಿ ಶ್ಲೋಕಕ್ಕೂ ಕನ್ನಡ ಅರ್ಥ, ಮೂಲ ಸಂಸ್ಕೃತದೊಂದಿಗೆ. ಭಗವದ್ಗೀತೆ ಎನ್ನಿ ಅಥವಾ ಗೀತೆ ಎನ್ನಿ — ಪ್ರತಿ ಶ್ಲೋಕವೂ ಅದರ ಅರ್ಥದೊಂದಿಗೆ ಇಲ್ಲಿದೆ.\n\nಎಲ್ಲೆಡೆ ನಿಮ್ಮೊಂದಿಗೆ\nGita Sadhana ಆ್ಯಪ್‌ನ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳು ಖಾತೆ ಇಲ್ಲದೆಯೇ ಕೆಲಸ ಮಾಡುತ್ತವೆ. Apple ಅಥವಾ Google ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ ನಿಮ್ಮ ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು, ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಸ್ಟ್ರೀಕ್ ಅನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡಿ; ಅವನ್ನು ಬೇರೆ ಸಾಧನದಲ್ಲಿ ಅಥವಾ gitasadhana.com ನಲ್ಲಿ ಬಳಸಿ.\n\nಲೈಟ್ ಮತ್ತು ಡಾರ್ಕ್ ಥೀಮ್‌ಗಳು, ದೊಡ್ಡ ಹಾಗೂ ಆರಾಮದಾಯಕ ಅಕ್ಷರಗಳು, iPhone ಮತ್ತು iPad ಎರಡಕ್ಕೂ ಸೂಕ್ತವಾದ ವಿನ್ಯಾಸ.\n\nಸಂಪೂರ್ಣ ಉಚಿತ, ಜಾಹೀರಾತುಗಳಿಲ್ಲ.\n\nSai Akash Neela ಅವರು GeeksDesigns ಜೊತೆಗೂಡಿ ರೂಪಿಸಿದ್ದಾರೆ. Gita Sadhana ಓಪನ್ ಸೋರ್ಸ್: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "ಶ್ಲೋಕ ರೀಲ್ಸ್ ಬಂದಿದೆ: ಸ್ವೈಪ್ ಮಾಡುತ್ತಾ ಭಗವದ್ಗೀತೆಯ ಒಂದೊಂದೇ ಶ್ಲೋಕವನ್ನು ಪಠಣ ಮತ್ತು ಅರ್ಥ ಸಹಿತ ಓದಿ. ಹೋಮ್, ಲಾಕ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್‌ಗಳು; ಶ್ಲೋಕವನ್ನು ಚಿತ್ರವಾಗಿಯೂ ಹಂಚಿಕೊಳ್ಳಿ.",
+        "description": "ಭಗವದ್ಗೀತೆ ಕನ್ನಡದಲ್ಲಿ: 701 ಸಂಸ್ಕೃತ ಶ್ಲೋಕಗಳು, ಆಡಿಯೋ ಮತ್ತು ಅರ್ಥ ಸಹಿತ. ಶ್ಲೋಕ ರೀಲ್ಸ್‌ನಲ್ಲಿ ಸ್ವೈಪ್ ಮಾಡುತ್ತಾ ಒಂದೊಂದೇ ಶ್ಲೋಕವನ್ನು ಓದಿ, ಕೇಳಿ; ವಿಜೆಟ್ ಮೂಲಕ ದಿನದ ಶ್ಲೋಕವನ್ನು ನಿಮ್ಮ ಹೋಮ್ ಅಥವಾ ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೋಡಿ.\n\nGita Sadhana ಭಗವದ್ಗೀತೆಯನ್ನು ಓದಲು, ಕೇಳಲು ಮತ್ತು ಜೀವನದಲ್ಲಿ ಅಳವಡಿಸಿಕೊಳ್ಳಲು ಒಂದು ಶಾಂತ, ಭಕ್ತಿಪೂರ್ಣ ಸಂಗಾತಿ. ಕುರುಕ್ಷೇತ್ರದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನು ಅರ್ಜುನನಿಗೆ ನೀಡಿದ ಉಪದೇಶವೇ ಭಗವದ್ಗೀತೆ.\n\nಶ್ರೀಮದ್ಭಗವದ್ಗೀತೆಯ ಎಲ್ಲಾ 18 ಅಧ್ಯಾಯಗಳು ಮತ್ತು 701 ಶ್ಲೋಕಗಳು — ಪ್ರತಿ ಶ್ಲೋಕಕ್ಕೂ ಸಂಸ್ಕೃತ ಮೂಲ, ಲಿಪ್ಯಂತರ, ಪದಶಃ ಅರ್ಥ, ಅನುವಾದ, ಚಿಂತನೆ ಮತ್ತು ಸಾರ. ಗೀತೆಯನ್ನು ಕನ್ನಡ, ಸಂಸ್ಕೃತ, ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ತೆಲುಗು, ತಮಿಳು, ಮಲಯಾಳಂ, ಬಂಗಾಳಿ, ಗುಜರಾತಿ, ಮರಾಠಿ, ಪಂಜಾಬಿ ಅಥವಾ ನೇಪಾಳಿ ಭಾಷೆಯಲ್ಲಿ ಓದಿ; ಯಾವಾಗ ಬೇಕಾದರೂ ಭಾಷೆ ಬದಲಿಸಿ.\n\nಪ್ರತಿ ಶ್ಲೋಕವನ್ನೂ ಕೇಳಿ\n• ಶ್ಲೋಕದಿಂದ ಶ್ಲೋಕಕ್ಕೆ ಸಂಸ್ಕೃತ ಪಠಣ (ಆಡಿಯೋ), ತಾನಾಗಿಯೇ ಮುಂದಿನ ಶ್ಲೋಕಕ್ಕೆ ಸಾಗುತ್ತದೆ\n• ವೇಗವನ್ನು ಕಡಿಮೆ ಅಥವಾ ಹೆಚ್ಚು ಮಾಡಿ, ಶ್ಲೋಕವನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಕೇಳಿ, ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಿಂದಲೇ ಆಡಿಯೋ ನಿಯಂತ್ರಿಸಿ\n• ಒಂದು ಶ್ಲೋಕ, ಒಂದು ಅಧ್ಯಾಯ ಅಥವಾ ಇಡೀ ಗೀತೆಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಕೇಳಿ\n\nಓದಿ, ಮನನ ಮಾಡಿ\n• ಅಡಚಣೆಯಿಲ್ಲದ ಸ್ವಚ್ಛ ಓದು; ಸುಂದರ ದೇವನಾಗರಿ ಅಕ್ಷರಗಳಲ್ಲಿ ಸಂಸ್ಕೃತ\n• ಶ್ಲೋಕ ರೀಲ್ಸ್: ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ಸ್ವೈಪ್ ಮಾಡುತ್ತಾ ಒಂದೊಂದೇ ಶ್ಲೋಕವನ್ನು ಓದಿ, ಅದರ ಪಠಣ ಕೇಳಿ\n• ಶ್ಲೋಕಗಳನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ, ಮೆಚ್ಚಿನವುಗಳಾಗಿ ಗುರುತಿಸಿ, ಯಾವುದೇ ಶ್ಲೋಕದ ಮೇಲೆ ನಿಮ್ಮ ಟಿಪ್ಪಣಿ ಬರೆಯಿರಿ\n• ಜ್ಞಾನ ವಿಷಯಗಳು: ಭಕ್ತಿ, ಕರ್ತವ್ಯ, ಮನಃಶಾಂತಿ ಮುಂತಾದವುಗಳ ಕುರಿತ ಶ್ಲೋಕಗಳು ಒಂದೇ ಕಡೆ\n• ಎಲ್ಲಾ ಅಧ್ಯಾಯಗಳು ಮತ್ತು ಶ್ಲೋಕಗಳಲ್ಲಿ ಹುಡುಕಿ\n\nದೈನಂದಿನ ಅಭ್ಯಾಸ\n• ದಿನದ ಶ್ಲೋಕ ಮತ್ತು ನೀವು ಆರಿಸಿದ ಸಮಯಕ್ಕೆ ದೈನಂದಿನ ಜ್ಞಾಪನೆಗಳು\n• ಓದಿನ ಸ್ಟ್ರೀಕ್, ನಿಮ್ಮ ಅಭ್ಯಾಸದ ಕ್ಯಾಲೆಂಡರ್ ಮತ್ತು ನೀವು ಓದಿದ್ದರ ಇತಿಹಾಸ\n• ಹೋಮ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್‌ಗಳು: ದಿನದ ಶ್ಲೋಕ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನಾ ಸ್ಟ್ರೀಕ್\n• ನಿಲ್ಲಿಸಿದ ಕಡೆಯಿಂದಲೇ ಮುಂದುವರಿಸಿ\n\nGITA AI\nಜೀವನ, ಕರ್ತವ್ಯ, ಶಾಂತಿ ಅಥವಾ ಗೀತೆಯ ಯಾವುದೇ ಬೋಧನೆಯ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಕೇಳಿ; ಶ್ಲೋಕಗಳನ್ನು ಆಧರಿಸಿದ ಚಿಂತನಶೀಲ ಉತ್ತರವನ್ನು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲೇ ಪಡೆಯಿರಿ.\n\nಕನ್ನಡದಲ್ಲಿ ಭಗವದ್ಗೀತೆ\nಪ್ರತಿ ಶ್ಲೋಕಕ್ಕೂ ಕನ್ನಡ ಅರ್ಥ, ಮೂಲ ಸಂಸ್ಕೃತದೊಂದಿಗೆ. ಭಗವದ್ಗೀತೆ ಎನ್ನಿ ಅಥವಾ ಗೀತೆ ಎನ್ನಿ — ಪ್ರತಿ ಶ್ಲೋಕವೂ ಅದರ ಅರ್ಥದೊಂದಿಗೆ ಇಲ್ಲಿದೆ.\n\nಎಲ್ಲೆಡೆ ನಿಮ್ಮೊಂದಿಗೆ\nGita Sadhana ಆ್ಯಪ್‌ನ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳು ಖಾತೆ ಇಲ್ಲದೆಯೇ ಕೆಲಸ ಮಾಡುತ್ತವೆ. Apple ಅಥವಾ Google ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ ನಿಮ್ಮ ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು, ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಸ್ಟ್ರೀಕ್ ಅನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡಿ; ಅವನ್ನು ಬೇರೆ ಸಾಧನದಲ್ಲಿ ಅಥವಾ gitasadhana.com ನಲ್ಲಿ ಬಳಸಿ.\n\nಲೈಟ್ ಮತ್ತು ಡಾರ್ಕ್ ಥೀಮ್‌ಗಳು, ದೊಡ್ಡ ಹಾಗೂ ಆರಾಮದಾಯಕ ಅಕ್ಷರಗಳು, iPhone ಮತ್ತು iPad ಎರಡಕ್ಕೂ ಸೂಕ್ತವಾದ ವಿನ್ಯಾಸ.\n\nಸಂಪೂರ್ಣ ಉಚಿತ, ಜಾಹೀರಾತುಗಳಿಲ್ಲ.\n\nSai Akash Neela ಅವರು GeeksDesigns ಜೊತೆಗೂಡಿ ರೂಪಿಸಿದ್ದಾರೆ. Gita Sadhana ಓಪನ್ ಸೋರ್ಸ್: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
           "bhagavad",
           "geethe",
           "geetha",
           "kannada",
           "krishna",
           "shloka",
-          "arjuna",
+          "audio",
+          "adhyay",
           "ಕೃಷ್ಣ",
-          "ಗೀತೆ"
+          "ಗೀತೆ",
+          "ಸಾರ"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• ಶ್ಲೋಕ ರೀಲ್ಸ್: ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡುತ್ತಾ ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ಒಂದೊಂದೇ ಶ್ಲೋಕವನ್ನು ಅದರ ಪಠಣದೊಂದಿಗೆ ಓದಿ. ಇಷ್ಟವಾದ ಶ್ಲೋಕವನ್ನು ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ.\n• ವಿಜೆಟ್‌ಗಳು: ದಿನದ ಶ್ಲೋಕ ಹೋಮ್ ಅಥವಾ ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ, ನಿಮ್ಮ ಸಾಧನಾ ಸ್ಟ್ರೀಕ್ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ.\n• ಹಂಚಿಕೊಳ್ಳಿ: ಶ್ಲೋಕವನ್ನು ಚಿತ್ರವಾಗಿ ಕಳುಹಿಸಿ, ಅಥವಾ ಚಾಟ್‌ನಲ್ಲಿ ಮುನ್ನೋಟ ತೋರಿಸಿ ಅದೇ ಶ್ಲೋಕವನ್ನು ತೆರೆಯುವ ಲಿಂಕ್ ಆಗಿ ಕಳುಹಿಸಿ."
       },
       "ml-IN": {
         "title": "Gita Sadhana: ഭഗവദ്ഗീത മലയാളം",
         "subtitle": "സംസ്കൃത ശ്ലോകം, ഓഡിയോ, അർത്ഥം",
-        "promoText": "701 ശ്ലോകങ്ങൾ സംസ്കൃതം, മലയാളം അർത്ഥം, ശ്ലോകം തോറുമുള്ള ഓഡിയോ എന്നിവയോടൊപ്പം. ഇന്നത്തെ ശ്ലോകം, ഓർമ്മപ്പെടുത്തലുകൾ, വിജറ്റുകൾ, Gita AI — പൂർണ്ണമായും സൗജന്യം.",
-        "description": "ഭഗവദ്ഗീത വായിക്കാനും കേൾക്കാനും ജീവിതത്തിൽ പകർത്താനുമുള്ള ശാന്തവും ഭക്തിനിർഭരവുമായ കൂട്ടാണ് Gita Sadhana. കുരുക്ഷേത്രത്തിൽ ശ്രീകൃഷ്ണൻ അർജുനന് നൽകിയ ഉപദേശമാണ് ഭഗവദ്ഗീത.\n\nശ്രീമദ് ഭഗവദ്ഗീതയിലെ 18 അധ്യായങ്ങളും 701 ശ്ലോകങ്ങളും — ഓരോ ശ്ലോകത്തിനും സംസ്കൃത മൂലം, ലിപ്യന്തരണം, പദാർത്ഥം, പരിഭാഷ, ചിന്തനം, സാരം എന്നിവ. ഗീത മലയാളം, സംസ്കൃതം, ഇംഗ്ലീഷ്, ഹിന്ദി, തെലുങ്ക്, തമിഴ്, കന്നഡ, ബംഗാളി, ഗുജറാത്തി, മറാത്തി, പഞ്ചാബി അല്ലെങ്കിൽ നേപ്പാളി ഭാഷയിൽ വായിക്കാം; എപ്പോൾ വേണമെങ്കിലും ഭാഷ മാറ്റാം.\n\nഓരോ ശ്ലോകവും കേൾക്കാം\n• ശ്ലോകം തോറുമുള്ള സംസ്കൃത പാരായണം (ഓഡിയോ), തനിയെ അടുത്ത ശ്ലോകത്തിലേക്ക് നീങ്ങുന്നു\n• വേഗത കുറയ്ക്കുകയോ കൂട്ടുകയോ ചെയ്യാം, ഒരു ശ്ലോകം ആവർത്തിച്ചു കേൾക്കാം, ലോക്ക് സ്ക്രീനിൽ നിന്നുതന്നെ ഓഡിയോ നിയന്ത്രിക്കാം\n• ഒരു ശ്ലോകമോ ഒരു അധ്യായമോ ഗീത മുഴുവനായോ ഡൗൺലോഡ് ചെയ്ത് ഇന്റർനെറ്റ് ഇല്ലാതെയും കേൾക്കാം\n\nവായിക്കാം, മനനം ചെയ്യാം\n• ശ്രദ്ധ തെറ്റിക്കാത്ത വൃത്തിയുള്ള വായന; മനോഹരമായ ദേവനാഗരി അക്ഷരങ്ങളിൽ സംസ്കൃതം\n• ശ്ലോകങ്ങൾ ബുക്ക്മാർക്ക് ചെയ്യാം, പ്രിയപ്പെട്ടവയായി അടയാളപ്പെടുത്താം, ഏത് ശ്ലോകത്തിലും സ്വന്തം കുറിപ്പുകൾ എഴുതാം\n• ജ്ഞാന വിഷയങ്ങൾ: ഭക്തി, കർത്തവ്യം, മനഃശാന്തി തുടങ്ങിയവയെക്കുറിച്ചുള്ള ശ്ലോകങ്ങൾ ഒരിടത്ത്\n• എല്ലാ അധ്യായങ്ങളിലും ശ്ലോകങ്ങളിലും തിരയാം\n\nദിവസേനയുള്ള ഗീതാപഠനം\n• ഇന്നത്തെ ശ്ലോകവും നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന സമയത്ത് ദിവസേനയുള്ള ഓർമ്മപ്പെടുത്തലുകളും\n• വായനാ സ്ട്രീക്ക്, നിങ്ങളുടെ പഠനത്തിന്റെ കലണ്ടർ, വായിച്ചവയുടെ ചരിത്രം\n• ഹോം സ്ക്രീൻ വിജറ്റുകൾ: ഇന്നത്തെ ശ്ലോകം, നിങ്ങളുടെ സാധനാ സ്ട്രീക്ക്\n• നിർത്തിയിടത്തുനിന്ന് തുടരാം\n\nGITA AI\nജീവിതം, കർത്തവ്യം, ശാന്തി അല്ലെങ്കിൽ ഗീതയുടെ ഏതൊരു ഉപദേശത്തെക്കുറിച്ചും ചോദ്യം ചോദിക്കാം; ശ്ലോകങ്ങളെ ആധാരമാക്കിയുള്ള ചിന്തനീയമായ ഉത്തരം നിങ്ങളുടെ ഭാഷയിൽത്തന്നെ ലഭിക്കും.\n\nമലയാളത്തിൽ ഭഗവദ്ഗീത\nഓരോ ശ്ലോകത്തിനും മലയാളം അർത്ഥം, മൂല സംസ്കൃതത്തോടൊപ്പം. ഭഗവദ്ഗീത എന്നോ ഗീത എന്നോ വിളിച്ചാലും — ഓരോ ശ്ലോകവും അതിന്റെ അർത്ഥത്തോടൊപ്പം ഇവിടെയുണ്ട്.\n\nഎവിടെയും നിങ്ങളോടൊപ്പം\nGita Sadhana ആപ്പിലെ എല്ലാ സവിശേഷതകളും അക്കൗണ്ട് ഇല്ലാതെതന്നെ പ്രവർത്തിക്കും. Apple അല്ലെങ്കിൽ Google ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്താൽ ബുക്ക്മാർക്കുകളും കുറിപ്പുകളും സ്ട്രീക്കും ബാക്കപ്പ് ചെയ്ത് മറ്റൊരു ഉപകരണത്തിലോ gitasadhana.com-ലോ ഉപയോഗിക്കാം.\n\nലൈറ്റ്, ഡാർക്ക് തീമുകൾ, വലുതും സുഖകരവുമായ അക്ഷരങ്ങൾ, iPhone-നും iPad-നും ഒരുപോലെ ഇണങ്ങുന്ന ലേഔട്ട്.\n\nപൂർണ്ണമായും സൗജന്യം, പരസ്യങ്ങളില്ല.\n\nSai Akash Neela, GeeksDesigns-നൊപ്പം നിർമ്മിച്ചത്. Gita Sadhana ഓപ്പൺ സോഴ്സ് ആണ്: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "ശ്ലോക റീൽസ് എത്തി: സ്വൈപ്പ് ചെയ്ത് ഭഗവദ്ഗീതയിലെ ഓരോ ശ്ലോകവും പാരായണത്തോടൊപ്പം വായിക്കാം. ഹോം, ലോക്ക് സ്ക്രീൻ വിജറ്റുകൾ; ശ്ലോകം ചിത്രമായും പങ്കിടാം.",
+        "description": "ഭഗവദ്ഗീത മലയാളത്തിൽ: 701 സംസ്കൃത ശ്ലോകങ്ങൾ, ഓഡിയോയും അർത്ഥവും സഹിതം. ശ്ലോക റീൽസിൽ സ്വൈപ്പ് ചെയ്ത് ഓരോ ശ്ലോകമായി വായിക്കാം, കേൾക്കാം; വിജറ്റിലൂടെ ഇന്നത്തെ ശ്ലോകം നിങ്ങളുടെ ഹോം അല്ലെങ്കിൽ ലോക്ക് സ്ക്രീനിൽ കാണാം.\n\nഭഗവദ്ഗീത വായിക്കാനും കേൾക്കാനും ജീവിതത്തിൽ പകർത്താനുമുള്ള ശാന്തവും ഭക്തിനിർഭരവുമായ കൂട്ടാണ് Gita Sadhana. കുരുക്ഷേത്രത്തിൽ ശ്രീകൃഷ്ണൻ അർജുനന് നൽകിയ ഉപദേശമാണ് ഭഗവദ്ഗീത.\n\nശ്രീമദ് ഭഗവദ്ഗീതയിലെ 18 അധ്യായങ്ങളും 701 ശ്ലോകങ്ങളും — ഓരോ ശ്ലോകത്തിനും സംസ്കൃത മൂലം, ലിപ്യന്തരണം, പദാർത്ഥം, പരിഭാഷ, ചിന്തനം, സാരം എന്നിവ. ഗീത മലയാളം, സംസ്കൃതം, ഇംഗ്ലീഷ്, ഹിന്ദി, തെലുങ്ക്, തമിഴ്, കന്നഡ, ബംഗാളി, ഗുജറാത്തി, മറാത്തി, പഞ്ചാബി അല്ലെങ്കിൽ നേപ്പാളി ഭാഷയിൽ വായിക്കാം; എപ്പോൾ വേണമെങ്കിലും ഭാഷ മാറ്റാം.\n\nഓരോ ശ്ലോകവും കേൾക്കാം\n• ശ്ലോകം തോറുമുള്ള സംസ്കൃത പാരായണം (ഓഡിയോ), തനിയെ അടുത്ത ശ്ലോകത്തിലേക്ക് നീങ്ങുന്നു\n• വേഗത കുറയ്ക്കുകയോ കൂട്ടുകയോ ചെയ്യാം, ഒരു ശ്ലോകം ആവർത്തിച്ചു കേൾക്കാം, ലോക്ക് സ്ക്രീനിൽ നിന്നുതന്നെ ഓഡിയോ നിയന്ത്രിക്കാം\n• ഒരു ശ്ലോകമോ ഒരു അധ്യായമോ ഗീത മുഴുവനായോ ഡൗൺലോഡ് ചെയ്ത് ഇന്റർനെറ്റ് ഇല്ലാതെയും കേൾക്കാം\n\nവായിക്കാം, മനനം ചെയ്യാം\n• ശ്രദ്ധ തെറ്റിക്കാത്ത വൃത്തിയുള്ള വായന; മനോഹരമായ ദേവനാഗരി അക്ഷരങ്ങളിൽ സംസ്കൃതം\n• ശ്ലോക റീൽസ്: ഫുൾ സ്ക്രീനിൽ സ്വൈപ്പ് ചെയ്ത് ഓരോ ശ്ലോകമായി വായിക്കാം, പാരായണം കേൾക്കാം\n• ശ്ലോകങ്ങൾ ബുക്ക്മാർക്ക് ചെയ്യാം, പ്രിയപ്പെട്ടവയായി അടയാളപ്പെടുത്താം, ഏത് ശ്ലോകത്തിലും സ്വന്തം കുറിപ്പുകൾ എഴുതാം\n• ജ്ഞാന വിഷയങ്ങൾ: ഭക്തി, കർത്തവ്യം, മനഃശാന്തി തുടങ്ങിയവയെക്കുറിച്ചുള്ള ശ്ലോകങ്ങൾ ഒരിടത്ത്\n• എല്ലാ അധ്യായങ്ങളിലും ശ്ലോകങ്ങളിലും തിരയാം\n\nദിവസേനയുള്ള ഗീതാപഠനം\n• ഇന്നത്തെ ശ്ലോകവും നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന സമയത്ത് ദിവസേനയുള്ള ഓർമ്മപ്പെടുത്തലുകളും\n• വായനാ സ്ട്രീക്ക്, നിങ്ങളുടെ പഠനത്തിന്റെ കലണ്ടർ, വായിച്ചവയുടെ ചരിത്രം\n• ഹോം സ്ക്രീൻ വിജറ്റുകൾ: ഇന്നത്തെ ശ്ലോകം, നിങ്ങളുടെ സാധനാ സ്ട്രീക്ക്\n• നിർത്തിയിടത്തുനിന്ന് തുടരാം\n\nGITA AI\nജീവിതം, കർത്തവ്യം, ശാന്തി അല്ലെങ്കിൽ ഗീതയുടെ ഏതൊരു ഉപദേശത്തെക്കുറിച്ചും ചോദ്യം ചോദിക്കാം; ശ്ലോകങ്ങളെ ആധാരമാക്കിയുള്ള ചിന്തനീയമായ ഉത്തരം നിങ്ങളുടെ ഭാഷയിൽത്തന്നെ ലഭിക്കും.\n\nമലയാളത്തിൽ ഭഗവദ്ഗീത\nഓരോ ശ്ലോകത്തിനും മലയാളം അർത്ഥം, മൂല സംസ്കൃതത്തോടൊപ്പം. ഭഗവദ്ഗീത എന്നോ ഗീത എന്നോ വിളിച്ചാലും — ഓരോ ശ്ലോകവും അതിന്റെ അർത്ഥത്തോടൊപ്പം ഇവിടെയുണ്ട്.\n\nഎവിടെയും നിങ്ങളോടൊപ്പം\nGita Sadhana ആപ്പിലെ എല്ലാ സവിശേഷതകളും അക്കൗണ്ട് ഇല്ലാതെതന്നെ പ്രവർത്തിക്കും. Apple അല്ലെങ്കിൽ Google ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്താൽ ബുക്ക്മാർക്കുകളും കുറിപ്പുകളും സ്ട്രീക്കും ബാക്കപ്പ് ചെയ്ത് മറ്റൊരു ഉപകരണത്തിലോ gitasadhana.com-ലോ ഉപയോഗിക്കാം.\n\nലൈറ്റ്, ഡാർക്ക് തീമുകൾ, വലുതും സുഖകരവുമായ അക്ഷരങ്ങൾ, iPhone-നും iPad-നും ഒരുപോലെ ഇണങ്ങുന്ന ലേഔട്ട്.\n\nപൂർണ്ണമായും സൗജന്യം, പരസ്യങ്ങളില്ല.\n\nSai Akash Neela, GeeksDesigns-നൊപ്പം നിർമ്മിച്ചത്. Gita Sadhana ഓപ്പൺ സോഴ്സ് ആണ്: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
           "bhagavad",
+          "bhagavath",
           "geetha",
           "malayalam",
-          "krishna",
           "slokam",
-          "sanskrit",
-          "കൃഷ്ണൻ",
-          "ഗീത"
+          "krishna",
+          "ഗീത",
+          "കൃഷ്ണ",
+          "പാരായണം"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• ശ്ലോക റീൽസ്: മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്ത് ഫുൾ സ്ക്രീനിൽ ഓരോ ശ്ലോകവും പാരായണത്തോടൊപ്പം വായിക്കാം. ഇഷ്ടപ്പെട്ട ശ്ലോകത്തിൽ രണ്ടുതവണ ടാപ്പ് ചെയ്ത് പ്രിയപ്പെട്ടവയിൽ ചേർക്കാം.\n• വിജറ്റുകൾ: ഇന്നത്തെ ശ്ലോകം ഹോം അല്ലെങ്കിൽ ലോക്ക് സ്ക്രീനിൽ, നിങ്ങളുടെ സാധനാ സ്ട്രീക്ക് ഹോം സ്ക്രീനിൽ.\n• പങ്കിടൽ: ശ്ലോകം ചിത്രമായി അയയ്ക്കാം, അല്ലെങ്കിൽ ചാറ്റിൽ പ്രിവ്യൂ കാണിച്ച് അതേ ശ്ലോകം തുറക്കുന്ന ലിങ്കായി അയയ്ക്കാം."
       },
       "bn-BD": {
         "title": "Gita Sadhana: ভগবদ্গীতা বাংলা",
         "subtitle": "সংস্কৃত শ্লোক, অডিও ও অর্থ",
-        "promoText": "৭০১টি শ্লোক সংস্কৃত, বাংলা অর্থ ও শ্লোক ধরে ধরে অডিও সহ। আজকের শ্লোক, রিমাইন্ডার, উইজেট আর Gita AI — সম্পূর্ণ বিনামূল্যে।",
-        "description": "Gita Sadhana ভগবদ্গীতা পড়া, শোনা ও জীবনে অনুশীলনের এক শান্ত, ভক্তিময় সঙ্গী। কুরুক্ষেত্রে শ্রীকৃষ্ণ অর্জুনকে যে উপদেশ দিয়েছিলেন, তা-ই ভগবদ্গীতা।\n\nশ্রীমদ্ভগবদ্গীতার ১৮টি অধ্যায় ও ৭০১টি শ্লোক — প্রতিটি শ্লোকের সঙ্গে সংস্কৃত মূল, প্রতিবর্ণীকরণ, শব্দার্থ, অনুবাদ, চিন্তন ও সারকথা। গীতা পড়ুন বাংলা, সংস্কৃত, ইংরেজি, হিন্দি, তেলুগু, তামিল, কন্নড়, মালয়ালম, গুজরাটি, মারাঠি, পাঞ্জাবি বা নেপালি ভাষায়; যখন খুশি ভাষা বদলান।\n\nপ্রতিটি শ্লোক শুনুন\n• শ্লোক ধরে ধরে সংস্কৃত পাঠ (অডিও), যা নিজে থেকেই পরের শ্লোকে চলে যায়\n• গতি কমান বা বাড়ান, একটি শ্লোক বারবার শুনুন, লক স্ক্রিন থেকেই অডিও নিয়ন্ত্রণ করুন\n• একটি শ্লোক, একটি অধ্যায় বা সম্পূর্ণ গীতা ডাউনলোড করে ইন্টারনেট ছাড়াই শুনুন\n\nপড়ুন ও মনন করুন\n• মনোযোগে ব্যাঘাতহীন পরিচ্ছন্ন পাঠ; সুন্দর দেবনাগরী হরফে সংস্কৃত\n• শ্লোক বুকমার্ক করুন, প্রিয় তালিকায় রাখুন, যেকোনো শ্লোকে নিজের নোট লিখুন\n• জ্ঞানের বিষয়: ভক্তি, কর্তব্য, মনের শান্তি ইত্যাদি নিয়ে শ্লোক এক জায়গায়\n• সব অধ্যায় ও শ্লোকে খুঁজুন\n\nপ্রতিদিনের সাধনা\n• আজকের শ্লোক এবং আপনার বেছে নেওয়া সময়ে প্রতিদিনের রিমাইন্ডার\n• পাঠের ধারাবাহিকতা (স্ট্রিক), আপনার সাধনার ক্যালেন্ডার এবং যা পড়েছেন তার ইতিহাস\n• হোম স্ক্রিন উইজেট: আজকের শ্লোক এবং আপনার সাধনা স্ট্রিক\n• যেখানে থেমেছিলেন, সেখান থেকেই আবার শুরু করুন\n\nGITA AI\nজীবন, কর্তব্য, শান্তি বা গীতার যেকোনো শিক্ষা নিয়ে প্রশ্ন করুন; শ্লোকের ভিত্তিতে চিন্তাশীল উত্তর পান আপনার নিজের ভাষায়।\n\nবাংলায় ভগবদ্গীতা\nপ্রতিটি শ্লোকের বাংলা অর্থ, মূল সংস্কৃতের সঙ্গে। ভগবদ্গীতা বলুন বা শুধু গীতা — প্রতিটি শ্লোক তার অর্থসহ এখানে আছে।\n\nসবখানে আপনার সঙ্গে\nGita Sadhana অ্যাপের সব ফিচার অ্যাকাউন্ট ছাড়াই চলে। Apple বা Google দিয়ে সাইন ইন করে আপনার বুকমার্ক, নোট ও স্ট্রিকের ব্যাকআপ রাখুন এবং অন্য ডিভাইসে বা gitasadhana.com-এ ব্যবহার করুন।\n\nলাইট ও ডার্ক থিম, বড় ও আরামদায়ক লেখা, এবং iPhone ও iPad দুটির জন্যই তৈরি লেআউট।\n\nসম্পূর্ণ বিনামূল্যে, কোনো বিজ্ঞাপন নেই।\n\nGeeksDesigns-এর সঙ্গে মিলে Sai Akash Neela-র তৈরি। Gita Sadhana ওপেন সোর্স: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "শ্লোক রিলস এসে গেছে: সোয়াইপ করে ভগবদ্গীতার একটি একটি শ্লোক পাঠ ও অর্থ সহ পড়ুন। সঙ্গে হোম ও লক স্ক্রিন উইজেট, আর শ্লোক ছবি হিসেবে শেয়ার করার সুবিধা।",
+        "description": "ভগবদ্গীতা বাংলায়: ৭০১টি সংস্কৃত শ্লোক, অডিও ও অর্থ সহ। শ্লোক রিলসে সোয়াইপ করে একটি একটি করে শ্লোক পড়ুন ও শুনুন, আর উইজেটে আজকের শ্লোক রাখুন আপনার হোম বা লক স্ক্রিনে।\n\nGita Sadhana ভগবদ্গীতা পড়া, শোনা ও জীবনে অনুশীলনের এক শান্ত, ভক্তিময় সঙ্গী। কুরুক্ষেত্রে শ্রীকৃষ্ণ অর্জুনকে যে উপদেশ দিয়েছিলেন, তা-ই ভগবদ্গীতা।\n\nশ্রীমদ্ভগবদ্গীতার ১৮টি অধ্যায় ও ৭০১টি শ্লোক — প্রতিটি শ্লোকের সঙ্গে সংস্কৃত মূল, প্রতিবর্ণীকরণ, শব্দার্থ, অনুবাদ, চিন্তন ও সারকথা। গীতা পড়ুন বাংলা, সংস্কৃত, ইংরেজি, হিন্দি, তেলুগু, তামিল, কন্নড়, মালয়ালম, গুজরাটি, মারাঠি, পাঞ্জাবি বা নেপালি ভাষায়; যখন খুশি ভাষা বদলান।\n\nপ্রতিটি শ্লোক শুনুন\n• শ্লোক ধরে ধরে সংস্কৃত পাঠ (অডিও), যা নিজে থেকেই পরের শ্লোকে চলে যায়\n• গতি কমান বা বাড়ান, একটি শ্লোক বারবার শুনুন, লক স্ক্রিন থেকেই অডিও নিয়ন্ত্রণ করুন\n• একটি শ্লোক, একটি অধ্যায় বা সম্পূর্ণ গীতা ডাউনলোড করে ইন্টারনেট ছাড়াই শুনুন\n\nপড়ুন ও মনন করুন\n• মনোযোগে ব্যাঘাতহীন পরিচ্ছন্ন পাঠ; সুন্দর দেবনাগরী হরফে সংস্কৃত\n• শ্লোক রিলস: পুরো স্ক্রিনে সোয়াইপ করে একটি একটি করে শ্লোক পড়ুন ও তার পাঠ শুনুন\n• শ্লোক বুকমার্ক করুন, প্রিয় তালিকায় রাখুন, যেকোনো শ্লোকে নিজের নোট লিখুন\n• জ্ঞানের বিষয়: ভক্তি, কর্তব্য, মনের শান্তি ইত্যাদি নিয়ে শ্লোক এক জায়গায়\n• সব অধ্যায় ও শ্লোকে খুঁজুন\n\nপ্রতিদিনের সাধনা\n• আজকের শ্লোক এবং আপনার বেছে নেওয়া সময়ে প্রতিদিনের রিমাইন্ডার\n• পাঠের ধারাবাহিকতা (স্ট্রিক), আপনার সাধনার ক্যালেন্ডার এবং যা পড়েছেন তার ইতিহাস\n• হোম স্ক্রিন উইজেট: আজকের শ্লোক এবং আপনার সাধনা স্ট্রিক\n• যেখানে থেমেছিলেন, সেখান থেকেই আবার শুরু করুন\n\nGITA AI\nজীবন, কর্তব্য, শান্তি বা গীতার যেকোনো শিক্ষা নিয়ে প্রশ্ন করুন; শ্লোকের ভিত্তিতে চিন্তাশীল উত্তর পান আপনার নিজের ভাষায়।\n\nবাংলায় ভগবদ্গীতা\nপ্রতিটি শ্লোকের বাংলা অর্থ, মূল সংস্কৃতের সঙ্গে। ভগবদ্গীতা বলুন বা শুধু গীতা — প্রতিটি শ্লোক তার অর্থসহ এখানে আছে।\n\nসবখানে আপনার সঙ্গে\nGita Sadhana অ্যাপের সব ফিচার অ্যাকাউন্ট ছাড়াই চলে। Apple বা Google দিয়ে সাইন ইন করে আপনার বুকমার্ক, নোট ও স্ট্রিকের ব্যাকআপ রাখুন এবং অন্য ডিভাইসে বা gitasadhana.com-এ ব্যবহার করুন।\n\nলাইট ও ডার্ক থিম, বড় ও আরামদায়ক লেখা, এবং iPhone ও iPad দুটির জন্যই তৈরি লেআউট।\n\nসম্পূর্ণ বিনামূল্যে, কোনো বিজ্ঞাপন নেই।\n\nGeeksDesigns-এর সঙ্গে মিলে Sai Akash Neela-র তৈরি। Gita Sadhana ওপেন সোর্স: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
           "bhagavad",
           "geeta",
           "bangla",
           "bengali",
           "krishna",
           "shlok",
-          "sanskrit",
-          "কৃষ্ণ",
-          "গীতা"
+          "path",
+          "গীতা",
+          "ভগবত",
+          "পাঠ",
+          "বাণী"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• শ্লোক রিলস: উপরে সোয়াইপ করে পুরো স্ক্রিনে একটি একটি করে শ্লোক তার পাঠসহ পড়ুন। পছন্দের শ্লোকে দুবার ট্যাপ করে প্রিয় তালিকায় রাখুন।\n• উইজেট: আজকের শ্লোক হোম বা লক স্ক্রিনে, আর আপনার সাধনা স্ট্রিক হোম স্ক্রিনে।\n• শেয়ার: শ্লোক ছবি হিসেবে পাঠান, অথবা এমন লিংক পাঠান যা চ্যাটে প্রিভিউ দেখায় ও সেই শ্লোকটিই খোলে।"
       },
       "gu-IN": {
         "title": "Gita Sadhana: ભગવદ્ ગીતા",
         "subtitle": "શ્લોક, ઓડિયો, ગુજરાતી અર્થ",
-        "promoText": "701 શ્લોક સંસ્કૃત, ગુજરાતી અર્થ અને શ્લોકવાર ઓડિયો સાથે. આજનો શ્લોક, રિમાઇન્ડર, વિજેટ અને Gita AI — સંપૂર્ણ મફત.",
-        "description": "Gita Sadhana ભગવદ્ ગીતા વાંચવા, સાંભળવા અને જીવનમાં ઉતારવા માટેનો એક શાંત, ભક્તિમય સાથી છે. કુરુક્ષેત્રમાં શ્રીકૃષ્ણે અર્જુનને આપેલો ઉપદેશ એટલે ભગવદ્ ગીતા.\n\nશ્રીમદ્ ભગવદ્ ગીતાના બધા 18 અધ્યાય અને 701 શ્લોક — દરેક શ્લોક સાથે સંસ્કૃત મૂળ, લિપ્યંતર, શબ્દાર્થ, અનુવાદ, ચિંતન અને સાર. ગીતા ગુજરાતી, સંસ્કૃત, અંગ્રેજી, હિન્દી, તેલુગુ, તમિલ, કન્નડ, મલયાલમ, બંગાળી, મરાઠી, પંજાબી કે નેપાળીમાં વાંચો; ગમે ત્યારે ભાષા બદલો.\n\nદરેક શ્લોક સાંભળો\n• શ્લોકવાર સંસ્કૃત પાઠ (ઓડિયો), જે આપમેળે આગલા શ્લોક પર જાય છે\n• ઝડપ ધીમી કે વધુ કરો, શ્લોક ફરી ફરી સાંભળો અને લૉક સ્ક્રીન પરથી જ ઓડિયો નિયંત્રિત કરો\n• એક શ્લોક, એક અધ્યાય કે આખી ગીતા ડાઉનલોડ કરીને ઇન્ટરનેટ વિના સાંભળો\n\nવાંચો અને મનન કરો\n• વિક્ષેપ વિનાનું સ્વચ્છ વાંચન; સુંદર દેવનાગરી અક્ષરોમાં સંસ્કૃત\n• શ્લોકોને બુકમાર્ક કરો, મનપસંદમાં રાખો અને કોઈપણ શ્લોક પર તમારી નોંધ લખો\n• જ્ઞાન વિષયો: ભક્તિ, કર્તવ્ય, મનની શાંતિ વગેરે પરના શ્લોકો એક જગ્યાએ\n• બધા અધ્યાયો અને શ્લોકોમાં શોધો\n\nરોજની સાધના\n• આજનો શ્લોક અને તમે પસંદ કરેલા સમયે રોજનું રિમાઇન્ડર\n• વાંચનની સ્ટ્રીક, તમારી સાધનાનું કૅલેન્ડર અને તમે શું વાંચ્યું તેનો ઇતિહાસ\n• હોમ સ્ક્રીન વિજેટ: આજનો શ્લોક અને તમારી સાધના સ્ટ્રીક\n• જ્યાં અટક્યા હતા ત્યાંથી જ આગળ વાંચો\n\nGITA AI\nજીવન, કર્તવ્ય, શાંતિ કે ગીતાના કોઈપણ ઉપદેશ વિશે પ્રશ્ન પૂછો અને શ્લોકો પર આધારિત વિચારપૂર્ણ જવાબ તમારી ભાષામાં મેળવો.\n\nગુજરાતીમાં ભગવદ્ ગીતા\nદરેક શ્લોકનો ગુજરાતી અર્થ, મૂળ સંસ્કૃત સાથે. ભગવદ્ ગીતા કહો કે માત્ર ગીતા — દરેક શ્લોક તેના અર્થ સાથે અહીં છે.\n\nદરેક જગ્યાએ તમારી સાથે\nGita Sadhana એપની બધી સુવિધાઓ એકાઉન્ટ વિના ચાલે છે. Apple કે Google વડે સાઇન ઇન કરીને તમારા બુકમાર્ક, નોંધો અને સ્ટ્રીકનો બેકઅપ લો અને તેને બીજા ડિવાઇસ પર કે gitasadhana.com પર વાપરો.\n\nલાઇટ અને ડાર્ક થીમ, મોટા અને આરામદાયક અક્ષરો, અને iPhone તથા iPad બંને માટે બનેલો લેઆઉટ.\n\nસંપૂર્ણ મફત, કોઈ જાહેરાત નહીં.\n\nSai Akash Neela દ્વારા GeeksDesigns સાથે મળીને બનાવેલ. Gita Sadhana ઓપન સોર્સ છે: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "શ્લોક રીલ્સ આવી ગયું છે: સ્વાઇપ કરતાં ભગવદ્ ગીતાનો એક-એક શ્લોક પાઠ અને અર્થ સાથે વાંચો. સાથે હોમ અને લૉક સ્ક્રીન વિજેટ, અને શ્લોકને ચિત્ર તરીકે શેર કરવાની સુવિધા.",
+        "description": "ભગવદ્ ગીતા ગુજરાતીમાં: બધા 701 સંસ્કૃત શ્લોક, ઓડિયો અને અર્થ સાથે. શ્લોક રીલ્સમાં સ્વાઇપ કરતાં એક પછી એક શ્લોક વાંચો અને સાંભળો, અને વિજેટથી આજનો શ્લોક તમારી હોમ કે લૉક સ્ક્રીન પર રાખો.\n\nGita Sadhana ભગવદ્ ગીતા વાંચવા, સાંભળવા અને જીવનમાં ઉતારવા માટેનો એક શાંત, ભક્તિમય સાથી છે. કુરુક્ષેત્રમાં શ્રીકૃષ્ણે અર્જુનને આપેલો ઉપદેશ એટલે ભગવદ્ ગીતા.\n\nશ્રીમદ્ ભગવદ્ ગીતાના બધા 18 અધ્યાય અને 701 શ્લોક — દરેક શ્લોક સાથે સંસ્કૃત મૂળ, લિપ્યંતર, શબ્દાર્થ, અનુવાદ, ચિંતન અને સાર. ગીતા ગુજરાતી, સંસ્કૃત, અંગ્રેજી, હિન્દી, તેલુગુ, તમિલ, કન્નડ, મલયાલમ, બંગાળી, મરાઠી, પંજાબી કે નેપાળીમાં વાંચો; ગમે ત્યારે ભાષા બદલો.\n\nદરેક શ્લોક સાંભળો\n• શ્લોકવાર સંસ્કૃત પાઠ (ઓડિયો), જે આપમેળે આગલા શ્લોક પર જાય છે\n• ઝડપ ધીમી કે વધુ કરો, શ્લોક ફરી ફરી સાંભળો અને લૉક સ્ક્રીન પરથી જ ઓડિયો નિયંત્રિત કરો\n• એક શ્લોક, એક અધ્યાય કે આખી ગીતા ડાઉનલોડ કરીને ઇન્ટરનેટ વિના સાંભળો\n\nવાંચો અને મનન કરો\n• વિક્ષેપ વિનાનું સ્વચ્છ વાંચન; સુંદર દેવનાગરી અક્ષરોમાં સંસ્કૃત\n• શ્લોક રીલ્સ: આખી સ્ક્રીન પર સ્વાઇપ કરતાં એક પછી એક શ્લોક વાંચો અને તેનો પાઠ સાંભળો\n• શ્લોકોને બુકમાર્ક કરો, મનપસંદમાં રાખો અને કોઈપણ શ્લોક પર તમારી નોંધ લખો\n• જ્ઞાન વિષયો: ભક્તિ, કર્તવ્ય, મનની શાંતિ વગેરે પરના શ્લોકો એક જગ્યાએ\n• બધા અધ્યાયો અને શ્લોકોમાં શોધો\n\nરોજની સાધના\n• આજનો શ્લોક અને તમે પસંદ કરેલા સમયે રોજનું રિમાઇન્ડર\n• વાંચનની સ્ટ્રીક, તમારી સાધનાનું કૅલેન્ડર અને તમે શું વાંચ્યું તેનો ઇતિહાસ\n• હોમ સ્ક્રીન વિજેટ: આજનો શ્લોક અને તમારી સાધના સ્ટ્રીક\n• જ્યાં અટક્યા હતા ત્યાંથી જ આગળ વાંચો\n\nGITA AI\nજીવન, કર્તવ્ય, શાંતિ કે ગીતાના કોઈપણ ઉપદેશ વિશે પ્રશ્ન પૂછો અને શ્લોકો પર આધારિત વિચારપૂર્ણ જવાબ તમારી ભાષામાં મેળવો.\n\nગુજરાતીમાં ભગવદ્ ગીતા\nદરેક શ્લોકનો ગુજરાતી અર્થ, મૂળ સંસ્કૃત સાથે. ભગવદ્ ગીતા કહો કે માત્ર ગીતા — દરેક શ્લોક તેના અર્થ સાથે અહીં છે.\n\nદરેક જગ્યાએ તમારી સાથે\nGita Sadhana એપની બધી સુવિધાઓ એકાઉન્ટ વિના ચાલે છે. Apple કે Google વડે સાઇન ઇન કરીને તમારા બુકમાર્ક, નોંધો અને સ્ટ્રીકનો બેકઅપ લો અને તેને બીજા ડિવાઇસ પર કે gitasadhana.com પર વાપરો.\n\nલાઇટ અને ડાર્ક થીમ, મોટા અને આરામદાયક અક્ષરો, અને iPhone તથા iPad બંને માટે બનેલો લેઆઉટ.\n\nસંપૂર્ણ મફત, કોઈ જાહેરાત નહીં.\n\nSai Akash Neela દ્વારા GeeksDesigns સાથે મળીને બનાવેલ. Gita Sadhana ઓપન સોર્સ છે: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
-          "bhagavad",
+          "bhagwat",
           "geeta",
           "gujarati",
-          "krishna",
           "shlok",
-          "sanskrit",
+          "krishna",
+          "saar",
+          "સાર",
+          "ભગવત",
           "કૃષ્ણ",
-          "સંસ્કૃત"
+          "ઉપદેશ"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• શ્લોક રીલ્સ: ઉપર સ્વાઇપ કરો અને આખી સ્ક્રીન પર એક પછી એક શ્લોક તેના પાઠ સાથે વાંચો. ગમતા શ્લોક પર બે વાર ટૅપ કરીને તેને મનપસંદમાં રાખો.\n• વિજેટ: આજનો શ્લોક હોમ કે લૉક સ્ક્રીન પર, અને તમારી સાધના સ્ટ્રીક હોમ સ્ક્રીન પર.\n• શેર કરો: શ્લોકને ચિત્ર તરીકે મોકલો, અથવા એવી લિંક મોકલો જે ચેટમાં પ્રીવ્યૂ બતાવે અને એ જ શ્લોક ખોલે."
       },
       "mr-IN": {
         "title": "Gita Sadhana: भगवद्गीता मराठी",
         "subtitle": "संस्कृत श्लोक, ऑडिओ आणि अर्थ",
-        "promoText": "701 श्लोक संस्कृत, मराठी अर्थ आणि श्लोकागणिक ऑडिओसह. आजचा श्लोक, स्मरणपत्रे, विजेट आणि Gita AI — पूर्णपणे मोफत.",
-        "description": "Gita Sadhana हा भगवद्गीता वाचण्यासाठी, ऐकण्यासाठी आणि जीवनात उतरवण्यासाठी एक शांत, भक्तिमय सोबती आहे. कुरुक्षेत्रावर श्रीकृष्णाने अर्जुनाला दिलेला उपदेश म्हणजे भगवद्गीता.\n\nश्रीमद्भगवद्गीतेचे सर्व 18 अध्याय आणि 701 श्लोक — प्रत्येक श्लोकासोबत संस्कृत मूळ, लिप्यंतरण, शब्दार्थ, अनुवाद, चिंतन आणि सार. गीता मराठी, संस्कृत, इंग्रजी, हिंदी, तेलुगू, तमिळ, कन्नड, मल्याळम, बंगाली, गुजराती, पंजाबी किंवा नेपाळी भाषेत वाचा; कधीही भाषा बदला.\n\nप्रत्येक श्लोक ऐका\n• श्लोकागणिक संस्कृत पठण (ऑडिओ), जे आपोआप पुढच्या श्लोकावर जाते\n• वेग कमी-जास्त करा, श्लोक पुन्हा पुन्हा ऐका आणि लॉक स्क्रीनवरूनच ऑडिओ नियंत्रित करा\n• एक श्लोक, एक अध्याय किंवा संपूर्ण गीता डाउनलोड करा आणि इंटरनेटशिवाय ऐका\n\nवाचा आणि मनन करा\n• व्यत्ययरहित, स्वच्छ वाचन; सुंदर देवनागरी अक्षरांत संस्कृत\n• श्लोक बुकमार्क करा, आवडत्यांमध्ये ठेवा आणि कोणत्याही श्लोकावर स्वतःच्या नोंदी लिहा\n• ज्ञान विषय: भक्ती, कर्तव्य, मनःशांती इत्यादींवरील श्लोक एकाच ठिकाणी\n• सर्व अध्याय आणि श्लोकांमध्ये शोधा\n\nरोजची साधना\n• आजचा श्लोक आणि तुम्ही निवडलेल्या वेळी रोजचे स्मरणपत्र\n• वाचनाची स्ट्रीक, तुमच्या साधनेचे कॅलेंडर आणि तुम्ही काय वाचले याचा इतिहास\n• होम स्क्रीन विजेट: आजचा श्लोक आणि तुमची साधना स्ट्रीक\n• जिथे थांबलात तिथूनच पुढे वाचा\n\nGITA AI\nजीवन, कर्तव्य, शांती किंवा गीतेच्या कोणत्याही शिकवणीबद्दल प्रश्न विचारा आणि श्लोकांवर आधारित विचारपूर्ण उत्तर तुमच्याच भाषेत मिळवा.\n\nमराठीत भगवद्गीता\nप्रत्येक श्लोकाचा मराठी अर्थ, मूळ संस्कृतसह. भगवद्गीता म्हणा किंवा फक्त गीता — प्रत्येक श्लोक त्याच्या अर्थासह इथे आहे.\n\nसगळीकडे तुमच्यासोबत\nGita Sadhana ॲपमधील सर्व सुविधा खात्याशिवाय चालतात. Apple किंवा Google ने साइन इन करून तुमचे बुकमार्क, नोंदी आणि स्ट्रीक यांचा बॅकअप घ्या आणि ते दुसऱ्या डिव्हाइसवर किंवा gitasadhana.com वर वापरा.\n\nलाइट आणि डार्क थीम, मोठा आणि आरामदायक मजकूर, आणि iPhone व iPad दोन्हींसाठी बनवलेली मांडणी.\n\nपूर्णपणे मोफत, जाहिराती नाहीत.\n\nSai Akash Neela यांनी GeeksDesigns सोबत बनवलेले. Gita Sadhana ओपन सोर्स आहे: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "श्लोक रील्स आले आहे: स्वाइप करत भगवद्गीतेचा एकेक श्लोक पठण आणि अर्थासह वाचा. सोबत होम आणि लॉक स्क्रीन विजेट, आणि श्लोक चित्र म्हणून शेअर करण्याची सोय.",
+        "description": "भगवद्गीता मराठीत: सर्व 701 संस्कृत श्लोक, ऑडिओ आणि अर्थासह. श्लोक रील्समध्ये स्वाइप करत एकेक श्लोक वाचा आणि ऐका, आणि विजेटमधून आजचा श्लोक तुमच्या होम किंवा लॉक स्क्रीनवर ठेवा.\n\nGita Sadhana हा भगवद्गीता वाचण्यासाठी, ऐकण्यासाठी आणि जीवनात उतरवण्यासाठी एक शांत, भक्तिमय सोबती आहे. कुरुक्षेत्रावर श्रीकृष्णाने अर्जुनाला दिलेला उपदेश म्हणजे भगवद्गीता.\n\nश्रीमद्भगवद्गीतेचे सर्व 18 अध्याय आणि 701 श्लोक — प्रत्येक श्लोकासोबत संस्कृत मूळ, लिप्यंतरण, शब्दार्थ, अनुवाद, चिंतन आणि सार. गीता मराठी, संस्कृत, इंग्रजी, हिंदी, तेलुगू, तमिळ, कन्नड, मल्याळम, बंगाली, गुजराती, पंजाबी किंवा नेपाळी भाषेत वाचा; कधीही भाषा बदला.\n\nप्रत्येक श्लोक ऐका\n• श्लोकागणिक संस्कृत पठण (ऑडिओ), जे आपोआप पुढच्या श्लोकावर जाते\n• वेग कमी-जास्त करा, श्लोक पुन्हा पुन्हा ऐका आणि लॉक स्क्रीनवरूनच ऑडिओ नियंत्रित करा\n• एक श्लोक, एक अध्याय किंवा संपूर्ण गीता डाउनलोड करा आणि इंटरनेटशिवाय ऐका\n\nवाचा आणि मनन करा\n• व्यत्ययरहित, स्वच्छ वाचन; सुंदर देवनागरी अक्षरांत संस्कृत\n• श्लोक रील्स: पूर्ण स्क्रीनवर स्वाइप करत एकेक श्लोक वाचा आणि त्याचे पठण ऐका\n• श्लोक बुकमार्क करा, आवडत्यांमध्ये ठेवा आणि कोणत्याही श्लोकावर स्वतःच्या नोंदी लिहा\n• ज्ञान विषय: भक्ती, कर्तव्य, मनःशांती इत्यादींवरील श्लोक एकाच ठिकाणी\n• सर्व अध्याय आणि श्लोकांमध्ये शोधा\n\nरोजची साधना\n• आजचा श्लोक आणि तुम्ही निवडलेल्या वेळी रोजचे स्मरणपत्र\n• वाचनाची स्ट्रीक, तुमच्या साधनेचे कॅलेंडर आणि तुम्ही काय वाचले याचा इतिहास\n• होम स्क्रीन विजेट: आजचा श्लोक आणि तुमची साधना स्ट्रीक\n• जिथे थांबलात तिथूनच पुढे वाचा\n\nGITA AI\nजीवन, कर्तव्य, शांती किंवा गीतेच्या कोणत्याही शिकवणीबद्दल प्रश्न विचारा आणि श्लोकांवर आधारित विचारपूर्ण उत्तर तुमच्याच भाषेत मिळवा.\n\nमराठीत भगवद्गीता\nप्रत्येक श्लोकाचा मराठी अर्थ, मूळ संस्कृतसह. भगवद्गीता म्हणा किंवा फक्त गीता — प्रत्येक श्लोक त्याच्या अर्थासह इथे आहे.\n\nसगळीकडे तुमच्यासोबत\nGita Sadhana ॲपमधील सर्व सुविधा खात्याशिवाय चालतात. Apple किंवा Google ने साइन इन करून तुमचे बुकमार्क, नोंदी आणि स्ट्रीक यांचा बॅकअप घ्या आणि ते दुसऱ्या डिव्हाइसवर किंवा gitasadhana.com वर वापरा.\n\nलाइट आणि डार्क थीम, मोठा आणि आरामदायक मजकूर, आणि iPhone व iPad दोन्हींसाठी बनवलेली मांडणी.\n\nपूर्णपणे मोफत, जाहिराती नाहीत.\n\nSai Akash Neela यांनी GeeksDesigns सोबत बनवलेले. Gita Sadhana ओपन सोर्स आहे: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
+          "bhagwat",
           "bhagavad",
           "geeta",
           "marathi",
-          "krishna",
           "shlok",
-          "कृष्ण",
+          "krishna",
+          "saar",
+          "adhyay",
+          "arth",
           "गीता",
-          "श्रीमद्"
+          "भगवत",
+          "सार"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• श्लोक रील्स: वर स्वाइप करत पूर्ण स्क्रीनवर एकेक श्लोक त्याच्या पठणासह वाचा. आवडलेल्या श्लोकावर दोनदा टॅप करून तो आवडत्यांमध्ये ठेवा.\n• विजेट: आजचा श्लोक होम किंवा लॉक स्क्रीनवर, आणि तुमची साधना स्ट्रीक होम स्क्रीनवर.\n• शेअर करा: श्लोक चित्र म्हणून पाठवा, किंवा चॅटमध्ये प्रीव्ह्यू दाखवणारी आणि तोच श्लोक उघडणारी लिंक पाठवा."
       },
       "pa-IN": {
         "title": "Gita Sadhana: ਭਗਵਦ ਗੀਤਾ ਪੰਜਾਬੀ",
         "subtitle": "ਸੰਸਕ੍ਰਿਤ ਸ਼ਲੋਕ, ਆਡੀਓ ਅਤੇ ਅਰਥ",
-        "promoText": "701 ਸ਼ਲੋਕ ਸੰਸਕ੍ਰਿਤ, ਪੰਜਾਬੀ ਅਰਥ ਅਤੇ ਸ਼ਲੋਕ-ਦਰ-ਸ਼ਲੋਕ ਆਡੀਓ ਨਾਲ। ਅੱਜ ਦਾ ਸ਼ਲੋਕ, ਯਾਦ-ਦਹਾਨੀਆਂ, ਵਿਜੇਟ ਅਤੇ Gita AI — ਪੂਰੀ ਤਰ੍ਹਾਂ ਮੁਫ਼ਤ।",
-        "description": "Gita Sadhana ਭਗਵਦ ਗੀਤਾ ਨੂੰ ਪੜ੍ਹਨ, ਸੁਣਨ ਅਤੇ ਜੀਵਨ ਵਿੱਚ ਅਪਣਾਉਣ ਲਈ ਇੱਕ ਸ਼ਾਂਤ, ਭਗਤੀ ਭਰਿਆ ਸਾਥੀ ਹੈ। ਕੁਰੂਕਸ਼ੇਤਰ ਵਿੱਚ ਸ਼੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਵੱਲੋਂ ਅਰਜੁਨ ਨੂੰ ਦਿੱਤਾ ਉਪਦੇਸ਼ ਹੀ ਭਗਵਦ ਗੀਤਾ ਹੈ।\n\nਸ਼੍ਰੀਮਦ ਭਗਵਦ ਗੀਤਾ ਦੇ ਸਾਰੇ 18 ਅਧਿਆਇ ਅਤੇ 701 ਸ਼ਲੋਕ — ਹਰ ਸ਼ਲੋਕ ਨਾਲ ਸੰਸਕ੍ਰਿਤ ਮੂਲ, ਲਿਪੀਅੰਤਰਨ, ਸ਼ਬਦ-ਅਰਥ, ਅਨੁਵਾਦ, ਚਿੰਤਨ ਅਤੇ ਸਾਰ। ਗੀਤਾ ਨੂੰ ਪੰਜਾਬੀ, ਸੰਸਕ੍ਰਿਤ, ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਤੇਲਗੂ, ਤਮਿਲ, ਕੰਨੜ, ਮਲਿਆਲਮ, ਬੰਗਾਲੀ, ਗੁਜਰਾਤੀ, ਮਰਾਠੀ ਜਾਂ ਨੇਪਾਲੀ ਵਿੱਚ ਪੜ੍ਹੋ; ਜਦੋਂ ਚਾਹੋ ਭਾਸ਼ਾ ਬਦਲੋ।\n\nਹਰ ਸ਼ਲੋਕ ਸੁਣੋ\n• ਸ਼ਲੋਕ-ਦਰ-ਸ਼ਲੋਕ ਸੰਸਕ੍ਰਿਤ ਪਾਠ (ਆਡੀਓ), ਜੋ ਆਪਣੇ ਆਪ ਅਗਲੇ ਸ਼ਲੋਕ 'ਤੇ ਚਲਾ ਜਾਂਦਾ ਹੈ\n• ਰਫ਼ਤਾਰ ਘੱਟ ਜਾਂ ਵੱਧ ਕਰੋ, ਸ਼ਲੋਕ ਨੂੰ ਵਾਰ-ਵਾਰ ਸੁਣੋ ਅਤੇ ਲੌਕ ਸਕ੍ਰੀਨ ਤੋਂ ਹੀ ਆਡੀਓ ਕੰਟਰੋਲ ਕਰੋ\n• ਇੱਕ ਸ਼ਲੋਕ, ਇੱਕ ਅਧਿਆਇ ਜਾਂ ਪੂਰੀ ਗੀਤਾ ਡਾਊਨਲੋਡ ਕਰਕੇ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਸੁਣੋ\n\nਪੜ੍ਹੋ ਅਤੇ ਮਨਨ ਕਰੋ\n• ਬਿਨਾਂ ਰੁਕਾਵਟ ਸਾਫ਼-ਸੁਥਰਾ ਪਾਠ; ਸੁੰਦਰ ਦੇਵਨਾਗਰੀ ਅੱਖਰਾਂ ਵਿੱਚ ਸੰਸਕ੍ਰਿਤ\n• ਸ਼ਲੋਕਾਂ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ, ਮਨਪਸੰਦ ਵਿੱਚ ਰੱਖੋ ਅਤੇ ਕਿਸੇ ਵੀ ਸ਼ਲੋਕ 'ਤੇ ਆਪਣੇ ਨੋਟ ਲਿਖੋ\n• ਗਿਆਨ ਵਿਸ਼ੇ: ਭਗਤੀ, ਫ਼ਰਜ਼, ਮਨ ਦੀ ਸ਼ਾਂਤੀ ਆਦਿ ਬਾਰੇ ਸ਼ਲੋਕ ਇੱਕ ਥਾਂ\n• ਸਾਰੇ ਅਧਿਆਇਆਂ ਅਤੇ ਸ਼ਲੋਕਾਂ ਵਿੱਚ ਖੋਜੋ\n\nਰੋਜ਼ਾਨਾ ਸਾਧਨਾ\n• ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਅਤੇ ਤੁਹਾਡੇ ਚੁਣੇ ਸਮੇਂ 'ਤੇ ਰੋਜ਼ਾਨਾ ਯਾਦ-ਦਹਾਨੀ\n• ਪੜ੍ਹਨ ਦੀ ਸਟ੍ਰੀਕ, ਤੁਹਾਡੀ ਸਾਧਨਾ ਦਾ ਕੈਲੰਡਰ ਅਤੇ ਤੁਸੀਂ ਕੀ ਪੜ੍ਹਿਆ ਉਸਦਾ ਇਤਿਹਾਸ\n• ਹੋਮ ਸਕ੍ਰੀਨ ਵਿਜੇਟ: ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਅਤੇ ਤੁਹਾਡੀ ਸਾਧਨਾ ਸਟ੍ਰੀਕ\n• ਜਿੱਥੇ ਛੱਡਿਆ ਸੀ, ਉੱਥੋਂ ਹੀ ਅੱਗੇ ਪੜ੍ਹੋ\n\nGITA AI\nਜੀਵਨ, ਫ਼ਰਜ਼, ਸ਼ਾਂਤੀ ਜਾਂ ਗੀਤਾ ਦੀ ਕਿਸੇ ਵੀ ਸਿੱਖਿਆ ਬਾਰੇ ਸਵਾਲ ਪੁੱਛੋ ਅਤੇ ਸ਼ਲੋਕਾਂ 'ਤੇ ਅਧਾਰਿਤ ਸੋਚ-ਸਮਝ ਵਾਲਾ ਜਵਾਬ ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਪਾਓ।\n\nਪੰਜਾਬੀ ਵਿੱਚ ਭਗਵਦ ਗੀਤਾ\nਹਰ ਸ਼ਲੋਕ ਦਾ ਪੰਜਾਬੀ ਅਰਥ, ਮੂਲ ਸੰਸਕ੍ਰਿਤ ਦੇ ਨਾਲ। ਭਗਵਦ ਗੀਤਾ ਕਹੋ ਜਾਂ ਸਿਰਫ਼ ਗੀਤਾ — ਹਰ ਸ਼ਲੋਕ ਆਪਣੇ ਅਰਥ ਸਮੇਤ ਇੱਥੇ ਹੈ।\n\nਹਰ ਥਾਂ ਤੁਹਾਡੇ ਨਾਲ\nGita Sadhana ਐਪ ਦੀਆਂ ਸਾਰੀਆਂ ਸਹੂਲਤਾਂ ਬਿਨਾਂ ਖਾਤੇ ਦੇ ਚੱਲਦੀਆਂ ਹਨ। Apple ਜਾਂ Google ਨਾਲ ਸਾਈਨ ਇਨ ਕਰਕੇ ਆਪਣੇ ਬੁੱਕਮਾਰਕ, ਨੋਟ ਅਤੇ ਸਟ੍ਰੀਕ ਦਾ ਬੈਕਅੱਪ ਲਓ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਕਿਸੇ ਹੋਰ ਡਿਵਾਈਸ 'ਤੇ ਜਾਂ gitasadhana.com 'ਤੇ ਵਰਤੋ।\n\nਲਾਈਟ ਅਤੇ ਡਾਰਕ ਥੀਮ, ਵੱਡੇ ਅਤੇ ਆਰਾਮਦਾਇਕ ਅੱਖਰ, ਅਤੇ iPhone ਤੇ iPad ਦੋਵਾਂ ਲਈ ਬਣਿਆ ਲੇਆਉਟ।\n\nਪੂਰੀ ਤਰ੍ਹਾਂ ਮੁਫ਼ਤ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।\n\nSai Akash Neela ਵੱਲੋਂ GeeksDesigns ਨਾਲ ਮਿਲ ਕੇ ਬਣਾਇਆ ਗਿਆ। Gita Sadhana ਓਪਨ ਸੋਰਸ ਹੈ: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
+        "promoText": "ਸ਼ਲੋਕ ਰੀਲਜ਼ ਆ ਗਿਆ ਹੈ: ਸਵਾਈਪ ਕਰਦਿਆਂ ਭਗਵਦ ਗੀਤਾ ਦਾ ਇੱਕ-ਇੱਕ ਸ਼ਲੋਕ ਪਾਠ ਅਤੇ ਅਰਥ ਨਾਲ ਪੜ੍ਹੋ। ਨਾਲ ਹੋਮ ਅਤੇ ਲੌਕ ਸਕ੍ਰੀਨ ਵਿਜੇਟ, ਅਤੇ ਸ਼ਲੋਕ ਨੂੰ ਤਸਵੀਰ ਵਜੋਂ ਸਾਂਝਾ ਕਰਨਾ।",
+        "description": "ਭਗਵਦ ਗੀਤਾ ਪੰਜਾਬੀ ਵਿੱਚ: ਸਾਰੇ 701 ਸੰਸਕ੍ਰਿਤ ਸ਼ਲੋਕ, ਆਡੀਓ ਅਤੇ ਅਰਥ ਨਾਲ। ਸ਼ਲੋਕ ਰੀਲਜ਼ ਵਿੱਚ ਸਵਾਈਪ ਕਰਦਿਆਂ ਇੱਕ-ਇੱਕ ਸ਼ਲੋਕ ਪੜ੍ਹੋ ਅਤੇ ਸੁਣੋ, ਅਤੇ ਵਿਜੇਟ ਰਾਹੀਂ ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਆਪਣੀ ਹੋਮ ਜਾਂ ਲੌਕ ਸਕ੍ਰੀਨ 'ਤੇ ਰੱਖੋ।\n\nGita Sadhana ਭਗਵਦ ਗੀਤਾ ਨੂੰ ਪੜ੍ਹਨ, ਸੁਣਨ ਅਤੇ ਜੀਵਨ ਵਿੱਚ ਅਪਣਾਉਣ ਲਈ ਇੱਕ ਸ਼ਾਂਤ, ਭਗਤੀ ਭਰਿਆ ਸਾਥੀ ਹੈ। ਕੁਰੂਕਸ਼ੇਤਰ ਵਿੱਚ ਸ਼੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਵੱਲੋਂ ਅਰਜੁਨ ਨੂੰ ਦਿੱਤਾ ਉਪਦੇਸ਼ ਹੀ ਭਗਵਦ ਗੀਤਾ ਹੈ।\n\nਸ਼੍ਰੀਮਦ ਭਗਵਦ ਗੀਤਾ ਦੇ ਸਾਰੇ 18 ਅਧਿਆਇ ਅਤੇ 701 ਸ਼ਲੋਕ — ਹਰ ਸ਼ਲੋਕ ਨਾਲ ਸੰਸਕ੍ਰਿਤ ਮੂਲ, ਲਿਪੀਅੰਤਰਨ, ਸ਼ਬਦ-ਅਰਥ, ਅਨੁਵਾਦ, ਚਿੰਤਨ ਅਤੇ ਸਾਰ। ਗੀਤਾ ਨੂੰ ਪੰਜਾਬੀ, ਸੰਸਕ੍ਰਿਤ, ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਤੇਲਗੂ, ਤਮਿਲ, ਕੰਨੜ, ਮਲਿਆਲਮ, ਬੰਗਾਲੀ, ਗੁਜਰਾਤੀ, ਮਰਾਠੀ ਜਾਂ ਨੇਪਾਲੀ ਵਿੱਚ ਪੜ੍ਹੋ; ਜਦੋਂ ਚਾਹੋ ਭਾਸ਼ਾ ਬਦਲੋ।\n\nਹਰ ਸ਼ਲੋਕ ਸੁਣੋ\n• ਸ਼ਲੋਕ-ਦਰ-ਸ਼ਲੋਕ ਸੰਸਕ੍ਰਿਤ ਪਾਠ (ਆਡੀਓ), ਜੋ ਆਪਣੇ ਆਪ ਅਗਲੇ ਸ਼ਲੋਕ 'ਤੇ ਚਲਾ ਜਾਂਦਾ ਹੈ\n• ਰਫ਼ਤਾਰ ਘੱਟ ਜਾਂ ਵੱਧ ਕਰੋ, ਸ਼ਲੋਕ ਨੂੰ ਵਾਰ-ਵਾਰ ਸੁਣੋ ਅਤੇ ਲੌਕ ਸਕ੍ਰੀਨ ਤੋਂ ਹੀ ਆਡੀਓ ਕੰਟਰੋਲ ਕਰੋ\n• ਇੱਕ ਸ਼ਲੋਕ, ਇੱਕ ਅਧਿਆਇ ਜਾਂ ਪੂਰੀ ਗੀਤਾ ਡਾਊਨਲੋਡ ਕਰਕੇ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਸੁਣੋ\n\nਪੜ੍ਹੋ ਅਤੇ ਮਨਨ ਕਰੋ\n• ਬਿਨਾਂ ਰੁਕਾਵਟ ਸਾਫ਼-ਸੁਥਰਾ ਪਾਠ; ਸੁੰਦਰ ਦੇਵਨਾਗਰੀ ਅੱਖਰਾਂ ਵਿੱਚ ਸੰਸਕ੍ਰਿਤ\n• ਸ਼ਲੋਕ ਰੀਲਜ਼: ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਸਵਾਈਪ ਕਰਦੇ ਹੋਏ ਇੱਕ-ਇੱਕ ਸ਼ਲੋਕ ਪੜ੍ਹੋ ਅਤੇ ਉਸਦਾ ਪਾਠ ਸੁਣੋ\n• ਸ਼ਲੋਕਾਂ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ, ਮਨਪਸੰਦ ਵਿੱਚ ਰੱਖੋ ਅਤੇ ਕਿਸੇ ਵੀ ਸ਼ਲੋਕ 'ਤੇ ਆਪਣੇ ਨੋਟ ਲਿਖੋ\n• ਗਿਆਨ ਵਿਸ਼ੇ: ਭਗਤੀ, ਫ਼ਰਜ਼, ਮਨ ਦੀ ਸ਼ਾਂਤੀ ਆਦਿ ਬਾਰੇ ਸ਼ਲੋਕ ਇੱਕ ਥਾਂ\n• ਸਾਰੇ ਅਧਿਆਇਆਂ ਅਤੇ ਸ਼ਲੋਕਾਂ ਵਿੱਚ ਖੋਜੋ\n\nਰੋਜ਼ਾਨਾ ਸਾਧਨਾ\n• ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਅਤੇ ਤੁਹਾਡੇ ਚੁਣੇ ਸਮੇਂ 'ਤੇ ਰੋਜ਼ਾਨਾ ਯਾਦ-ਦਹਾਨੀ\n• ਪੜ੍ਹਨ ਦੀ ਸਟ੍ਰੀਕ, ਤੁਹਾਡੀ ਸਾਧਨਾ ਦਾ ਕੈਲੰਡਰ ਅਤੇ ਤੁਸੀਂ ਕੀ ਪੜ੍ਹਿਆ ਉਸਦਾ ਇਤਿਹਾਸ\n• ਹੋਮ ਸਕ੍ਰੀਨ ਵਿਜੇਟ: ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਅਤੇ ਤੁਹਾਡੀ ਸਾਧਨਾ ਸਟ੍ਰੀਕ\n• ਜਿੱਥੇ ਛੱਡਿਆ ਸੀ, ਉੱਥੋਂ ਹੀ ਅੱਗੇ ਪੜ੍ਹੋ\n\nGITA AI\nਜੀਵਨ, ਫ਼ਰਜ਼, ਸ਼ਾਂਤੀ ਜਾਂ ਗੀਤਾ ਦੀ ਕਿਸੇ ਵੀ ਸਿੱਖਿਆ ਬਾਰੇ ਸਵਾਲ ਪੁੱਛੋ ਅਤੇ ਸ਼ਲੋਕਾਂ 'ਤੇ ਅਧਾਰਿਤ ਸੋਚ-ਸਮਝ ਵਾਲਾ ਜਵਾਬ ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਪਾਓ।\n\nਪੰਜਾਬੀ ਵਿੱਚ ਭਗਵਦ ਗੀਤਾ\nਹਰ ਸ਼ਲੋਕ ਦਾ ਪੰਜਾਬੀ ਅਰਥ, ਮੂਲ ਸੰਸਕ੍ਰਿਤ ਦੇ ਨਾਲ। ਭਗਵਦ ਗੀਤਾ ਕਹੋ ਜਾਂ ਸਿਰਫ਼ ਗੀਤਾ — ਹਰ ਸ਼ਲੋਕ ਆਪਣੇ ਅਰਥ ਸਮੇਤ ਇੱਥੇ ਹੈ।\n\nਹਰ ਥਾਂ ਤੁਹਾਡੇ ਨਾਲ\nGita Sadhana ਐਪ ਦੀਆਂ ਸਾਰੀਆਂ ਸਹੂਲਤਾਂ ਬਿਨਾਂ ਖਾਤੇ ਦੇ ਚੱਲਦੀਆਂ ਹਨ। Apple ਜਾਂ Google ਨਾਲ ਸਾਈਨ ਇਨ ਕਰਕੇ ਆਪਣੇ ਬੁੱਕਮਾਰਕ, ਨੋਟ ਅਤੇ ਸਟ੍ਰੀਕ ਦਾ ਬੈਕਅੱਪ ਲਓ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਕਿਸੇ ਹੋਰ ਡਿਵਾਈਸ 'ਤੇ ਜਾਂ gitasadhana.com 'ਤੇ ਵਰਤੋ।\n\nਲਾਈਟ ਅਤੇ ਡਾਰਕ ਥੀਮ, ਵੱਡੇ ਅਤੇ ਆਰਾਮਦਾਇਕ ਅੱਖਰ, ਅਤੇ iPhone ਤੇ iPad ਦੋਵਾਂ ਲਈ ਬਣਿਆ ਲੇਆਉਟ।\n\nਪੂਰੀ ਤਰ੍ਹਾਂ ਮੁਫ਼ਤ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।\n\nSai Akash Neela ਵੱਲੋਂ GeeksDesigns ਨਾਲ ਮਿਲ ਕੇ ਬਣਾਇਆ ਗਿਆ। Gita Sadhana ਓਪਨ ਸੋਰਸ ਹੈ: github.com/SaiAkashNeela/gitasadhana\n\nWebsite: https://gitasadhana.com",
         "keywords": [
-          "gitasadhana",
           "bhagavad",
+          "bhagwat",
           "geeta",
           "punjabi",
-          "krishna",
           "shlok",
-          "sanskrit",
-          "arjuna",
+          "krishna",
+          "path",
+          "ਭਗਵਤ",
+          "ਪਾਠ",
           "ਕ੍ਰਿਸ਼ਨ"
         ],
         "marketingUrl": "https://gitasadhana.com/",
         "supportUrl": "https://gitasadhana.com/contact/",
-        "privacyPolicyUrl": "https://gitasadhana.com/privacy/"
+        "privacyPolicyUrl": "https://gitasadhana.com/privacy/",
+        "releaseNotes": "• ਸ਼ਲੋਕ ਰੀਲਜ਼: ਉੱਪਰ ਸਵਾਈਪ ਕਰੋ ਅਤੇ ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਇੱਕ-ਇੱਕ ਸ਼ਲੋਕ ਉਸਦੇ ਪਾਠ ਨਾਲ ਪੜ੍ਹੋ। ਮਨ ਨੂੰ ਭਾਏ ਸ਼ਲੋਕ 'ਤੇ ਦੋ ਵਾਰ ਟੈਪ ਕਰਕੇ ਉਸਨੂੰ ਮਨਪਸੰਦ ਵਿੱਚ ਰੱਖੋ।\n• ਵਿਜੇਟ: ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਹੋਮ ਜਾਂ ਲੌਕ ਸਕ੍ਰੀਨ 'ਤੇ, ਅਤੇ ਤੁਹਾਡੀ ਸਾਧਨਾ ਸਟ੍ਰੀਕ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ।\n• ਸਾਂਝਾ ਕਰੋ: ਸ਼ਲੋਕ ਨੂੰ ਤਸਵੀਰ ਵਜੋਂ ਭੇਜੋ, ਜਾਂ ਅਜਿਹਾ ਲਿੰਕ ਭੇਜੋ ਜੋ ਚੈਟ ਵਿੱਚ ਪ੍ਰੀਵਿਊ ਦਿਖਾਉਂਦਾ ਹੈ ਅਤੇ ਉਹੀ ਸ਼ਲੋਕ ਖੋਲ੍ਹਦਾ ਹੈ।"
       }
     },
     "advisory": {

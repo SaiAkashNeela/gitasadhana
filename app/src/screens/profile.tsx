@@ -16,7 +16,7 @@ import { isAppleSignInAvailable, signIn } from "@/lib/auth";
 import { SignInCancelled } from "@/lib/auth-providers";
 import { sendWelcomeEmail } from "@/lib/email";
 import { formatTime12Hour, useReminderConfig } from "@/lib/reminders-config";
-import { shareText } from "@/lib/share";
+import { shareText, siteUrl } from "@/lib/share";
 import { useProgress } from "@/providers/progress";
 import { useTheme, type ThemePreference } from "@/providers/theme";
 import { fonts, radius, spacing } from "@/theme";
@@ -171,6 +171,7 @@ export function ProfileScreen() {
       <Column gap={spacing.sm}>
         <SectionHeader title={t("practiceTools", language)} />
         <Group>
+          <Row icon="reels" title={t("verseReels", language)} onPress={() => router.push("/reels")} />
           <Row icon="note" title={t("notesAndReflections", language)} onPress={() => router.push("/notes")} />
           <Row icon="history" title={t("readingHistory", language)} onPress={() => router.push("/history")} />
           <Row icon="heart" title={t("favorites", language)} value={p.favorites.length ? String(p.favorites.length) : undefined} onPress={() => router.push("/favorites")} />
@@ -193,7 +194,7 @@ export function ProfileScreen() {
             onPress={() =>
               shareText(t("shareAppMessage", language), {
                 title: "Gita Sadhana",
-                url: "https://gitasadhana.com",
+                url: siteUrl.home(language),
                 copiedLabel: t("copiedToClipboardToast", language),
               })
             }

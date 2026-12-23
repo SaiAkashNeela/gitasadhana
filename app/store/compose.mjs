@@ -26,6 +26,8 @@ const CAPTIONS = {
   "04-player": ["Listen verse by verse,", "even offline"],
   "05-ai": ["Ask Gita AI about", "life and duty"],
   "06-wisdom": ["Wisdom for devotion,", "duty and peace"],
+  "07-reels": ["Swipe through the Gita,", "verse by verse"],
+  "08-widgets": ["Today's verse on", "your Home Screen"],
 };
 
 const TARGETS = [

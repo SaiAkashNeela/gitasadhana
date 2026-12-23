@@ -301,4 +301,7 @@ export const art = {
   krishna: require("@/assets/art/lord-krishna.jpg"),
   landscape: require("@/assets/art/sepia-landscape.jpg"),
   emblem: require("@/assets/art/brand/emblem.png"),
+  /** Chapter 2's art, softened beforehand and tiny: scaled up it is a blur that costs nothing. */
+  reelsBackdrop: require("@/assets/art/onboarding/reels-backdrop.jpg"),
+  phoneShadow: require("@/assets/art/onboarding/phone-shadow.png"),
 };

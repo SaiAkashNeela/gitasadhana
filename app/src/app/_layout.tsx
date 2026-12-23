@@ -21,7 +21,7 @@ import { useWidgetSync } from "@/hooks/use-widget-sync";
 import { AudioProvider } from "@/providers/audio";
 import { ProgressProvider, useProgress } from "@/providers/progress";
 import { ThemeProvider, useTheme } from "@/providers/theme";
-import { fonts } from "@/theme";
+import { fonts, palettes } from "@/theme";
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -92,10 +92,20 @@ function Navigator() {
       >
         <Stack.Screen name="index" options={{ headerShown: false }} />
         <Stack.Screen name="welcome" options={{ headerShown: false, animation: "fade" }} />
+        <Stack.Screen name="onboarding-reels" options={{ headerShown: false }} />
         <Stack.Screen name="onboarding" options={{ headerShown: false }} />
         {/* The title is never shown; it is what VoiceOver reads for back buttons (otherwise "(tabs)"). */}
         <Stack.Screen name="(tabs)" options={{ headerShown: false, animation: "fade", title: t("back", language) }} />
         <Stack.Screen name="player" options={{ presentation: "modal", headerShown: false }} />
+        <Stack.Screen
+          name="reels"
+          options={{
+            headerShown: false,
+            animation: "slide_from_bottom",
+            title: t("verseReels", language),
+            contentStyle: { backgroundColor: palettes.dark.background },
+          }}
+        />
         <Stack.Screen name="gita-ai" options={{ title: "Gita AI" }} />
       </Stack>
       <ToastHost />
