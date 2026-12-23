@@ -205,9 +205,9 @@ sync.
 - **Website** — Cloudflare Pages project `gita-sadhana` (gitasadhana.com) builds every push to
   `main` with `bash website/scripts/build.sh` and publishes `website/`.
 - **API** — Worker `gita-sadhana-api`, deployed by hand: `cd api && bun run deploy`. Plain settings
-  are in `api/wrangler.jsonc`; secrets are set once with `bunx wrangler secret put <NAME>`:
-  `JWT_SECRET` (session tokens) and `CLOUDFLARE_EMAIL_TOKEN` (an Email Sending-only token for
-  Cloudflare Email Service, which sends from `mails.gitasadhana.com`).
+  are in `api/wrangler.jsonc`; the one secret, `JWT_SECRET` (session tokens), is set
+  once with `bunx wrangler secret put JWT_SECRET`. Email is sent from `mails.gitasadhana.com`
+  through the `sendwire` Worker (a service binding).
   Gita AI's Vertex credentials live in the Cloudflare AI Gateway, not the Worker.
 
 ---
