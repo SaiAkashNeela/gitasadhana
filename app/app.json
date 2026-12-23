@@ -2,7 +2,7 @@
   "expo": {
     "name": "Gita Sadhana",
     "slug": "gita-sadhana",
-    "version": "1.2.0",
+    "version": "2.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "gitasadhana",
@@ -10,7 +10,7 @@
     "backgroundColor": "#F4F1EA",
     "ios": {
       "bundleIdentifier": "app.gitasadhana.com",
-      "buildNumber": "9",
+      "buildNumber": "10",
       "supportsTablet": true,
       "usesAppleSignIn": true,
       "infoPlist": {
@@ -26,7 +26,7 @@
     },
     "android": {
       "package": "app.gitasadhana.com",
-      "versionCode": 9,
+      "versionCode": 10,
       "adaptiveIcon": {
         "backgroundColor": "#FEF2E0",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

@@ -639,9 +639,9 @@ Sai Akash Neela ले GeeksDesigns सँग मिलेर बनाएको
 
 Website: https://gitasadhana.com
 
-## Release notes 1.2.0
+## Release notes 2.0.0
 
-Paste the whole block into the "Release notes" box of the 1.2.0 release in Play Console.
+Paste the whole block into the "Release notes" box of the 2.0.0 release in Play Console.
 
 ```
 <en-US>
