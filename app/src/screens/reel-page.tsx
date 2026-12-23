@@ -417,14 +417,17 @@ function HeartBurst({ x, y, onDone }: { x: number; y: number; onDone: () => void
   );
 }
 
+const HINT_BOUNCES = 3;
+
 /** First visit only: how to get to the next verse. Goes away with the first swipe. */
 export function SwipeHint({ language, top }: { language: string; top: number }) {
   const reduced = useReducedMotion();
   const y = useSharedValue(0);
 
+  // A few bounces, then still: endless motion drains the battery and keeps UI automation waiting.
   useEffect(() => {
     if (reduced) return;
-    y.set(withRepeat(withSequence(withTiming(-4, { duration: 620, easing: Easing.out(Easing.quad) }), withTiming(0, { duration: 620, easing: Easing.in(Easing.quad) })), -1));
+    y.set(withRepeat(withSequence(withTiming(-4, { duration: 620, easing: Easing.out(Easing.quad) }), withTiming(0, { duration: 620, easing: Easing.in(Easing.quad) })), HINT_BOUNCES));
   }, [reduced, y]);
 
   const bounce = useAnimatedStyle(() => ({ transform: [{ translateY: y.get() }] }));

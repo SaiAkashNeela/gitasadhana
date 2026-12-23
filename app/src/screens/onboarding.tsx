@@ -14,6 +14,8 @@ import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
 import { gutter, radius, spacing } from "@/theme";
 
+export const PILL_HEIGHT = 34;
+
 export function PageDots({ index }: { index: number }) {
   const { colors } = useTheme();
   return (
@@ -91,7 +93,7 @@ export function OverlayPill({ label, onPress }: { label: string; onPress: () => 
       accessibilityRole="button"
       onPress={onPress}
       style={({ pressed }) => ({
-        height: 34,
+        height: PILL_HEIGHT,
         paddingHorizontal: spacing.lg,
         borderRadius: radius.full,
         justifyContent: "center",

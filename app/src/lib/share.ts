@@ -1,4 +1,5 @@
 import * as Clipboard from "expo-clipboard";
+import { Directory, File, Paths } from "expo-file-system";
 import { Share, type View } from "react-native";
 
 import { toast } from "@/components/toast";
@@ -65,22 +66,36 @@ export const imageSharingSupported = process.env.EXPO_OS !== "web";
 export const imageShareCopiesLink = process.env.EXPO_OS === "android";
 
 /**
- * Renders `view` to a PNG and opens the share sheet with it. Both native modules are loaded
- * on demand, so a build without them only loses this one feature. Rejects if the image
- * could not be made.
+ * Moves a capture to a name worth showing: share sheets and the people receiving the picture
+ * see the file name. The folder only ever holds the latest picture.
+ */
+async function nameVerseImage(path: string, id: string) {
+  const folder = new Directory(Paths.cache, "shared-verses");
+  if (folder.exists) folder.delete();
+  folder.create({ intermediates: true, idempotent: true });
+  const image = new File(folder, `Bhagavad-Gita-${id}.jpg`);
+  await new File(path.startsWith("file:") ? path : `file://${path}`).move(image);
+  return image.uri;
+}
+
+/**
+ * Renders `view` to a JPEG (a PNG of the art is several times larger) and opens the share sheet
+ * with it. The capture and sharing modules are loaded on demand, so a build without them only
+ * loses this one feature. Rejects if the image could not be made.
  */
 export async function shareVerseImage(view: View, id: string, lang: string) {
   const { captureRef } = await import("react-native-view-shot");
-  const path = await captureRef(view, { format: "png", quality: 1, result: "tmpfile" });
-  const uri = path.startsWith("file:") ? path : `file://${path}`;
+  const path = await captureRef(view, { format: "jpg", quality: 0.9, result: "tmpfile" });
+  const uri = await nameVerseImage(path, id);
   const url = siteUrl.verse(lang, id);
   const title = `${t("bhagavadGita", lang)} ${id}`;
   if (imageShareCopiesLink) {
     const { shareAsync } = await import("expo-sharing");
     await Clipboard.setStringAsync(url);
-    await shareAsync(uri, { mimeType: "image/png", dialogTitle: title });
+    await shareAsync(uri, { mimeType: "image/jpeg", dialogTitle: title });
     return;
   }
+  // iOS shares the picture together with this text, so the link travels with it.
   try {
     await Share.share({ url: uri, message: `${title}\n${url}` });
   } catch {

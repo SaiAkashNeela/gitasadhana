@@ -1,7 +1,7 @@
 import { Image } from "expo-image";
 import { LinearGradient } from "expo-linear-gradient";
-import { router } from "expo-router";
-import { useEffect } from "react";
+import { router, useFocusEffect } from "expo-router";
+import { useCallback } from "react";
 import { useWindowDimensions, View } from "react-native";
 import Animated, {
   cancelAnimation,
@@ -21,13 +21,13 @@ import { Icon } from "@/components/icon";
 import { OmRule } from "@/components/ornament";
 import { Text } from "@/components/text";
 import { t } from "@/i18n";
-import { chapterArt, getVerse, useTranslations } from "@/lib/gita";
+import { art, chapterArt, getVerse, useTranslations } from "@/lib/gita";
 import { markOnboardingCompleted } from "@/lib/reminders-config";
 import { useProgress } from "@/providers/progress";
 import { useTheme } from "@/providers/theme";
 import { fonts, gutter, palettes, spacing } from "@/theme";
 
-import { OverlayPill, PageDots } from "./onboarding";
+import { OverlayPill, PageDots, PILL_HEIGHT } from "./onboarding";
 
 export function OnboardingReelsScreen() {
   const { colors } = useTheme();
@@ -44,9 +44,9 @@ export function OnboardingReelsScreen() {
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       <View style={{ height: headerHeight, overflow: "hidden" }}>
-        <Image source={chapterArt[2]} style={{ position: "absolute", inset: -48 }} contentFit="cover" blurRadius={18} accessible={false} />
+        <Image source={art.reelsBackdrop} style={{ position: "absolute", inset: 0 }} contentFit="cover" accessible={false} />
         <View style={{ position: "absolute", inset: 0, backgroundColor: "rgba(15,18,27,0.34)" }} />
-        <PhonePreview language={language} height={headerHeight * 1.02} top={insets.top + spacing.sm} />
+        <PhonePreview language={language} height={headerHeight * 1.02} top={insets.top + spacing.sm + PILL_HEIGHT + spacing.md} />
         <LinearGradient
           colors={["transparent", colors.background]}
           style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 120 }}
@@ -87,15 +87,19 @@ export function OnboardingReelsScreen() {
   );
 }
 
-/* ───────────── The looping preview ───────────── */
+/* ───────────── The moving preview ───────────── */
 
 const VERSES = ["2.47", "6.5", "11.32"];
 /** The first verse again at the end, so the loop has no seam. */
 const REEL = [...VERSES, VERSES[0]];
+/** Then it rests on the first verse: motion that never ends drains the battery and keeps UI automation waiting. */
+const LOOPS = 3;
 const STEP_MS = 3000;
 /** Each verse rests for this share of its step, then the swipe happens. */
 const REST = 0.76;
 const LIKED = 1;
+/** Room around the phone in the shadow picture. */
+const SHADOW = 64;
 
 const gold = palettes.dark.flame;
 
@@ -112,15 +116,18 @@ function PhonePreview({ language, height, top }: { language: string; height: num
   // One clock drives everything: whole numbers are verses, fractions the time spent on one.
   const clock = useSharedValue(0);
 
-  useEffect(() => {
-    if (reduced) return;
-    clock.set(0);
-    clock.set(withRepeat(withTiming(VERSES.length, { duration: STEP_MS * VERSES.length, easing: Easing.linear }), -1));
-    return () => cancelAnimation(clock);
-  }, [reduced, clock]);
+  // Plays again each time the slide comes back into view.
+  useFocusEffect(
+    useCallback(() => {
+      if (reduced) return;
+      clock.set(0);
+      clock.set(withRepeat(withTiming(VERSES.length, { duration: STEP_MS * VERSES.length, easing: Easing.linear }), LOOPS));
+      return () => cancelAnimation(clock);
+    }, [reduced, clock]),
+  );
 
   const frameHeight = height - top;
-  const frameWidth = Math.min(frameHeight * 0.58, 250);
+  const frameWidth = Math.min(frameHeight * 0.66, 250);
   const bezel = 5;
   const width = frameWidth - bezel * 2;
   const pageHeight = frameHeight - bezel;
@@ -140,50 +147,65 @@ function PhonePreview({ language, height, top }: { language: string; height: num
   });
 
   return (
-    <View
-      accessible={false}
-      accessibilityElementsHidden
-      importantForAccessibility="no-hide-descendants"
-      aria-hidden
-      style={{
-        position: "absolute",
-        top,
-        alignSelf: "center",
-        width: frameWidth,
-        height: frameHeight + 40,
-        padding: bezel,
-        borderRadius: 34 * u,
-        borderCurve: "continuous",
-        backgroundColor: "#05060A",
-        boxShadow: "0 18px 50px rgba(5,6,10,0.55), 0 0 0 1px rgba(255,255,255,0.16)",
-      }}
-    >
-      <View style={{ width, height: pageHeight, borderRadius: 29 * u, borderCurve: "continuous", overflow: "hidden", backgroundColor: palettes.dark.background }}>
-        <Animated.View style={reel}>
-          {REEL.map((id, i) => (
-            <MiniReel key={i} id={id} at={i} clock={clock} text={tr.get(id)?.simple ?? ""} language={language} width={width} height={pageHeight} u={u} />
-          ))}
-        </Animated.View>
-        {reduced ? null : (
-          <Animated.View
-            style={[
-              {
-                position: "absolute",
-                left: width * 0.5 - 15 * u,
-                top: pageHeight * 0.6,
-                width: 30 * u,
-                height: 30 * u,
-                borderRadius: 15 * u,
-                backgroundColor: "rgba(255,255,255,0.45)",
-                borderWidth: 1.5,
-                borderColor: "rgba(255,255,255,0.9)",
-              },
-              finger,
-            ]}
-          />
-        )}
+    <>
+      {/* The phone's soft shadow is a small picture scaled up, not a live blur, which weak GPUs struggle with. */}
+      <Image
+        source={art.phoneShadow}
+        accessible={false}
+        contentFit="fill"
+        style={{
+          position: "absolute",
+          top: top + 18 - SHADOW,
+          alignSelf: "center",
+          width: frameWidth + SHADOW * 2,
+          height: frameHeight + 40 + SHADOW * 2,
+        }}
+      />
+      <View
+        accessible={false}
+        accessibilityElementsHidden
+        importantForAccessibility="no-hide-descendants"
+        aria-hidden
+        style={{
+          position: "absolute",
+          top,
+          alignSelf: "center",
+          width: frameWidth,
+          height: frameHeight + 40,
+          padding: bezel,
+          borderRadius: 34 * u,
+          borderCurve: "continuous",
+          backgroundColor: "#05060A",
+          boxShadow: "0 0 0 1px rgba(255,255,255,0.16)",
+        }}
+      >
+        <View style={{ width, height: pageHeight, borderRadius: 29 * u, borderCurve: "continuous", overflow: "hidden", backgroundColor: palettes.dark.background }}>
+          <Animated.View style={reel}>
+            {REEL.map((id, i) => (
+              <MiniReel key={i} id={id} at={i} clock={clock} text={tr.get(id)?.simple ?? ""} language={language} width={width} height={pageHeight} u={u} />
+            ))}
+          </Animated.View>
+          {reduced ? null : (
+            <Animated.View
+              style={[
+                {
+                  position: "absolute",
+                  left: width * 0.5 - 15 * u,
+                  top: pageHeight * 0.6,
+                  width: 30 * u,
+                  height: 30 * u,
+                  borderRadius: 15 * u,
+                  backgroundColor: "rgba(255,255,255,0.45)",
+                  borderWidth: 1.5,
+                  borderColor: "rgba(255,255,255,0.9)",
+                },
+                finger,
+              ]}
+            />
+          )}
+        </View>
       </View>
-    </View>
+    </>
   );
 }
 
@@ -230,7 +252,8 @@ function MiniReel({
         locations={[0, 0.3, 0.62, 1]}
         style={{ position: "absolute", inset: 0 }}
       />
-      <Animated.View style={[{ position: "absolute", top: height * 0.24, left: 0, right: 0, alignItems: "center" }, heart]}>
+      {/* Centred in the space above the words. */}
+      <Animated.View style={[{ position: "absolute", top: 0, bottom: 74 + 120 * u, left: 0, right: 0, alignItems: "center", justifyContent: "center" }, heart]}>
         <Icon name="heartFill" size={62 * u} color={gold} />
       </Animated.View>
 
