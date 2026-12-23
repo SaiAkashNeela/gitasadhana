@@ -6,9 +6,11 @@ Live store listings (applied through the Play Developer API). Package `app.gitas
 
 **App name:** Gita Sadhana: Bhagavad Gita
 
-**Short description:** Bhagavad Gita: all 701 Sanskrit shlokas with meaning, audio and Gita AI
+**Short description:** Bhagavad Gita shlokas with audio, meaning, Verse Reels and daily verse widgets
 
 **Full description:**
+
+Bhagavad Gita in 12 languages: all 701 Sanskrit shlokas with audio and meaning. Swipe through them in Verse Reels, and keep the Verse of the Day on your home screen with a widget.
 
 Gita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.
 
@@ -53,9 +55,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: Bhagavad Gita
 
-**Short description:** Bhagavad Gita: all 701 Sanskrit shlokas with meaning, audio and Gita AI
+**Short description:** Bhagavad Gita shlokas with audio, meaning, Verse Reels and daily verse widgets
 
 **Full description:**
+
+Bhagavad Gita in 12 languages: all 701 Sanskrit shlokas with audio and meaning. Swipe through them in Verse Reels, and keep the Verse of the Day on your home screen with a widget.
 
 Gita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.
 
@@ -100,9 +104,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: Bhagavad Gita
 
-**Short description:** Bhagavad Gita in Hindi, Telugu, Tamil & 9 more: shloka audio and meaning
+**Short description:** Bhagavad Gita in Hindi, Telugu, Tamil +9: shloka audio, Verse Reels, widgets
 
 **Full description:**
+
+Bhagavad Gita in 12 languages: all 701 Sanskrit shlokas with audio and meaning. Swipe through them in Verse Reels, and keep the Verse of the Day on your home screen with a widget.
 
 Gita Sadhana is a calm, devotional companion for reading, hearing and living the Bhagavad Gita, Lord Krishna's teaching to Arjuna on the battlefield of Kurukshetra.
 
@@ -147,9 +153,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: भगवद गीता हिंदी
 
-**Short description:** श्रीमद्भगवद्गीता के सभी 701 श्लोक: संस्कृत ऑडियो, हिंदी अर्थ और Gita AI
+**Short description:** भगवद गीता के 701 श्लोक: संस्कृत ऑडियो, हिंदी अर्थ, श्लोक रील्स और विजेट
 
 **Full description:**
+
+भगवद गीता हिंदी में: सभी 701 संस्कृत श्लोक, ऑडियो और अर्थ के साथ। श्लोक रील्स में स्वाइप करते हुए एक-एक श्लोक पढ़ें और सुनें, और विजेट से आज का श्लोक अपनी होम स्क्रीन पर रखें।
 
 Gita Sadhana भगवद गीता — कुरुक्षेत्र में भगवान श्रीकृष्ण का अर्जुन को दिया उपदेश — को पढ़ने, सुनने और जीवन में उतारने का एक शांत, भक्तिमय साथी है।
 
@@ -194,9 +202,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: భగవద్గీత తెలుగు
 
-**Short description:** శ్రీమద్భగవద్గీత 701 శ్లోకాలు: సంస్కృత ఆడియో, తెలుగు అర్థం, Gita AI
+**Short description:** భగవద్గీత 701 శ్లోకాలు: ఆడియో, తెలుగు అర్థం, శ్లోక రీల్స్, విడ్జెట్‌లు
 
 **Full description:**
+
+భగవద్గీత తెలుగులో: 701 సంస్కృత శ్లోకాలు, ఆడియో, అర్థంతో. శ్లోక రీల్స్‌లో స్వైప్ చేస్తూ ఒక్కో శ్లోకాన్ని చదవండి, వినండి; విడ్జెట్‌తో ఈ రోజు శ్లోకాన్ని మీ హోమ్ స్క్రీన్‌పై చూడండి.
 
 Gita Sadhana భగవద్గీతను చదవడానికి, వినడానికి, జీవితంలో ఆచరించడానికి ఒక ప్రశాంతమైన, భక్తిపూర్ణమైన తోడు. కురుక్షేత్రంలో శ్రీకృష్ణుడు అర్జునుడికి చేసిన ఉపదేశమే భగవద్గీత.
 
@@ -241,9 +251,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: பகவத் கீதை தமிழ்
 
-**Short description:** பகவத் கீதையின் 701 ஸ்லோகங்கள்: சமஸ்கிருத ஆடியோ, தமிழ் பொருள், Gita AI
+**Short description:** பகவத் கீதை 701 ஸ்லோகங்கள்: ஆடியோ, தமிழ் பொருள், வசன ரீல்ஸ், விட்ஜெட்
 
 **Full description:**
+
+பகவத் கீதை தமிழில்: 701 சமஸ்கிருத ஸ்லோகங்கள், ஆடியோ மற்றும் பொருளுடன். வசன ரீல்ஸில் ஸ்வைப் செய்து ஒவ்வொரு ஸ்லோகமாகப் படியுங்கள், கேளுங்கள்; விட்ஜெட் மூலம் இன்றைய ஸ்லோகத்தை உங்கள் ஹோம் ஸ்கிரீனில் காணுங்கள்.
 
 Gita Sadhana என்பது பகவத் கீதையைப் படிக்கவும், கேட்கவும், வாழ்வில் கடைப்பிடிக்கவும் உதவும் அமைதியான, பக்திமயமான துணை. குருக்ஷேத்திரத்தில் ஸ்ரீ கிருஷ்ணர் அர்ஜுனனுக்கு அருளிய உபதேசமே பகவத் கீதை.
 
@@ -288,9 +300,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: ಭಗವದ್ಗೀತೆ ಕನ್ನಡ
 
-**Short description:** ಶ್ರೀಮದ್ಭಗವದ್ಗೀತೆಯ 701 ಶ್ಲೋಕಗಳು: ಸಂಸ್ಕೃತ ಆಡಿಯೋ, ಕನ್ನಡ ಅರ್ಥ ಮತ್ತು Gita AI
+**Short description:** ಭಗವದ್ಗೀತೆ 701 ಶ್ಲೋಕಗಳು: ಆಡಿಯೋ, ಕನ್ನಡ ಅರ್ಥ, ಶ್ಲೋಕ ರೀಲ್ಸ್, ವಿಜೆಟ್
 
 **Full description:**
+
+ಭಗವದ್ಗೀತೆ ಕನ್ನಡದಲ್ಲಿ: 701 ಸಂಸ್ಕೃತ ಶ್ಲೋಕಗಳು, ಆಡಿಯೋ ಮತ್ತು ಅರ್ಥ ಸಹಿತ. ಶ್ಲೋಕ ರೀಲ್ಸ್‌ನಲ್ಲಿ ಸ್ವೈಪ್ ಮಾಡುತ್ತಾ ಒಂದೊಂದೇ ಶ್ಲೋಕವನ್ನು ಓದಿ, ಕೇಳಿ; ವಿಜೆಟ್ ಮೂಲಕ ದಿನದ ಶ್ಲೋಕವನ್ನು ನಿಮ್ಮ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೋಡಿ.
 
 Gita Sadhana ಭಗವದ್ಗೀತೆಯನ್ನು ಓದಲು, ಕೇಳಲು ಮತ್ತು ಜೀವನದಲ್ಲಿ ಅಳವಡಿಸಿಕೊಳ್ಳಲು ಒಂದು ಶಾಂತ, ಭಕ್ತಿಪೂರ್ಣ ಸಂಗಾತಿ. ಕುರುಕ್ಷೇತ್ರದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನು ಅರ್ಜುನನಿಗೆ ನೀಡಿದ ಉಪದೇಶವೇ ಭಗವದ್ಗೀತೆ.
 
@@ -335,9 +349,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: ഭഗവദ്ഗീത മലയാളം
 
-**Short description:** ഭഗവദ്ഗീതയിലെ 701 ശ്ലോകങ്ങൾ: സംസ്കൃത ഓഡിയോ, മലയാളം അർത്ഥം, Gita AI
+**Short description:** ഭഗവദ്ഗീത 701 ശ്ലോകങ്ങൾ: ഓഡിയോ, മലയാളം അർത്ഥം, ശ്ലോക റീൽസ്, വിജറ്റ്
 
 **Full description:**
+
+ഭഗവദ്ഗീത മലയാളത്തിൽ: 701 സംസ്കൃത ശ്ലോകങ്ങൾ, ഓഡിയോയും അർത്ഥവും സഹിതം. ശ്ലോക റീൽസിൽ സ്വൈപ്പ് ചെയ്ത് ഓരോ ശ്ലോകമായി വായിക്കാം, കേൾക്കാം; വിജറ്റിലൂടെ ഇന്നത്തെ ശ്ലോകം നിങ്ങളുടെ ഹോം സ്ക്രീനിൽ കാണാം.
 
 ഭഗവദ്ഗീത വായിക്കാനും കേൾക്കാനും ജീവിതത്തിൽ പകർത്താനുമുള്ള ശാന്തവും ഭക്തിനിർഭരവുമായ കൂട്ടാണ് Gita Sadhana. കുരുക്ഷേത്രത്തിൽ ശ്രീകൃഷ്ണൻ അർജുനന് നൽകിയ ഉപദേശമാണ് ഭഗവദ്ഗീത.
 
@@ -382,9 +398,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: ভগবদ্গীতা বাংলা
 
-**Short description:** শ্রীমদ্ভগবদ্গীতার ৭০১টি শ্লোক: সংস্কৃত অডিও, বাংলা অর্থ ও Gita AI
+**Short description:** ভগবদ্গীতার ৭০১টি শ্লোক: সংস্কৃত অডিও, বাংলা অর্থ, শ্লোক রিলস ও উইজেট
 
 **Full description:**
+
+ভগবদ্গীতা বাংলায়: ৭০১টি সংস্কৃত শ্লোক, অডিও ও অর্থ সহ। শ্লোক রিলসে সোয়াইপ করে একটি একটি করে শ্লোক পড়ুন ও শুনুন, আর উইজেটে আজকের শ্লোক রাখুন আপনার হোম স্ক্রিনে।
 
 Gita Sadhana ভগবদ্গীতা পড়া, শোনা ও জীবনে অনুশীলনের এক শান্ত, ভক্তিময় সঙ্গী। কুরুক্ষেত্রে শ্রীকৃষ্ণ অর্জুনকে যে উপদেশ দিয়েছিলেন, তা-ই ভগবদ্গীতা।
 
@@ -429,9 +447,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: ભગવદ્ ગીતા
 
-**Short description:** શ્રીમદ્ ભગવદ્ ગીતાના 701 શ્લોક: સંસ્કૃત ઓડિયો, ગુજરાતી અર્થ અને Gita AI
+**Short description:** ભગવદ્ ગીતાના 701 શ્લોક: ઓડિયો, ગુજરાતી અર્થ, શ્લોક રીલ્સ અને વિજેટ
 
 **Full description:**
+
+ભગવદ્ ગીતા ગુજરાતીમાં: બધા 701 સંસ્કૃત શ્લોક, ઓડિયો અને અર્થ સાથે. શ્લોક રીલ્સમાં સ્વાઇપ કરતાં એક પછી એક શ્લોક વાંચો અને સાંભળો, અને વિજેટથી આજનો શ્લોક તમારી હોમ સ્ક્રીન પર રાખો.
 
 Gita Sadhana ભગવદ્ ગીતા વાંચવા, સાંભળવા અને જીવનમાં ઉતારવા માટેનો એક શાંત, ભક્તિમય સાથી છે. કુરુક્ષેત્રમાં શ્રીકૃષ્ણે અર્જુનને આપેલો ઉપદેશ એટલે ભગવદ્ ગીતા.
 
@@ -476,9 +496,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: भगवद्गीता मराठी
 
-**Short description:** श्रीमद्भगवद्गीतेचे 701 श्लोक: संस्कृत ऑडिओ, मराठी अर्थ आणि Gita AI
+**Short description:** भगवद्गीतेचे 701 श्लोक: संस्कृत ऑडिओ, मराठी अर्थ, श्लोक रील्स आणि विजेट
 
 **Full description:**
+
+भगवद्गीता मराठीत: सर्व 701 संस्कृत श्लोक, ऑडिओ आणि अर्थासह. श्लोक रील्समध्ये स्वाइप करत एकेक श्लोक वाचा आणि ऐका, आणि विजेटमधून आजचा श्लोक तुमच्या होम स्क्रीनवर ठेवा.
 
 Gita Sadhana हा भगवद्गीता वाचण्यासाठी, ऐकण्यासाठी आणि जीवनात उतरवण्यासाठी एक शांत, भक्तिमय सोबती आहे. कुरुक्षेत्रावर श्रीकृष्णाने अर्जुनाला दिलेला उपदेश म्हणजे भगवद्गीता.
 
@@ -523,9 +545,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: ਭਗਵਦ ਗੀਤਾ ਪੰਜਾਬੀ
 
-**Short description:** ਸ਼੍ਰੀਮਦ ਭਗਵਦ ਗੀਤਾ ਦੇ 701 ਸ਼ਲੋਕ: ਸੰਸਕ੍ਰਿਤ ਆਡੀਓ, ਪੰਜਾਬੀ ਅਰਥ ਅਤੇ Gita AI
+**Short description:** ਭਗਵਦ ਗੀਤਾ ਦੇ 701 ਸ਼ਲੋਕ: ਆਡੀਓ, ਪੰਜਾਬੀ ਅਰਥ, ਸ਼ਲੋਕ ਰੀਲਜ਼ ਅਤੇ ਵਿਜੇਟ
 
 **Full description:**
+
+ਭਗਵਦ ਗੀਤਾ ਪੰਜਾਬੀ ਵਿੱਚ: ਸਾਰੇ 701 ਸੰਸਕ੍ਰਿਤ ਸ਼ਲੋਕ, ਆਡੀਓ ਅਤੇ ਅਰਥ ਨਾਲ। ਸ਼ਲੋਕ ਰੀਲਜ਼ ਵਿੱਚ ਸਵਾਈਪ ਕਰਦਿਆਂ ਇੱਕ-ਇੱਕ ਸ਼ਲੋਕ ਪੜ੍ਹੋ ਅਤੇ ਸੁਣੋ, ਅਤੇ ਵਿਜੇਟ ਰਾਹੀਂ ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਆਪਣੀ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਰੱਖੋ।
 
 Gita Sadhana ਭਗਵਦ ਗੀਤਾ ਨੂੰ ਪੜ੍ਹਨ, ਸੁਣਨ ਅਤੇ ਜੀਵਨ ਵਿੱਚ ਅਪਣਾਉਣ ਲਈ ਇੱਕ ਸ਼ਾਂਤ, ਭਗਤੀ ਭਰਿਆ ਸਾਥੀ ਹੈ। ਕੁਰੂਕਸ਼ੇਤਰ ਵਿੱਚ ਸ਼੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਵੱਲੋਂ ਅਰਜੁਨ ਨੂੰ ਦਿੱਤਾ ਉਪਦੇਸ਼ ਹੀ ਭਗਵਦ ਗੀਤਾ ਹੈ।
 
@@ -570,9 +594,11 @@ Website: https://gitasadhana.com
 
 **App name:** Gita Sadhana: भगवद्गीता नेपाली
 
-**Short description:** श्रीमद्भगवद्गीताका 701 श्लोक: संस्कृत अडियो, नेपाली अर्थ र Gita AI
+**Short description:** भगवद्गीताका 701 श्लोक: संस्कृत अडियो, नेपाली अर्थ, श्लोक रिल्स र विजेट
 
 **Full description:**
+
+भगवद्गीता नेपालीमा: सबै 701 संस्कृत श्लोक, अडियो र अर्थसहित। श्लोक रिल्समा स्वाइप गर्दै एक-एक श्लोक पढ्नुहोस् र सुन्नुहोस्, अनि विजेटबाट आजको श्लोक आफ्नो होम स्क्रिनमा राख्नुहोस्।
 
 Gita Sadhana भगवद्गीता पढ्न, सुन्न र जीवनमा उतार्नका लागि एक शान्त, भक्तिमय साथी हो। कुरुक्षेत्रमा श्रीकृष्णले अर्जुनलाई दिएको उपदेश नै भगवद्गीता हो।
 
@@ -613,3 +639,74 @@ Sai Akash Neela ले GeeksDesigns सँग मिलेर बनाएको
 
 Website: https://gitasadhana.com
 
+## Release notes 1.2.0
+
+Paste the whole block into the "Release notes" box of the 1.2.0 release in Play Console.
+
+```
+<en-US>
+• Verse Reels: swipe up through the Gita, one full-screen verse at a time, with its recitation. Double-tap a verse you love to save it.
+• Widgets: the Verse of the Day and your Sadhana Streak on your home screen. The verse can also sit on the lock screen, on devices that support it.
+• Sharing: send a verse as an image, or as a link that shows a preview in the chat and opens that verse.
+</en-US>
+<en-GB>
+• Verse Reels: swipe up through the Gita, one full-screen verse at a time, with its recitation. Double-tap a verse you love to save it.
+• Widgets: the Verse of the Day and your Sadhana Streak on your home screen. The verse can also sit on the lock screen, on devices that support it.
+• Sharing: send a verse as an image, or as a link that shows a preview in the chat and opens that verse.
+</en-GB>
+<en-IN>
+• Verse Reels: swipe up through the Gita, one full-screen verse at a time, with its recitation. Double-tap a verse you love to save it.
+• Widgets: the Verse of the Day and your Sadhana Streak on your home screen. The verse can also sit on the lock screen, on devices that support it.
+• Sharing: send a verse as an image, or as a link that shows a preview in the chat and opens that verse.
+</en-IN>
+<hi-IN>
+• श्लोक रील्स: ऊपर स्वाइप करें और पूरी स्क्रीन पर एक-एक श्लोक उसके पाठ के साथ पढ़ें। जो श्लोक मन को छू जाए, उस पर दो बार टैप करके उसे पसंदीदा में रखें।
+• विजेट: आज का श्लोक और आपकी साधना स्ट्रीक होम स्क्रीन पर। जिन डिवाइस में सुविधा है, उनमें श्लोक लॉक स्क्रीन पर भी।
+• साझा करें: श्लोक को चित्र के रूप में भेजें, या ऐसा लिंक भेजें जो चैट में प्रीव्यू दिखाता है और वही श्लोक खोलता है।
+</hi-IN>
+<te-IN>
+• శ్లోక రీల్స్: పైకి స్వైప్ చేస్తూ పూర్తి స్క్రీన్‌లో ఒక్కో శ్లోకాన్ని పఠనంతో పాటు చదవండి. నచ్చిన శ్లోకంపై రెండుసార్లు నొక్కి ఇష్టమైనవాటిలో ఉంచుకోండి.
+• విడ్జెట్‌లు: ఈ రోజు శ్లోకం, మీ సాధన స్ట్రీక్ హోమ్ స్క్రీన్‌పై. సదుపాయం ఉన్న పరికరాల్లో శ్లోకం లాక్ స్క్రీన్‌పై కూడా.
+• షేర్ చేయండి: శ్లోకాన్ని చిత్రంగా పంపండి, లేదా చాట్‌లో ప్రివ్యూ చూపించి అదే శ్లోకాన్ని తెరిచే లింక్‌గా పంపండి.
+</te-IN>
+<ta-IN>
+• வசன ரீல்ஸ்: மேலே ஸ்வைப் செய்து, முழுத் திரையில் ஒவ்வொரு ஸ்லோகமாக அதன் பாராயணத்துடன் படியுங்கள். பிடித்த ஸ்லோகத்தை இருமுறை தட்டி, பிடித்தவையில் சேருங்கள்.
+• விட்ஜெட்டுகள்: இன்றைய ஸ்லோகமும் உங்கள் சாதனா தொடர் நாட்களும் ஹோம் ஸ்கிரீனில். வசதி உள்ள சாதனங்களில் ஸ்லோகம் லாக் ஸ்கிரீனிலும்.
+• பகிர்தல்: ஸ்லோகத்தைப் படமாக அனுப்புங்கள், அல்லது சாட்டில் முன்னோட்டம் காட்டி அதே ஸ்லோகத்தைத் திறக்கும் இணைப்பாக அனுப்புங்கள்.
+</ta-IN>
+<kn-IN>
+• ಶ್ಲೋಕ ರೀಲ್ಸ್: ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡುತ್ತಾ ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ಒಂದೊಂದೇ ಶ್ಲೋಕವನ್ನು ಅದರ ಪಠಣದೊಂದಿಗೆ ಓದಿ. ಇಷ್ಟವಾದ ಶ್ಲೋಕವನ್ನು ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ.
+• ವಿಜೆಟ್‌ಗಳು: ದಿನದ ಶ್ಲೋಕ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನಾ ಸ್ಟ್ರೀಕ್ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ. ಸೌಲಭ್ಯವಿರುವ ಸಾಧನಗಳಲ್ಲಿ ಶ್ಲೋಕ ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲೂ.
+• ಹಂಚಿಕೊಳ್ಳಿ: ಶ್ಲೋಕವನ್ನು ಚಿತ್ರವಾಗಿ ಕಳುಹಿಸಿ, ಅಥವಾ ಚಾಟ್‌ನಲ್ಲಿ ಮುನ್ನೋಟ ತೋರಿಸಿ ಅದೇ ಶ್ಲೋಕವನ್ನು ತೆರೆಯುವ ಲಿಂಕ್ ಆಗಿ ಕಳುಹಿಸಿ.
+</kn-IN>
+<ml-IN>
+• ശ്ലോക റീൽസ്: മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്ത് ഫുൾ സ്ക്രീനിൽ ഓരോ ശ്ലോകവും പാരായണത്തോടൊപ്പം വായിക്കാം. ഇഷ്ടപ്പെട്ട ശ്ലോകത്തിൽ രണ്ടുതവണ ടാപ്പ് ചെയ്ത് പ്രിയപ്പെട്ടവയിൽ ചേർക്കാം.
+• വിജറ്റുകൾ: ഇന്നത്തെ ശ്ലോകവും നിങ്ങളുടെ സാധനാ സ്ട്രീക്കും ഹോം സ്ക്രീനിൽ. സൗകര്യമുള്ള ഉപകരണങ്ങളിൽ ശ്ലോകം ലോക്ക് സ്ക്രീനിലും.
+• പങ്കിടൽ: ശ്ലോകം ചിത്രമായി അയയ്ക്കാം, അല്ലെങ്കിൽ ചാറ്റിൽ പ്രിവ്യൂ കാണിച്ച് അതേ ശ്ലോകം തുറക്കുന്ന ലിങ്കായി അയയ്ക്കാം.
+</ml-IN>
+<bn-BD>
+• শ্লোক রিলস: উপরে সোয়াইপ করে পুরো স্ক্রিনে একটি একটি করে শ্লোক তার পাঠসহ পড়ুন। পছন্দের শ্লোকে দুবার ট্যাপ করে প্রিয় তালিকায় রাখুন।
+• উইজেট: আজকের শ্লোক ও আপনার সাধনা স্ট্রিক হোম স্ক্রিনে। যেসব ডিভাইসে সুবিধা আছে, সেখানে শ্লোক লক স্ক্রিনেও।
+• শেয়ার: শ্লোক ছবি হিসেবে পাঠান, অথবা এমন লিংক পাঠান যা চ্যাটে প্রিভিউ দেখায় ও সেই শ্লোকটিই খোলে।
+</bn-BD>
+<gu>
+• શ્લોક રીલ્સ: ઉપર સ્વાઇપ કરો અને આખી સ્ક્રીન પર એક પછી એક શ્લોક તેના પાઠ સાથે વાંચો. ગમતા શ્લોક પર બે વાર ટૅપ કરીને તેને મનપસંદમાં રાખો.
+• વિજેટ: આજનો શ્લોક અને તમારી સાધના સ્ટ્રીક હોમ સ્ક્રીન પર. જે ડિવાઇસમાં સુવિધા હોય તેમાં શ્લોક લૉક સ્ક્રીન પર પણ.
+• શેર કરો: શ્લોકને ચિત્ર તરીકે મોકલો, અથવા એવી લિંક મોકલો જે ચેટમાં પ્રીવ્યૂ બતાવે અને એ જ શ્લોક ખોલે.
+</gu>
+<mr-IN>
+• श्लोक रील्स: वर स्वाइप करत पूर्ण स्क्रीनवर एकेक श्लोक त्याच्या पठणासह वाचा. आवडलेल्या श्लोकावर दोनदा टॅप करून तो आवडत्यांमध्ये ठेवा.
+• विजेट: आजचा श्लोक आणि तुमची साधना स्ट्रीक होम स्क्रीनवर. सुविधा असलेल्या डिव्हाइसवर श्लोक लॉक स्क्रीनवरही.
+• शेअर करा: श्लोक चित्र म्हणून पाठवा, किंवा चॅटमध्ये प्रीव्ह्यू दाखवणारी आणि तोच श्लोक उघडणारी लिंक पाठवा.
+</mr-IN>
+<pa>
+• ਸ਼ਲੋਕ ਰੀਲਜ਼: ਉੱਪਰ ਸਵਾਈਪ ਕਰੋ ਅਤੇ ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਇੱਕ-ਇੱਕ ਸ਼ਲੋਕ ਉਸਦੇ ਪਾਠ ਨਾਲ ਪੜ੍ਹੋ। ਮਨ ਨੂੰ ਭਾਏ ਸ਼ਲੋਕ 'ਤੇ ਦੋ ਵਾਰ ਟੈਪ ਕਰਕੇ ਉਸਨੂੰ ਮਨਪਸੰਦ ਵਿੱਚ ਰੱਖੋ।
+• ਵਿਜੇਟ: ਅੱਜ ਦਾ ਸ਼ਲੋਕ ਅਤੇ ਤੁਹਾਡੀ ਸਾਧਨਾ ਸਟ੍ਰੀਕ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ। ਜਿਨ੍ਹਾਂ ਡਿਵਾਈਸਾਂ ਵਿੱਚ ਸਹੂਲਤ ਹੈ, ਉੱਥੇ ਸ਼ਲੋਕ ਲੌਕ ਸਕ੍ਰੀਨ 'ਤੇ ਵੀ।
+• ਸਾਂਝਾ ਕਰੋ: ਸ਼ਲੋਕ ਨੂੰ ਤਸਵੀਰ ਵਜੋਂ ਭੇਜੋ, ਜਾਂ ਅਜਿਹਾ ਲਿੰਕ ਭੇਜੋ ਜੋ ਚੈਟ ਵਿੱਚ ਪ੍ਰੀਵਿਊ ਦਿਖਾਉਂਦਾ ਹੈ ਅਤੇ ਉਹੀ ਸ਼ਲੋਕ ਖੋਲ੍ਹਦਾ ਹੈ।
+</pa>
+<ne-NP>
+• श्लोक रिल्स: माथि स्वाइप गर्दै पूरा स्क्रिनमा एक-एक श्लोक त्यसको पाठसहित पढ्नुहोस्। मन परेको श्लोकमा दुई पटक ट्याप गरेर मनपर्नेमा राख्नुहोस्।
+• विजेट: आजको श्लोक र तपाईंको साधना स्ट्रिक होम स्क्रिनमा। सुविधा भएका उपकरणमा श्लोक लक स्क्रिनमा पनि।
+• साझा गर्नुहोस्: श्लोकलाई तस्बिरका रूपमा पठाउनुहोस्, वा च्याटमा प्रिभ्यु देखाउने र त्यही श्लोक खोल्ने लिङ्क पठाउनुहोस्।
+</ne-NP>
+```
